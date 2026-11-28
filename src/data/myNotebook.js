@@ -12,11 +12,11 @@ export const MY_NOTEBOOK = [
   {
     "id": "n_mx0j64w32vuf",
     "title": "Kenenlernen",
-    "text": "- Ich bin übrigens Lisa.\n- Freut mich, Lisa. Ich heiße Anna.\n- Freut mich auch.",
+    "text": "- Ich bin übrigens Lisa.\n- Freut mich, Lisa. Ich heiße Anna.\n- Freut mich auch.\n\nInformal\n- Schön, dich kennenzulernen. / Freut mich\n- Freut mich auch!\n\nFormal\n- Schön, Sie kennenzulernen. / Freut mich\n- Freut mich auch!",
     "translation": "",
     "pinned": false,
     "createdAt": "2026-11-28T14:53:46.177Z",
-    "updatedAt": "2026-11-28T14:53:46.177Z"
+    "updatedAt": "2026-11-28T15:28:18.715Z"
   },
   {
     "id": "n_mx0b4041l676",
