@@ -5,10 +5,10 @@ import { A2_Vocabulary } from "./data/a2Vocabulary";
 import { B1_Vocabulary } from "./data/b1Vocabulary";
 import { B2_Vocabulary } from "./data/b2Vocabulary";
 
-import { A1_Phrases } from "./data/a1phrases";
-import { A2_Phrases } from "./data/a2phrases";
-import { B1_Phrases } from "./data/b1phrases";
-import { B2_Phrases } from "./data/b2phrases";
+import { A1_Phrases } from "./data/a1Phrases";
+import { A2_Phrases } from "./data/a2Phrases";
+import { B1_Phrases } from "./data/b1Phrases";
+import { B2_Phrases } from "./data/b2Phrases";
 import { UserAdded_Vocabulary } from "./data/userAddedVocabulary";
 
 import Header from "./components/layout/Header";
@@ -45,10 +45,10 @@ const SOURCE_FILES = [
   { path: "src/data/a2Vocabulary.js", words: A2_Vocabulary },
   { path: "src/data/b1Vocabulary.js", words: B1_Vocabulary },
   { path: "src/data/b2Vocabulary.js", words: B2_Vocabulary },
-  { path: "src/data/a1phrases.js", words: A1_Phrases },
-  { path: "src/data/a2phrases.js", words: A2_Phrases },
-  { path: "src/data/b1phrases.js", words: B1_Phrases },
-  { path: "src/data/b2phrases.js", words: B2_Phrases },
+  { path: "src/data/a1Phrases.js", words: A1_Phrases },
+  { path: "src/data/a2Phrases.js", words: A2_Phrases },
+  { path: "src/data/b1Phrases.js", words: B1_Phrases },
+  { path: "src/data/b2Phrases.js", words: B2_Phrases },
   { path: "src/data/userAddedVocabulary.js", words: UserAdded_Vocabulary },
 ];
 
