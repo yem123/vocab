@@ -4,6 +4,8 @@ import SearchAndFilters from "../vocabulary/SearchAndFilters";
 import { getWordType } from "../../utils/wordTypes";
 import ExpandableThemeFilter from "../collections/ExpandableThemeFilter";
 import PaginatedWordList from "../vocabulary/PaginatedWordList";
+import SortBar from "../vocabulary/SortBar";
+import { sortWords } from "../../utils/sortWords";
 
 export default function CollectionsScreen({
   favoriteVocabulary,
@@ -18,6 +20,7 @@ export default function CollectionsScreen({
   const [selectedThemeFilter, setSelectedThemeFilter] = useState("All Words");
   const [selectedLevelFilter, setSelectedLevelFilter] = useState("All Words");
   const [selectedTypeFilter, setSelectedTypeFilter] = useState("All Types");
+  const [sortMode, setSortMode] = useState("default");
 
   const isFirstRender = useRef(true);
 
@@ -32,6 +35,7 @@ export default function CollectionsScreen({
     selectedThemeFilter,
     selectedLevelFilter,
     selectedTypeFilter,
+    sortMode,
   ]);
 
   const favoriteThemes = useMemo(() => {
@@ -43,10 +47,10 @@ export default function CollectionsScreen({
     return Array.from(counts.entries())
       .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "de"))
       .map(([name, count]) => ({ name, count }));
-  }, [favoriteVocabulary]);
+  }, [favoriteVocabulary, sortMode]);
 
   const filteredFavorites = useMemo(() => {
-    return favoriteVocabulary.filter((item) => {
+    const filtered = favoriteVocabulary.filter((item) => {
       const matchesSearch =
         (item.word || "").toLowerCase().includes(searchQuery.toLowerCase()) ||
         (item.translation || "")
@@ -69,12 +73,16 @@ export default function CollectionsScreen({
         selectedThemeFilter.toLowerCase()
       );
     });
-  }, [
-    favoriteVocabulary,
-    searchQuery,
-    selectedThemeFilter,
-    selectedLevelFilter,
-    selectedTypeFilter,
+
+    return sortWords(filtered, sortMode);
+
+    }, [
+  favoriteVocabulary,
+  searchQuery,
+  selectedThemeFilter,
+  selectedLevelFilter,
+  selectedTypeFilter,
+  sortMode,
   ]);
 
   return (
@@ -95,8 +103,7 @@ export default function CollectionsScreen({
         </p>
       </div>
 
-      {/* Same search + level/type filters as the Vocabulary screen,
-          but scoped to favoriteVocabulary instead of the full list */}
+      {/* search + level/type filters */}
       <SearchAndFilters
         vocabulary={favoriteVocabulary}
         searchQuery={searchQuery}
@@ -108,6 +115,8 @@ export default function CollectionsScreen({
         selectedTypeFilter={selectedTypeFilter}
         setSelectedTypeFilter={setSelectedTypeFilter}
       />
+
+      <SortBar sortMode={sortMode} setSortMode={setSortMode} />
 
       {/* Theme pills, built from favorites only */}
       <ExpandableThemeFilter

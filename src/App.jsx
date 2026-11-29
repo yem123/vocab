@@ -5,6 +5,12 @@ import { A2_Vocabulary } from "./data/a2Vocabulary";
 import { B1_Vocabulary } from "./data/b1Vocabulary";
 import { B2_Vocabulary } from "./data/b2Vocabulary";
 
+import { A1_Phrases } from "./data/a1phrases";
+import { A2_Phrases } from "./data/a2phrases";
+import { B1_Phrases } from "./data/b1phrases";
+import { B2_Phrases } from "./data/b2phrases";
+import { UserAdded_Vocabulary } from "./data/userAddedVocabulary";
+
 import Header from "./components/layout/Header";
 import BottomNav from "./components/layout/BottomNav";
 import VocabularyScreen from "./components/screens/VocabularyScreen";
@@ -14,9 +20,9 @@ import DetailScreen from "./components/screens/DetailScreen";
 import { fetchWordDetails } from "./utils/aiWordHelper";
 import CollectionsScreen from "./components/screens/CollectionsScreen";
 import { WORD_TYPES, getWordType } from "./utils/wordTypes";
-import { UserAdded_Vocabulary } from "./data/userAddedVocabulary";
 import NotebookScreen from "./components/screens/NotebookScreen";
 import { useNotebook } from "./hooks/useNotebook";
+import { sortWords } from "./utils/sortWords";
 
 import { VIDEOS } from "./data/videos";
 import MediaScreen from "./components/screens/MediaScreen";
@@ -39,6 +45,10 @@ const SOURCE_FILES = [
   { path: "src/data/a2Vocabulary.js", words: A2_Vocabulary },
   { path: "src/data/b1Vocabulary.js", words: B1_Vocabulary },
   { path: "src/data/b2Vocabulary.js", words: B2_Vocabulary },
+  { path: "src/data/a1phrases.js", words: A1_Phrases },
+  { path: "src/data/a2phrases.js", words: A2_Phrases },
+  { path: "src/data/b1phrases.js", words: B1_Phrases },
+  { path: "src/data/b2phrases.js", words: B2_Phrases },
   { path: "src/data/userAddedVocabulary.js", words: UserAdded_Vocabulary },
 ];
 
@@ -130,6 +140,7 @@ export default function App() {
   const [formLevel, setFormLevel] = useState("");
   const [selectedTypeFilter, setSelectedTypeFilter] = useState("All Types");
   const [formType, setFormType] = useState("");
+  const [sortMode, setSortMode] = useState("default");
 
   // Add word form state
   const [formThema, setFormThema] = useState("Alltag");
@@ -171,14 +182,15 @@ export default function App() {
     }
   }, [themes]);
 
-  useEffect(() => {
-    setVisibleVocabCount(PAGE_SIZE);
-  }, [
-    searchQuery,
-    selectedThemeFilter,
-    selectedLevelFilter,
-    selectedTypeFilter,
-  ]);
+    useEffect(() => {
+      setVisibleVocabCount(PAGE_SIZE);
+    }, [
+      searchQuery,
+      selectedThemeFilter,
+      selectedLevelFilter,
+      selectedTypeFilter,
+      sortMode,
+    ]);
 
   const clearSyncedLocalChanges = () => {
     let removedCount = 0;
@@ -290,37 +302,39 @@ export default function App() {
     return vocabulary.find((w) => w.id === selectedWordId) || vocabulary[0];
   }, [vocabulary, selectedWordId]);
 
-  const filteredVocabulary = useMemo(() => {
-    return vocabulary.filter((item) => {
-      const matchesSearch =
-        (item.word || "").toLowerCase().includes(searchQuery.toLowerCase()) ||
-        (item.translation || "")
-          .toLowerCase()
-          .includes(searchQuery.toLowerCase());
-      const matchesLevel =
-        selectedLevelFilter === "All Words" ||
-        item.level === selectedLevelFilter;
-      const matchesType =
-        selectedTypeFilter === "All Types" ||
-        getWordType(item) === selectedTypeFilter;
-      if (!matchesSearch || !matchesLevel || !matchesType) return false;
-      if (
-        selectedThemeFilter === "All Words" ||
-        selectedThemeFilter === "Alle Themen"
-      )
-        return true;
-      return (
-        (item.thema || "Ohne Thema").toLowerCase() ===
-        selectedThemeFilter.toLowerCase()
-      );
-    });
-  }, [
-    vocabulary,
-    searchQuery,
-    selectedThemeFilter,
-    selectedLevelFilter,
-    selectedTypeFilter,
-  ]);
+    const filteredVocabulary = useMemo(() => {
+      const filtered = vocabulary.filter((item) => {
+        const matchesSearch =
+          (item.word || "").toLowerCase().includes(searchQuery.toLowerCase()) ||
+          (item.translation || "")
+            .toLowerCase()
+            .includes(searchQuery.toLowerCase());
+        const matchesLevel =
+          selectedLevelFilter === "All Words" ||
+          item.level === selectedLevelFilter;
+        const matchesType =
+          selectedTypeFilter === "All Types" ||
+          getWordType(item) === selectedTypeFilter;
+        if (!matchesSearch || !matchesLevel || !matchesType) return false;
+        if (
+          selectedThemeFilter === "All Words" ||
+          selectedThemeFilter === "Alle Themen"
+        )
+          return true;
+        return (
+          (item.thema || "Ohne Thema").toLowerCase() ===
+          selectedThemeFilter.toLowerCase()
+        );
+      });
+      return sortWords(filtered, sortMode);
+    }, [
+      vocabulary,
+      searchQuery,
+      selectedThemeFilter,
+      selectedLevelFilter,
+      selectedTypeFilter,
+      sortMode,
+    ]);
 
   const favoriteVocabulary = useMemo(() => {
     return vocabulary.filter((w) => w.favorite);
@@ -583,6 +597,8 @@ export default function App() {
               clearSyncedLocalChanges={clearSyncedLocalChanges}
               buildNotesPayload={notebook.buildNotesPayload}
               onNotesSaved={notebook.markNotesSaved}
+              sortMode={sortMode}
+              setSortMode={setSortMode}
             />
           )}
 

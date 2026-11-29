@@ -1,61 +1,5 @@
 export const A1_Vocabulary = [
   {
-    id: 1,
-    word: "Herzlich willkommen!",
-    translation: "Welcome!",
-    definition: "Ein freundlicher Gruß für Menschen, die neu ankommen.",
-    example: "Herzlich willkommen in unserem Deutschkurs!",
-    exampleTranslation: "Welcome to our German course!",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "willkommen",
-  },
-  {
-    id: 2,
-    word: "Guten Tag.",
-    translation: "Good day. / Hello.",
-    definition: "Ein höflicher Gruß, den man tagsüber benutzt.",
-    example: "Guten Tag, Frau Keser!",
-    exampleTranslation: "Good day, Mrs. Keser!",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "der Tag",
-  },
-  {
-    id: 3,
-    word: "Guten Morgen.",
-    translation: "Good morning.",
-    definition: "Ein Gruß, den man am Morgen benutzt.",
-    example: "Guten Morgen! Wie geht es Ihnen?",
-    exampleTranslation: "Good morning! How are you?",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "der Morgen",
-  },
-  {
-    id: 4,
-    word: "Guten Abend.",
-    translation: "Good evening.",
-    definition: "Ein Gruß, den man am Abend benutzt.",
-    example: "Guten Abend, Herr Keser!",
-    exampleTranslation: "Good evening, Mr. Keser!",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "der Abend",
-  },
-  {
     id: 5,
     word: "Hallo.",
     translation: "Hello. / Hi.",
@@ -68,6 +12,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 115,
   },
   {
     id: 6,
@@ -81,6 +26,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 67.6,
     synonyms: {
       B1: ["sich nennen"],
     },
@@ -98,6 +44,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2090,
   },
   {
     id: 8,
@@ -111,6 +58,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 26300,
   },
   {
     id: 9,
@@ -124,6 +72,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 44.7,
     family: "der Kurs",
     synonyms: {
       B2: ["der Lehrgang"],
@@ -143,6 +92,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 45.7,
     family: "der Anfang",
     synonyms: {
       A2: ["beginnen", "starten"],
@@ -160,6 +110,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 66.1,
     family: "willkommen",
   },
   {
@@ -174,6 +125,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 46.8,
     family: "die Mail",
   },
   {
@@ -188,6 +140,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 457,
   },
   {
     id: 14,
@@ -202,6 +155,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 138,
     family: "der Name",
   },
   {
@@ -217,6 +171,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 257,
     family: "die Familie",
   },
   {
@@ -231,24 +186,8 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 447,
     family: "gehen",
-  },
-  {
-    id: 17,
-    word: "Wie geht's?",
-    translation: "How are you? / How's it going?",
-    definition: "Eine informelle Frage nach dem Befinden einer Person.",
-    example: "Hallo Tom, wie geht's? – Gut, danke!",
-    exampleTranslation: "Hi Tom, how are you? – Good, thanks!",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["Wie geht es dir?"],
-      A2: ["Wie läuft's?"],
-    },
   },
   {
     id: 18,
@@ -264,6 +203,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 46.8,
     family: "hoffen",
   },
   {
@@ -278,6 +218,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1230,
     synonyms: {
       A2: ["super", "prima"],
     },
@@ -295,6 +236,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 295,
     family: "das Land",
   },
   {
@@ -309,6 +251,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 692,
     family: "Deutsch",
   },
   {
@@ -323,6 +266,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 46.8,
     family: "Spanien",
   },
   {
@@ -337,6 +281,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 52.5,
     family: "Polen",
   },
   {
@@ -351,6 +296,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 10.5,
   },
   {
     id: 25,
@@ -364,6 +310,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 20.4,
   },
   {
     id: 26,
@@ -377,6 +324,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 39.8,
     family: "Syrien",
   },
   {
@@ -391,6 +339,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 18.2,
   },
   {
     id: 28,
@@ -405,6 +354,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 214,
   },
   {
     id: 29,
@@ -418,6 +368,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 457,
     family: "die Stadt",
   },
   {
@@ -432,6 +383,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 7.41,
   },
   {
     id: 31,
@@ -445,6 +397,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 513,
     family: "kommen",
   },
   {
@@ -459,6 +412,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 53.7,
     family: "wohnen",
     synonyms: {
       A1: ["leben"],
@@ -476,6 +430,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1620,
     synonyms: {
       B1: ["nun", "momentan"],
     },
@@ -492,6 +447,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 209,
     family: "die Musik",
   },
   {
@@ -506,6 +462,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 5130,
   },
   {
     id: 36,
@@ -520,6 +477,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 6610,
   },
   {
     id: 37,
@@ -535,6 +493,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 51.3,
     synonyms: {
       B1: ["berichten"],
       B2: ["schildern"],
@@ -552,6 +511,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 5.62,
     family: "der Name",
   },
   {
@@ -566,6 +526,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.91,
     family: "die Familie",
     synonyms: {
       A1: ["der Nachname"],
@@ -583,6 +544,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 36.3,
     family: "die Adresse",
   },
   {
@@ -598,6 +560,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 186,
   },
   {
     id: 42,
@@ -611,6 +574,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.82,
     family: "die Nummer",
   },
   {
@@ -625,6 +589,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 15.1,
   },
   {
     id: 44,
@@ -638,6 +603,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 166,
     family: "der Spaß",
     synonyms: {
       B1: ["die Freude"],
@@ -657,6 +623,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 79.4,
     family: "die Nummer",
   },
   {
@@ -671,6 +638,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12.0,
     family: "die Nummer",
   },
   {
@@ -686,6 +654,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 178,
     family: "schreiben",
   },
   {
@@ -701,19 +670,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 49,
-    word: "Auf Wiedersehen.",
-    translation: "Goodbye.",
-    definition: "Ein höflicher Gruß zum Abschied.",
-    example: "Auf Wiedersehen, Herr Keser!",
-    exampleTranslation: "Goodbye, Mr. Keser!",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
+    frequency: 501,
   },
   {
     id: 50,
@@ -727,6 +684,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.31,
     synonyms: {
       B1: ["die Helferin"],
     },
@@ -743,6 +701,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 17.8,
   },
   {
     id: 52,
@@ -756,6 +715,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 60.3,
     synonyms: {
       B2: ["bedauerlich"],
     },
@@ -772,6 +732,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 36.3,
   },
   {
     id: 54,
@@ -785,6 +746,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 93.3,
   },
   {
     id: 55,
@@ -798,6 +760,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 871,
   },
   {
     id: 56,
@@ -811,6 +774,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 525,
   },
   {
     id: 57,
@@ -824,6 +788,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 275,
   },
   {
     id: 58,
@@ -837,6 +802,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 195,
   },
   {
     id: 59,
@@ -850,6 +816,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 135,
   },
   {
     id: 60,
@@ -863,6 +830,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 95.5,
   },
   {
     id: 61,
@@ -876,6 +844,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 95.5,
   },
   {
     id: 62,
@@ -889,6 +858,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 52.5,
   },
   {
     id: 63,
@@ -902,6 +872,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 120,
   },
   {
     id: 64,
@@ -915,6 +886,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 2.14,
     family: "das Land",
   },
   {
@@ -929,6 +901,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 9.12,
     synonyms: {
       A2: ["Ciao."],
     },
@@ -945,6 +918,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 123,
     synonyms: {
       A2: ["zuhören"],
     },
@@ -961,6 +935,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 170,
     family: "lesen",
   },
   {
@@ -977,6 +952,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 135,
     family: "sprechen",
     synonyms: {
       A2: ["reden"],
@@ -995,6 +971,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.14,
     family: "sprechen",
   },
   {
@@ -1009,6 +986,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 27.5,
   },
   {
     id: 71,
@@ -1022,6 +1000,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 5.75,
     family: "markieren",
     synonyms: {
       B1: ["kennzeichnen"],
@@ -1040,6 +1019,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 117,
     family: "kennen",
   },
   {
@@ -1054,6 +1034,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 40.7,
   },
   {
     id: 74,
@@ -1069,6 +1050,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 75.9,
     family: "stellen",
   },
   {
@@ -1083,6 +1065,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.12,
     synonyms: {
       A1: ["markieren"],
     },
@@ -1100,6 +1083,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 14.1,
     family: "der Ball",
   },
   {
@@ -1112,6 +1096,7 @@ export const A1_Vocabulary = [
     thema: "Arbeitsanweisungen",
     level: "A1",
     type: "word",
+    frequency: 1.12,
     priority: "Medium",
     favorite: true,
     synonyms: {"A1":["markieren"]},
@@ -1130,6 +1115,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 64.6,
     family: "antworten",
     synonyms: {
       A2: ["beantworten"],
@@ -1148,6 +1134,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 479,
     synonyms: {
       B1: ["mitteilen"],
       B2: ["äußern"],
@@ -1165,6 +1152,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 105,
     family: "das Foto",
     synonyms: {
       A2: ["das Bild"],
@@ -1183,6 +1171,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 26.3,
     family: "das Rad",
     synonyms: {
       A1: ["das Fahrrad"],
@@ -1200,6 +1189,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 372,
   },
   {
     id: 83,
@@ -1213,6 +1203,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 110,
     family: "antworten",
   },
   {
@@ -1227,6 +1218,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 42.7,
   },
   {
     id: 85,
@@ -1240,6 +1232,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.09,
     family: "die Nummer",
     synonyms: {
       B1: ["die Mobilnummer"],
@@ -1258,6 +1251,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 19.3,
     family: "die Adresse",
   },
   {
@@ -1272,6 +1266,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.89,
   },
   {
     id: 88,
@@ -1285,6 +1280,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 33.9,
     synonyms: {
       B1: ["das Lokal"],
       B2: ["die Gaststätte"],
@@ -1302,6 +1298,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 50.1,
   },
   {
     id: 90,
@@ -1316,6 +1313,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.55,
   },
   {
     id: 91,
@@ -1329,6 +1327,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 46.8,
   },
   {
     id: 92,
@@ -1342,24 +1341,8 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 209,
     family: "danken",
-  },
-  {
-    id: 93,
-    word: "noch einmal",
-    translation: "once again / again",
-    definition: "Eine Wiederholung von etwas.",
-    example: "Bitte noch einmal langsam sprechen!",
-    exampleTranslation: "Please speak slowly once again!",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["nochmal"],
-      B2: ["erneut"],
-    },
   },
   {
     id: 94,
@@ -1373,6 +1356,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 955,
     family: "machen",
     synonyms: {
       A2: ["tun"],
@@ -1390,6 +1374,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 347,
     synonyms: {
       B2: ["gewiss"],
     },
@@ -1406,6 +1391,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2820,
     synonyms: {
       B1: ["besitzen"],
     },
@@ -1422,6 +1408,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 234,
     synonyms: {
       B2: ["die Schwierigkeit"],
     },
@@ -1438,6 +1425,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 5.37,
   },
   {
     id: 99,
@@ -1451,6 +1439,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 5.25,
   },
   {
     id: 100,
@@ -1464,6 +1453,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.34,
   },
   {
     id: 101,
@@ -1477,6 +1467,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.82,
   },
   {
     id: 102,
@@ -1490,6 +1481,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.86,
   },
   {
     id: 103,
@@ -1503,6 +1495,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.89,
   },
   {
     id: 104,
@@ -1516,6 +1509,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 14.8,
   },
   {
     id: 105,
@@ -1529,6 +1523,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.44,
   },
   {
     id: 106,
@@ -1542,6 +1537,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 7.08,
   },
   {
     id: 107,
@@ -1555,6 +1551,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.57,
   },
   {
     id: 108,
@@ -1568,6 +1565,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 5.01,
   },
   {
     id: 109,
@@ -1581,6 +1579,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.24,
   },
   {
     id: 110,
@@ -1594,6 +1593,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.35,
   },
   {
     id: 111,
@@ -1607,6 +1607,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.2,
   },
   {
     id: 112,
@@ -1620,6 +1621,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.91,
   },
   {
     id: 113,
@@ -1633,6 +1635,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 33.9,
   },
   {
     id: 114,
@@ -1646,6 +1649,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 363,
     synonyms: {
       A2: ["natürlich"],
       B1: ["selbstverständlich"],
@@ -1663,6 +1667,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2140,
   },
   {
     id: 116,
@@ -1676,6 +1681,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 331,
   },
   {
     id: 117,
@@ -1689,6 +1695,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 10200,
   },
   {
     id: 118,
@@ -1702,6 +1709,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 138,
     family: "lernen",
     synonyms: {
       B2: ["pauken"],
@@ -1719,6 +1727,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 331,
     synonyms: {
       A2: ["hübsch", "nett"],
     },
@@ -1735,6 +1744,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.57,
     family: "der Kurs",
   },
   {
@@ -1749,6 +1759,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1820,
   },
   {
     id: 122,
@@ -1762,6 +1773,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 6030,
     synonyms: {
       B1: ["ebenfalls", "ebenso"],
     },
@@ -1779,6 +1791,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 117,
     family: "sprechen",
   },
   {
@@ -1793,6 +1806,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 15.5,
     family: "Spanien",
   },
   {
@@ -1807,6 +1821,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 10.7,
     family: "Italien",
   },
   {
@@ -1821,6 +1836,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 77.6,
     family: "England",
   },
   {
@@ -1835,6 +1851,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 174,
     family: "Deutsch",
   },
   {
@@ -1849,6 +1866,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.45,
     synonyms: {
       B1: ["Persisch"],
     },
@@ -1865,6 +1883,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 6.76,
   },
   {
     id: 130,
@@ -1878,6 +1897,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.02,
   },
   {
     id: 131,
@@ -1891,6 +1911,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.07,
     family: "Polen",
   },
   {
@@ -1905,6 +1926,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.72,
   },
   {
     id: 133,
@@ -1918,6 +1940,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 170,
     synonyms: {
       A2: ["ein wenig", "etwas"],
     },
@@ -1934,6 +1957,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 13.2,
     synonyms: {
       B1: ["behaglich"],
     },
@@ -1950,6 +1974,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 38.9,
     synonyms: {
       A2: ["die Website", "die Webseite"],
     },
@@ -1966,6 +1991,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2340,
     synonyms: {
       A1: ["dort"],
     },
@@ -1982,6 +2008,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 7590,
   },
   {
     id: 138,
@@ -1995,6 +2022,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 148,
     synonyms: {
       B2: ["die Furcht"],
     },
@@ -2012,6 +2040,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 45.7,
     family: "der Beruf",
     synonyms: {
       A2: ["der Job"],
@@ -2032,6 +2061,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.47,
     family: "die Informatik",
     synonyms: {
       B2: ["der IT-Spezialist"],
@@ -2049,6 +2079,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.44,
     family: "die Arbeit",
     synonyms: {
       A2: ["der Test", "die Prüfung"],
@@ -2066,6 +2097,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 23.4,
     synonyms: {
       B1: ["das Schulfach"],
     },
@@ -2082,6 +2114,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.0,
     synonyms: {
       B1: ["die Lagerarbeiterin"],
     },
@@ -2098,6 +2131,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 17.4,
     family: "der Lehrer",
     synonyms: {
       B2: ["die Lehrkraft", "die Pädagogin"],
@@ -2115,6 +2149,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 35.5,
     family: "der Schauspieler",
     synonyms: {
       B2: ["der Darsteller"],
@@ -2132,6 +2167,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.78,
     synonyms: {
       C1: ["die Flugzeugführerin"],
     },
@@ -2148,6 +2184,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 18.6,
     family: "die Schule",
   },
   {
@@ -2164,6 +2201,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 14.1,
     synonyms: {
       B1: ["achtgeben"],
     },
@@ -2180,6 +2218,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 30.2,
   },
   {
     id: 150,
@@ -2193,6 +2232,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.85,
     family: "der Beruf",
   },
   {
@@ -2207,6 +2247,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 186,
     family: "das Kind",
   },
   {
@@ -2221,6 +2262,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 162,
   },
   {
     id: 153,
@@ -2234,6 +2276,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 204,
   },
   {
     id: 154,
@@ -2247,6 +2290,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.1,
     family: "zusammen",
     synonyms: {
       B2: ["harmonieren"],
@@ -2265,20 +2309,8 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.1,
     family: "lesen",
-  },
-  {
-    id: 156,
-    word: "laut lesen",
-    translation: "to read aloud",
-    definition: "Einen Text so lesen, dass andere es hören können.",
-    example: "Lesen Sie den Satz bitte laut vor.",
-    exampleTranslation: "Please read the sentence aloud.",
-    thema: "Arbeitsanweisungen",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
   },
   {
     id: 157,
@@ -2294,6 +2326,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.4,
     family: "der Chat",
   },
   {
@@ -2310,6 +2343,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 151,
   },
   {
     id: 159,
@@ -2323,6 +2357,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 33.1,
     synonyms: {
       A1: ["das Handy"],
       B1: ["das Mobiltelefon"],
@@ -2340,6 +2375,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 57.5,
     synonyms: {
       A2: ["blöd", "doof"],
       B1: ["albern"],
@@ -2359,6 +2395,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 4.79,
     synonyms: {
       B1: ["applaudieren"],
     },
@@ -2375,6 +2412,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 28.8,
     synonyms: {
       A2: ["dumm", "doof"],
     },
@@ -2391,6 +2429,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 63.1,
     synonyms: {
       B1: ["die Mitteilung", "die Meldung"],
     },
@@ -2407,6 +2446,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 166,
     synonyms: {
       B2: ["der Begriff"],
     },
@@ -2424,6 +2464,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 112,
     synonyms: {
       B2: ["allerorts"],
     },
@@ -2440,6 +2481,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 42.7,
     synonyms: {
       B1: ["die Auskunft"],
     },
@@ -2456,6 +2498,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 158,
     synonyms: {
       B1: ["der Einfall"],
       B2: ["der Gedanke"],
@@ -2474,6 +2517,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 166,
     family: "das Buch",
   },
   {
@@ -2488,6 +2532,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 21.4,
     synonyms: {
       B1: ["das Notizbuch"],
     },
@@ -2504,6 +2549,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.57,
     synonyms: {
       A1: ["suchen"],
       B2: ["recherchieren"],
@@ -2521,6 +2567,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 69.2,
     synonyms: {
       A2: ["das Smartphone"],
       B1: ["das Mobiltelefon"],
@@ -2538,6 +2585,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 14.8,
     synonyms: {
       B1: ["das Notebook"],
     },
@@ -2554,6 +2602,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 67.6,
     family: "der Tisch",
   },
   {
@@ -2568,6 +2617,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 52.5,
   },
   {
     id: 175,
@@ -2581,6 +2631,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 9.77,
     synonyms: {
       B2: ["die Leuchte"],
     },
@@ -2597,6 +2648,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 40.7,
   },
   {
     id: 177,
@@ -2610,6 +2662,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 10.7,
     family: "der Architekt",
   },
   {
@@ -2624,6 +2677,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 25.7,
   },
   {
     id: 179,
@@ -2637,6 +2691,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 69.2,
     family: "der Kaffee",
   },
   {
@@ -2651,6 +2706,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 10.7,
   },
   {
     id: 181,
@@ -2664,6 +2720,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 33.1,
   },
   {
     id: 182,
@@ -2677,6 +2734,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 63.1,
     synonyms: {
       A2: ["richtig"],
       B2: ["zutreffend"],
@@ -2694,6 +2752,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 17.4,
   },
   {
     id: 184,
@@ -2707,6 +2766,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 200,
     synonyms: {
       A2: ["der Wagen"],
       B1: ["der Pkw"],
@@ -2725,6 +2785,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 389,
     family: "das Geld",
   },
   {
@@ -2739,6 +2800,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 11.0,
     family: "stellen",
     synonyms: {
       B1: ["der Mitarbeiter"],
@@ -2757,6 +2819,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4270,
     synonyms: {
       A2: ["doch"],
       B1: ["jedoch"],
@@ -2775,6 +2838,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 22.4,
     family: "geben",
     synonyms: {
       B1: ["einreichen"],
@@ -2792,6 +2856,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 195,
     synonyms: {
       B1: ["wesentlich"],
       B2: ["bedeutend"],
@@ -2809,6 +2874,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1410,
   },
   {
     id: 191,
@@ -2822,26 +2888,10 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 257,
     family: "das Haus",
     synonyms: {
       B1: ["das Gebäude"],
-    },
-  },
-  {
-    id: 192,
-    word: "aus dem Haus gehen",
-    translation: "to leave the house",
-    definition: "Das Haus verlassen, um nach draußen zu gehen.",
-    example: "Morgens gehe ich früh aus dem Haus.",
-    exampleTranslation: "In the morning I leave the house early.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "gehen",
-    synonyms: {
-      B1: ["das Haus verlassen"],
     },
   },
   {
@@ -2856,6 +2906,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 33.1,
     synonyms: {
       A2: ["Vorsicht"],
       C1: ["Obacht"],
@@ -2873,6 +2924,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 195,
     synonyms: {
       B1: ["präsentieren"],
       B2: ["vorführen"],
@@ -2890,6 +2942,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.03,
     family: "der Kurs",
     synonyms: {
       A1: ["das Klassenzimmer"],
@@ -2908,6 +2961,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 75.9,
   },
   {
     id: 197,
@@ -2921,6 +2975,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 79.4,
   },
   {
     id: 198,
@@ -2935,6 +2990,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.36,
   },
   {
     id: 199,
@@ -2948,6 +3004,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 219,
     synonyms: {
       A2: ["alleine"],
     },
@@ -2964,6 +3021,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 2.57,
     family: "waschen",
   },
   {
@@ -2978,6 +3036,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 45.7,
     family: "der Computer",
     synonyms: {
       A2: ["der PC"],
@@ -2996,6 +3055,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1000,
     synonyms: {
       A2: ["deshalb", "deswegen"],
       B1: ["folglich"],
@@ -3015,6 +3075,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 30.2,
     family: "das Rad",
     synonyms: {
       A1: ["das Rad"],
@@ -3032,6 +3093,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4900,
   },
   {
     id: 205,
@@ -3045,6 +3107,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 269,
     synonyms: {
       B1: ["knapp"],
     },
@@ -3061,6 +3124,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 214,
   },
   {
     id: 207,
@@ -3074,42 +3138,11 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 2.95,
     family: "markieren",
     synonyms: {
       A2: ["das Zeichen"],
       B2: ["die Kennzeichnung"],
-    },
-  },
-  {
-    id: 208,
-    word: "auf Deutsch",
-    translation: "in German",
-    definition: "In der deutschen Sprache.",
-    example: "Wie heißt das auf Deutsch?",
-    exampleTranslation: "What is that called in German?",
-    thema: "Orte & Länder",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "Deutsch",
-  },
-  {
-    id: 209,
-    word: "Vielen Dank!",
-    translation: "Many thanks! / Thank you very much!",
-    definition: "Ein sehr höflicher Ausdruck des Dankes.",
-    example: "Vielen Dank für Ihre Hilfe!",
-    exampleTranslation: "Thank you very much for your help!",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Danke schön!"],
-      B1: ["Besten Dank!"],
-      B2: ["Herzlichen Dank!"],
     },
   },
   {
@@ -3124,23 +3157,11 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.1,
     family: "anrufen",
     synonyms: {
       B1: ["die Mailbox"],
     },
-  },
-  {
-    id: 211,
-    word: "zu dritt",
-    translation: "in a group of three / threesome",
-    definition: "Zu drei Personen zusammen.",
-    example: "Spielen Sie zu dritt.",
-    exampleTranslation: "Play in a group of three.",
-    thema: "Arbeitsanweisungen",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
   },
   {
     id: 212,
@@ -3154,6 +3175,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 30.9,
   },
   {
     id: 213,
@@ -3167,6 +3189,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 72.4,
   },
   {
     id: 214,
@@ -3180,6 +3203,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 380,
     synonyms: {
       A2: ["korrekt"],
       B2: ["zutreffend"],
@@ -3197,6 +3221,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 37.2,
     synonyms: {
       B1: ["defekt"],
       B2: ["beschädigt"],
@@ -3214,6 +3239,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 102,
   },
   {
     id: 217,
@@ -3227,6 +3253,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 174,
   },
   {
     id: 218,
@@ -3240,27 +3267,11 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 525,
     synonyms: {
       A2: ["eventuell"],
       B1: ["möglicherweise"],
       B2: ["womöglich"],
-    },
-  },
-  {
-    id: 219,
-    word: "zu Hause",
-    translation: "at home",
-    definition: "An dem Ort, wo man wohnt.",
-    example: "Ich bin heute zu Hause.",
-    exampleTranslation: "I am at home today.",
-    thema: "Orte & Länder",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["zuhause"],
-      B1: ["daheim"],
     },
   },
   {
@@ -3275,19 +3286,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 221,
-    word: "zu viert",
-    translation: "in a group of four / foursome",
-    definition: "Zu vier Personen zusammen.",
-    example: "Arbeiten Sie zu viert.",
-    exampleTranslation: "Work in a group of four.",
-    thema: "Arbeitsanweisungen",
-    priority: "Low",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
+    frequency: 7760,
   },
   {
     id: 222,
@@ -3301,6 +3300,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 417,
   },
   {
     id: 223,
@@ -3314,6 +3314,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3980,
   },
   {
     id: 224,
@@ -3327,6 +3328,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 60.3,
     family: "sehen",
     synonyms: {
       B1: ["wirken"],
@@ -3344,6 +3346,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 204,
     synonyms: {
       A2: ["demnächst"],
       B1: ["in Kürze"],
@@ -3361,6 +3364,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 141,
     synonyms: {
       A1: ["gerne"],
     },
@@ -3377,6 +3381,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 115,
     synonyms: {
       B1: ["die Musikgruppe"],
     },
@@ -3393,6 +3398,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 324,
     synonyms: {
       B1: ["rasch", "zügig"],
     },
@@ -3409,6 +3415,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4900,
   },
   {
     id: 230,
@@ -3422,6 +3429,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 115,
   },
   {
     id: 231,
@@ -3435,6 +3443,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 355,
   },
   {
     id: 232,
@@ -3448,6 +3457,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 240,
   },
   {
     id: 233,
@@ -3461,6 +3471,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 28.2,
     synonyms: {
       A2: ["belegt"],
     },
@@ -3477,24 +3488,12 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 27.5,
     family: "der Freund",
     synonyms: {
       A2: ["nett"],
       B2: ["liebenswürdig"],
     },
-  },
-  {
-    id: 235,
-    word: "zu zweit",
-    translation: "in pairs / by twos",
-    definition: "Zu zwei Personen zusammen.",
-    example: "Arbeiten Sie zu zweit.",
-    exampleTranslation: "Work in pairs.",
-    thema: "Arbeitsanweisungen",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
   },
   {
     id: 236,
@@ -3508,6 +3507,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 46.8,
   },
   {
     id: 237,
@@ -3521,6 +3521,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 25.1,
     synonyms: {
       B1: ["die Bücherei"],
     },
@@ -3537,6 +3538,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 97.7,
     family: "der Markt",
   },
   {
@@ -3551,6 +3553,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 11.5,
     family: "der Platz",
   },
   {
@@ -3565,6 +3568,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 170,
   },
   {
     id: 241,
@@ -3578,6 +3582,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.57,
   },
   {
     id: 242,
@@ -3591,6 +3596,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 10.7,
     family: "der Gruß",
   },
   {
@@ -3605,6 +3611,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 251,
     family: "die Arbeit",
     synonyms: {
       B1: ["jobben", "tätig sein"],
@@ -3622,6 +3629,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 724,
     synonyms: {
       A1: ["wohnen"],
     },
@@ -3639,6 +3647,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 74.1,
     family: "lieben",
     synonyms: {
       B1: ["liebhaben"],
@@ -3656,6 +3665,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 759,
   },
   {
     id: 247,
@@ -3669,6 +3679,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 3.39,
   },
   {
     id: 248,
@@ -3682,6 +3693,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 6.03,
     synonyms: {
       A2: ["der Kellner", "die Kellnerin"],
     },
@@ -3698,6 +3710,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 200,
     family: "bringen",
     synonyms: {
       A2: ["mitbringen"],
@@ -3715,6 +3728,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12.9,
   },
   {
     id: 251,
@@ -3728,6 +3742,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 25.7,
     synonyms: {
       B2: ["korpulent"],
       C1: ["beleibt"],
@@ -3745,6 +3760,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 6.17,
     synonyms: {
       A2: ["die Diskothek"],
       B1: ["der Club"],
@@ -3762,6 +3778,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.7,
   },
   {
     id: 254,
@@ -3775,6 +3792,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12.3,
   },
   {
     id: 255,
@@ -3788,6 +3806,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.24,
   },
   {
     id: 256,
@@ -3801,6 +3820,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.7,
     synonyms: {
       A2: ["die Limonade"],
     },
@@ -3818,6 +3838,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 32.4,
   },
   {
     id: 258,
@@ -3831,6 +3852,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 10.5,
     family: "der Saft",
   },
   {
@@ -3845,6 +3867,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 28.2,
   },
   {
     id: 260,
@@ -3859,6 +3882,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 209,
     family: "das Wasser",
   },
   {
@@ -3873,6 +3897,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 57.5,
   },
   {
     id: 262,
@@ -3886,6 +3911,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 5.62,
   },
   {
     id: 263,
@@ -3899,6 +3925,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 10.7,
   },
   {
     id: 264,
@@ -3912,6 +3939,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.57,
   },
   {
     id: 265,
@@ -3925,6 +3953,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.15,
   },
   {
     id: 266,
@@ -3938,6 +3967,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 10.2,
     family: "das Brot",
     synonyms: {
       B1: ["die Semmel"],
@@ -3955,6 +3985,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 38.9,
     synonyms: {
       B2: ["das Speiseeis"],
     },
@@ -3971,6 +4002,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.15,
   },
   {
     id: 269,
@@ -3984,6 +4016,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 30.2,
     family: "der Kuchen",
   },
   {
@@ -3998,6 +4031,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.31,
   },
   {
     id: 271,
@@ -4011,6 +4045,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 214,
     family: "das Essen",
     synonyms: {
       B1: ["speisen"],
@@ -4029,6 +4064,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 28.8,
   },
   {
     id: 273,
@@ -4042,6 +4078,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 151,
   },
   {
     id: 274,
@@ -4053,6 +4090,7 @@ export const A1_Vocabulary = [
     thema: "Finanzen",
     level: "A1",
     type: "Word",
+    frequency: 263,
     priority: "High",
     favorite: false,
   },
@@ -4066,6 +4104,7 @@ export const A1_Vocabulary = [
     thema: "Finanzen",
     level: "A1",
     type: "Word",
+    frequency: 23.4,
     priority: "Medium",
     favorite: false,
   },
@@ -4079,6 +4118,7 @@ export const A1_Vocabulary = [
     thema: "Finanzen",
     level: "A1",
     type: "Word",
+    frequency: 263,
     priority: "High",
     favorite: false,
   },
@@ -4092,6 +4132,7 @@ export const A1_Vocabulary = [
     thema: "Finanzen",
     level: "A1",
     type: "Word",
+    frequency: 23.4,
     priority: "Medium",
     favorite: false,
   },
@@ -4107,6 +4148,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2140,
   },
   {
     id: 279,
@@ -4121,6 +4163,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 7.94,
     family: "das Buch",
     synonyms: {
       B2: ["das Lexikon"],
@@ -4140,6 +4183,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 11.0,
   },
   {
     id: 281,
@@ -4153,6 +4197,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12.0,
     family: "kaufen",
     synonyms: {
       B1: ["der Händler"],
@@ -4171,6 +4216,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.81,
     family: "kaufen",
     synonyms: {
       B1: ["die Händlerin"],
@@ -4189,6 +4235,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1380,
     synonyms: {
       B1: ["besonders"],
       B2: ["äußerst"],
@@ -4207,6 +4254,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.55,
     family: "der Saft",
   },
   {
@@ -4221,6 +4269,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.57,
   },
   {
     id: 286,
@@ -4234,6 +4283,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.02,
     family: "der Kuchen",
   },
   {
@@ -4248,6 +4298,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 21.4,
   },
   {
     id: 288,
@@ -4261,6 +4312,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.18,
     family: "das Brot",
   },
   {
@@ -4276,6 +4328,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.93,
     family: "der Kuchen",
   },
   {
@@ -4290,11 +4343,12 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.0,
     family: "die Pizza",
   },
   {
     id: 291,
-    word: "das Salami brötchen, -",
+    word: "das Salamibrötchen, -",
     translation: "salami roll",
     definition: "Ein Brötchen mit Salami belegt.",
     example: "Er kauft sich ein Salamibrötchen.",
@@ -4304,6 +4358,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.98,
     family: "das Brot",
   },
   {
@@ -4318,6 +4373,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.28,
     family: "die Suppe",
   },
   {
@@ -4332,6 +4388,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1050,
   },
   {
     id: 294,
@@ -4345,6 +4402,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 457,
     synonyms: {
       A2: ["mal"],
     },
@@ -4361,6 +4419,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 355,
     family: "zusammen",
     synonyms: {
       A2: ["gemeinsam"],
@@ -4381,6 +4440,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 14.1,
     family: "entschuldigen",
     synonyms: {
       B2: ["um Verzeihung bitten"],
@@ -4398,6 +4458,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 129,
     family: "der Freund",
     synonyms: {
       B1: ["der Kumpel"],
@@ -4416,6 +4477,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 105,
     synonyms: {
       B2: ["fehlerhaft", "unrichtig"],
     },
@@ -4432,6 +4494,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 91.2,
     synonyms: {
       A1: ["allein"],
     },
@@ -4448,6 +4511,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 31.6,
     synonyms: {
       B1: ["erschöpft"],
       B2: ["schläfrig"],
@@ -4465,26 +4529,9 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.04,
     synonyms: {
       B1: ["Urlaub haben"],
-    },
-  },
-  {
-    id: 302,
-    word: "fertig sein / fertig sein mit",
-    translation: "to be finished / ready",
-    definition: "Mit etwas zu Ende sein.",
-    example: "Das Essen ist gleich fertig.",
-    exampleTranslation: "The food will be ready soon.",
-    example2: "Bist du schon mit den Hausaufgaben fertig?",
-    example2Translation: "Are you already finished with your homework?",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["erledigt sein"],
     },
   },
   {
@@ -4499,6 +4546,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 269,
     family: "der Morgen",
   },
   {
@@ -4513,22 +4561,10 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 316,
     synonyms: {
       A2: ["nachher", "danach"],
     },
-  },
-  {
-    id: 305,
-    word: "Wie viele?",
-    translation: "How many?",
-    definition: "Eine Frage nach einer Anzahl.",
-    example: "Wie viele Personen kommen?",
-    exampleTranslation: "How many people are coming?",
-    thema: "Grammatik-Grundlagen",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
   },
   {
     id: 306,
@@ -4542,6 +4578,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 110,
     synonyms: {
       A2: ["super", "prima"],
       B1: ["großartig", "fantastisch"],
@@ -4560,6 +4597,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 21.9,
   },
   {
     id: 308,
@@ -4573,6 +4611,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 214,
     family: "das Essen",
     synonyms: {
       B1: ["die Mahlzeit"],
@@ -4591,6 +4630,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 240,
     synonyms: {
       B2: ["bedauerlicherweise"],
     },
@@ -4607,6 +4647,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.74,
     family: "das Foto",
     synonyms: {
       A2: ["die Kamera"],
@@ -4624,6 +4665,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.0,
     family: "der Kurs",
     synonyms: {
       A2: ["die Party"],
@@ -4642,6 +4684,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 97.7,
     family: "der Freund",
     synonyms: {
       B1: ["die Partnerin"],
@@ -4659,6 +4702,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 145,
     family: "brauchen",
     synonyms: {
       B1: ["benötigen"],
@@ -4676,6 +4720,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 31.6,
     family: "das Brot",
   },
   {
@@ -4690,6 +4735,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 26.3,
   },
   {
     id: 316,
@@ -4703,6 +4749,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.32,
     family: "die Olive",
   },
   {
@@ -4717,6 +4764,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 61.7,
     synonyms: {
       A2: ["glücklich", "fröhlich"],
       B1: ["erfreut"],
@@ -4734,6 +4782,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 5.13,
     family: "die Wurst",
   },
   {
@@ -4746,6 +4795,7 @@ export const A1_Vocabulary = [
     thema: "Finanzen",
     level: "A1",
     type: "Word",
+    frequency: 4.37,
     family: "das Geld",
     priority: "Medium",
     favorite: false,
@@ -4762,6 +4812,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 240,
     family: "die Woche",
   },
   {
@@ -4774,6 +4825,7 @@ export const A1_Vocabulary = [
     thema: "Finanzen",
     level: "A1",
     type: "Word",
+    frequency: 4.37,
     family: "das Geld",
     priority: "Medium",
     favorite: false,
@@ -4790,6 +4842,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 74.1,
   },
   {
     id: 323,
@@ -4803,6 +4856,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 43.7,
   },
   {
     id: 324,
@@ -4816,6 +4870,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 49.0,
   },
   {
     id: 325,
@@ -4829,6 +4884,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 44.7,
   },
   {
     id: 326,
@@ -4842,6 +4898,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 81.3,
   },
   {
     id: 327,
@@ -4855,6 +4912,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 85.1,
   },
   {
     id: 328,
@@ -4868,6 +4926,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 102,
   },
   {
     id: 329,
@@ -4881,6 +4940,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 46.8,
     family: "besuchen",
     synonyms: {
       B2: ["aufsuchen"],
@@ -4898,6 +4958,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.72,
     family: "frühstücken",
   },
   {
@@ -4912,6 +4973,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 33.1,
     synonyms: {
       B1: ["zubereiten"],
     },
@@ -4928,6 +4990,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 224,
     synonyms: {
       B1: ["genügend", "ausreichend"],
     },
@@ -4944,6 +5007,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 49.0,
     synonyms: {
       A2: ["der Laden"],
     },
@@ -4960,6 +5024,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 25.1,
   },
   {
     id: 335,
@@ -4973,6 +5038,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 9.55,
     synonyms: {
       A1: ["anrufen"],
     },
@@ -4989,25 +5055,8 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.55,
     family: "das Meeting",
-  },
-  {
-    id: 337,
-    word: "Sport machen",
-    translation: "to do sports",
-    definition: "Körperliche Bewegung und Training betreiben.",
-    example: "Ich mache dreimal pro Woche Sport.",
-    exampleTranslation: "I do sports three times a week.",
-    thema: "Freizeit & Kultur",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "der Sport",
-    synonyms: {
-      A2: ["Sport treiben"],
-      B2: ["sich sportlich betätigen"],
-    },
   },
   {
     id: 338,
@@ -5021,6 +5070,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 372,
     family: "die Arbeit",
     synonyms: {
       A2: ["der Job"],
@@ -5039,6 +5089,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 41.1,
     family: "die Mail",
     synonyms: {
       A1: ["die Mail"],
@@ -5056,6 +5107,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.29,
     family: "das Meeting",
   },
   {
@@ -5070,6 +5122,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 31.6,
     family: "frühstücken",
   },
   {
@@ -5084,6 +5137,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 282,
     synonyms: {
       B1: ["die Erzählung"],
     },
@@ -5100,6 +5154,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 102,
     family: "der Ball",
   },
   {
@@ -5114,25 +5169,9 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 468,
     synonyms: {
       A2: ["niemals"],
-    },
-  },
-  {
-    id: 345,
-    word: "jeden Tag",
-    translation: "every day",
-    definition: "An jedem einzelnen Tag.",
-    example: "Ich lerne jeden Tag Deutsch.",
-    exampleTranslation: "I learn German every day.",
-    thema: "Zeit & Jahreszeiten",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "der Tag",
-    synonyms: {
-      A2: ["täglich"],
     },
   },
   {
@@ -5147,6 +5186,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 468,
     family: "die Uhr",
   },
   {
@@ -5161,6 +5201,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 9.33,
     family: "die Uhr",
   },
   {
@@ -5175,6 +5216,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 64.6,
   },
   {
     id: 349,
@@ -5188,6 +5230,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 63.1,
     family: "das Gespräch",
     synonyms: {
       B1: ["die Unterhaltung"],
@@ -5206,6 +5249,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 6.46,
     family: "das Meeting",
     synonyms: {
       A2: ["das Treffen"],
@@ -5224,6 +5268,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.65,
     family: "die Konferenz",
   },
   {
@@ -5238,6 +5283,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.09,
   },
   {
     id: 353,
@@ -5251,6 +5297,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 148,
   },
   {
     id: 354,
@@ -5264,20 +5311,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 355,
-    word: "um wie viel Uhr?",
-    translation: "at what time?",
-    definition: "Frage nach der konkreten Uhrzeit.",
-    example: "Um wie viel Uhr kommst du?",
-    exampleTranslation: "At what time are you coming?",
-    thema: "Grammatik-Grundlagen",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "die Uhr",
+    frequency: 2880,
   },
   {
     id: 356,
@@ -5291,6 +5325,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 141,
   },
   {
     id: 357,
@@ -5304,6 +5339,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 490,
     family: "der Tag",
   },
   {
@@ -5319,6 +5355,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 977,
     family: "die Zeit",
   },
   {
@@ -5333,6 +5370,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.62,
     family: "die Zeit",
   },
   {
@@ -5347,6 +5385,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 269,
     family: "der Morgen",
   },
   {
@@ -5361,6 +5400,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 100,
     synonyms: {
       B1: ["siegen"],
     },
@@ -5377,6 +5417,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 10.7,
     family: "der Mittag",
   },
   {
@@ -5393,6 +5434,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 132,
     synonyms: {
       A2: ["denken"],
       B1: ["meinen"],
@@ -5411,6 +5453,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 19.5,
     family: "der Mittag",
   },
   {
@@ -5425,6 +5468,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 389,
     synonyms: {
       A2: ["sofort"],
       B2: ["identisch", "umgehend"],
@@ -5442,6 +5486,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 36.3,
     family: "der Mittag",
   },
   {
@@ -5454,6 +5499,7 @@ export const A1_Vocabulary = [
     thema: "Reisen & Verkehr",
     level: "A1",
     type: "Word",
+    frequency: 219,
     family: "halten",
     priority: "High",
     favorite: true,
@@ -5471,6 +5517,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 209,
     family: "der Abend",
   },
   {
@@ -5485,6 +5532,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 56.2,
     family: "das Haus",
     synonyms: {
       B1: ["die Klinik"],
@@ -5503,6 +5551,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 229,
     family: "die Nacht",
   },
   {
@@ -5517,6 +5566,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 17400,
   },
   {
     id: 372,
@@ -5530,6 +5580,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 158,
     family: "fahren",
     synonyms: {
       A2: ["reisen"],
@@ -5547,6 +5598,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 66.1,
   },
   {
     id: 374,
@@ -5560,6 +5612,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 58.9,
   },
   {
     id: 375,
@@ -5575,6 +5628,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 15.8,
     family: "waschen",
     synonyms: {
       B1: ["reinigen", "säubern"],
@@ -5592,6 +5646,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 170,
     synonyms: {
       B1: ["das Netz"],
     },
@@ -5608,6 +5663,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 170,
   },
   {
     id: 378,
@@ -5621,6 +5677,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 20.0,
     family: "die Pizza",
   },
   {
@@ -5635,6 +5692,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.66,
     synonyms: {
       B2: ["informell"],
     },
@@ -5651,6 +5709,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 120,
     family: "die Stunde",
   },
   {
@@ -5665,6 +5724,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.31,
     family: "die Stunde",
   },
   {
@@ -5679,6 +5739,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2040,
   },
   {
     id: 383,
@@ -5692,6 +5753,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3630,
   },
   {
     id: 384,
@@ -5705,6 +5767,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 45.7,
   },
   {
     id: 385,
@@ -5718,6 +5781,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 93.3,
     family: "der Sport",
   },
   {
@@ -5732,6 +5796,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12.6,
     synonyms: {
       A2: ["die Jeanshose"],
     },
@@ -5748,6 +5813,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 61.7,
   },
   {
     id: 388,
@@ -5761,6 +5827,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.29,
     family: "öffnen",
     synonyms: {
       B2: ["die Geschäftszeit"],
@@ -5778,6 +5845,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.98,
     synonyms: {
       A2: ["das Fitnesscenter"],
       B1: ["das Sportstudio"],
@@ -5795,6 +5863,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 30.9,
     family: "öffnen",
     synonyms: {
       A1: ["offen"],
@@ -5812,6 +5881,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 52.5,
     family: "schließen",
     synonyms: {
       A1: ["zu"],
@@ -5829,6 +5899,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.08,
     family: "die Aktivität",
     synonyms: {
       A2: ["das Hobby"],
@@ -5847,6 +5918,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 5.62,
     synonyms: {
       B1: ["ordnen"],
     },
@@ -5864,6 +5936,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 9.77,
     family: "einladen",
   },
   {
@@ -5878,6 +5951,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 17.0,
   },
   {
     id: 396,
@@ -5891,6 +5965,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 21.4,
     family: "kaufen",
     synonyms: {
       A1: ["kaufen"],
@@ -5909,6 +5984,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 52.5,
     family: "sehen",
   },
   {
@@ -5923,6 +5999,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 19.5,
     family: "anrufen",
     synonyms: {
       A1: ["telefonieren"],
@@ -5940,6 +6017,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 120,
     family: "wohnen",
     synonyms: {
       B2: ["das Apartment"],
@@ -5957,6 +6035,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.38,
   },
   {
     id: 401,
@@ -5970,6 +6049,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 93.3,
     synonyms: {
       B2: ["die Vorstellung", "die Vermutung"],
     },
@@ -5987,22 +6067,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 403,
-    word: "leid tun",
-    translation: "to be sorry",
-    definition: "Bedauern über etwas ausdrücken.",
-    example: "Es tut mir leid.",
-    exampleTranslation: "I am sorry.",
-    thema: "Gefühle",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["bedauern"],
-    },
+    frequency: 42.7,
   },
   {
     id: 404,
@@ -6016,6 +6081,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2240,
     synonyms: {
       A2: ["danach"],
       B1: ["anschließend"],
@@ -6034,6 +6100,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 14.8,
     family: "der Markt",
     synonyms: {
       B2: ["der Lebensmittelmarkt"],
@@ -6051,6 +6118,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 45.7,
   },
   {
     id: 407,
@@ -6064,6 +6132,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 12.6,
     family: "die Wurst",
   },
   {
@@ -6078,6 +6147,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.09,
     family: "das Wasser",
   },
   {
@@ -6092,6 +6162,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 36.3,
     synonyms: {
       A2: ["kühl"],
     },
@@ -6108,6 +6179,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.02,
     family: "die Olive",
   },
   {
@@ -6122,6 +6194,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 813,
   },
   {
     id: 412,
@@ -6135,6 +6208,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 5.5,
     family: "die Kartoffel",
   },
   {
@@ -6149,6 +6223,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.8,
   },
   {
     id: 414,
@@ -6162,6 +6237,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 17.0,
   },
   {
     id: 415,
@@ -6175,6 +6251,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 20.0,
   },
   {
     id: 416,
@@ -6188,6 +6265,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 21.4,
   },
   {
     id: 417,
@@ -6201,6 +6279,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.07,
   },
   {
     id: 418,
@@ -6214,6 +6293,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 7.08,
   },
   {
     id: 419,
@@ -6227,6 +6307,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12.6,
     family: "der Salat",
   },
   {
@@ -6241,6 +6322,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 49.0,
     synonyms: {
       B2: ["erkrankt"],
     },
@@ -6257,6 +6339,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 117,
   },
   {
     id: 422,
@@ -6270,6 +6353,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 13.2,
   },
   {
     id: 423,
@@ -6284,6 +6368,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 15.1,
   },
   {
     id: 424,
@@ -6297,6 +6382,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 16.2,
     family: "das Kilo",
   },
   {
@@ -6311,6 +6397,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 26.3,
   },
   {
     id: 426,
@@ -6324,6 +6411,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 7.41,
     synonyms: {
       A2: ["das Paket"],
     },
@@ -6340,6 +6428,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 57.5,
   },
   {
     id: 428,
@@ -6353,6 +6442,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 389,
     synonyms: {
       B1: ["lange Zeit"],
     },
@@ -6369,6 +6459,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.72,
     synonyms: {
       B2: ["die Konfitüre"],
     },
@@ -6385,6 +6476,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 37.2,
     synonyms: {
       B2: ["kostspielig"],
     },
@@ -6401,6 +6493,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 575,
   },
   {
     id: 432,
@@ -6414,6 +6507,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 56.2,
     synonyms: {
       B2: ["der Verweis"],
     },
@@ -6430,6 +6524,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 2.45,
     family: "machen",
     synonyms: {
       A1: ["schließen"],
@@ -6448,6 +6543,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.1,
     family: "die Mail",
     synonyms: {
       A2: ["der Anrufbeantworter"],
@@ -6465,6 +6561,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.78,
     family: "der Salat",
   },
   {
@@ -6479,6 +6576,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.42,
     family: "der Salat",
   },
   {
@@ -6493,6 +6591,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 24.5,
     family: "einladen",
   },
   {
@@ -6507,6 +6606,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 13.8,
     family: "das Essen",
     synonyms: {
       A2: ["das Abendbrot"],
@@ -6525,6 +6625,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.07,
     family: "der Tisch",
   },
   {
@@ -6539,6 +6640,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 11.0,
     family: "bringen",
   },
   {
@@ -6553,6 +6655,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 7.08,
   },
   {
     id: 442,
@@ -6566,6 +6669,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 4.79,
     synonyms: {
       A2: ["lecker"],
       B1: ["schmackhaft"],
@@ -6584,6 +6688,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 55.0,
     synonyms: {
       A2: ["super", "toll"],
       B1: ["klasse", "großartig"],
@@ -6601,6 +6706,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 50.1,
     synonyms: {
       B1: ["gernhaben"],
     },
@@ -6617,6 +6723,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2880,
   },
   {
     id: 446,
@@ -6630,6 +6737,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 282,
     synonyms: {
       A2: ["vor allem"],
       B1: ["insbesondere", "speziell"],
@@ -6647,6 +6755,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 11.0,
   },
   {
     id: 448,
@@ -6660,6 +6769,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 15.8,
   },
   {
     id: 449,
@@ -6673,6 +6783,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1620,
     synonyms: {
       B1: ["stets", "ständig"],
     },
@@ -6689,6 +6800,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 302,
     synonyms: {
       A2: ["häufig"],
       B1: ["öfters"],
@@ -6706,6 +6818,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 155,
     synonyms: {
       A2: ["ab und zu"],
       B1: ["gelegentlich"],
@@ -6724,6 +6837,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 115,
     synonyms: {
       B1: ["wenigstens", "zumindest"],
     },
@@ -6740,6 +6854,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.35,
     family: "das Brot",
     synonyms: {
       B1: ["die Brotzeit"],
@@ -6757,6 +6872,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.74,
   },
   {
     id: 455,
@@ -6770,6 +6886,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 8.51,
     synonyms: {
       A1: ["die Tasse"],
     },
@@ -6786,6 +6903,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 251,
     synonyms: {
       B1: ["machbar"],
       B2: ["denkbar"],
@@ -6803,6 +6921,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 42.7,
     synonyms: {
       B1: ["die Unterbrechung"],
       B2: ["die Rast"],
@@ -6820,22 +6939,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 459,
-    word: "zum Beispiel (z. B.)",
-    translation: "for example",
-    definition: "Ein Ausdruck, um ein Beispiel zu nennen.",
-    example: "Es gibt viele Sprachen, zum Beispiel Deutsch.",
-    exampleTranslation: "There are many languages, for example German.",
-    thema: "Grammatik",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["beispielsweise"],
-    },
+    frequency: 4.57,
   },
   {
     id: 460,
@@ -6849,6 +6953,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 263,
     family: "kommen",
     synonyms: {
       A2: ["erhalten", "kriegen"],
@@ -6866,6 +6971,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 282,
     family: "nehmen",
   },
   {
@@ -6880,6 +6986,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 182,
     family: "die Eltern",
   },
   {
@@ -6894,6 +7001,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 162,
     family: "der Vater",
   },
   {
@@ -6908,6 +7016,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 182,
     family: "die Mutter",
   },
   {
@@ -6922,6 +7031,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 759,
   },
   {
     id: 466,
@@ -6935,6 +7045,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 11.7,
   },
   {
     id: 467,
@@ -6948,6 +7059,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 102,
   },
   {
     id: 468,
@@ -6961,6 +7073,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 58.9,
   },
   {
     id: 469,
@@ -6974,6 +7087,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 8.51,
     family: "die Eltern",
   },
   {
@@ -6988,6 +7102,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 11.7,
     family: "der Vater",
   },
   {
@@ -7002,6 +7117,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 174,
   },
   {
     id: 472,
@@ -7015,6 +7131,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 9.55,
     family: "die Mutter",
   },
   {
@@ -7029,6 +7146,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3550,
     synonyms: {
       A2: ["immer noch"],
       B1: ["weiterhin"],
@@ -7046,6 +7164,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 20.0,
     synonyms: {
       B1: ["die Zensur"],
       B2: ["die Bewertung"],
@@ -7063,6 +7182,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3310,
     synonyms: {
       B1: ["bloß"],
       B2: ["lediglich"],
@@ -7080,6 +7200,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 19.1,
   },
   {
     id: 477,
@@ -7093,6 +7214,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 15.1,
   },
   {
     id: 478,
@@ -7106,6 +7228,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3160,
   },
   {
     id: 479,
@@ -7119,6 +7242,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 537,
     synonyms: {
       A2: ["der Ehemann"],
     },
@@ -7135,6 +7259,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 97.7,
     synonyms: {
       A1: ["geöffnet"],
     },
@@ -7151,6 +7276,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 85.1,
   },
   {
     id: 482,
@@ -7164,6 +7290,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 52.5,
     synonyms: {
       B1: ["die Grünanlage"],
     },
@@ -7180,6 +7307,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12.9,
   },
   {
     id: 484,
@@ -7193,6 +7321,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 45.7,
     family: "fliegen",
   },
   {
@@ -7207,6 +7336,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 398,
     synonyms: {
       B1: ["entdecken"],
     },
@@ -7223,6 +7353,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 4.47,
   },
   {
     id: 487,
@@ -7236,6 +7367,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 57.5,
     synonyms: {
       A2: ["der Fotoapparat"],
     },
@@ -7252,6 +7384,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 63.1,
     family: "der Partner",
     synonyms: {
       A2: ["der Freund"],
@@ -7270,6 +7403,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 6.92,
     family: "der Partner",
     synonyms: {
       A2: ["die Freundin"],
@@ -7288,6 +7422,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 30.2,
     family: "süß",
     synonyms: {
       A2: ["niedlich", "lieb"],
@@ -7306,6 +7441,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 66.1,
     family: "das Auge",
   },
   {
@@ -7320,6 +7456,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.02,
     family: "das Auge",
   },
   {
@@ -7334,6 +7471,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.91,
     family: "lieben",
   },
   {
@@ -7348,6 +7486,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 60.3,
     synonyms: {
       A2: ["geschehen"],
       B1: ["vorkommen"],
@@ -7366,6 +7505,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 32.4,
   },
   {
     id: 496,
@@ -7379,6 +7519,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 56.2,
   },
   {
     id: 497,
@@ -7392,6 +7533,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 44.7,
   },
   {
     id: 498,
@@ -7405,6 +7547,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 85.1,
   },
   {
     id: 499,
@@ -7418,6 +7561,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 26.9,
     synonyms: {
       C1: ["das Ross"],
     },
@@ -7434,6 +7578,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.88,
     family: "die Karte",
     synonyms: {
       B1: ["die Ansichtskarte"],
@@ -7451,6 +7596,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 562,
   },
   {
     id: 502,
@@ -7464,6 +7610,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 17.0,
   },
   {
     id: 503,
@@ -7477,6 +7624,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 7.76,
     synonyms: {
       B1: ["das Plakat"],
     },
@@ -7493,6 +7641,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 145,
     synonyms: {
       B2: ["betagt"],
     },
@@ -7509,6 +7658,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 186,
   },
   {
     id: 506,
@@ -7522,6 +7672,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 692,
     family: "das Jahr",
   },
   {
@@ -7536,6 +7687,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 5.37,
     synonyms: {
       A2: ["der Pulli"],
     },
@@ -7552,6 +7704,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.27,
     synonyms: {
       B1: ["das Ratespiel"],
     },
@@ -7568,6 +7721,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 19.5,
     synonyms: {
       B1: ["empfehlen", "schätzen"],
       B2: ["vermuten"],
@@ -7585,6 +7739,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.45,
   },
   {
     id: 511,
@@ -7598,6 +7753,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 36.3,
     synonyms: {
       B2: ["der Alleinstehende"],
     },
@@ -7614,6 +7770,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 51.3,
     synonyms: {
       B2: ["der Säugling"],
     },
@@ -7630,6 +7787,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 17.8,
     synonyms: {
       B1: ["die Freizeitaktivität"],
       B2: ["die Freizeitbeschäftigung"],
@@ -7647,6 +7805,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 5.01,
     synonyms: {
       A1: ["einkaufen"],
     },
@@ -7663,22 +7822,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 516,
-    word: "recht haben",
-    translation: "to be right",
-    definition: "Mit einer Aussage richtig liegen.",
-    example: "Du hast recht.",
-    exampleTranslation: "You are right.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B2: ["richtigliegen"],
-    },
+    frequency: 14.8,
   },
   {
     id: 517,
@@ -7692,6 +7836,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 174,
     synonyms: {
       A2: ["das Ding"],
       B2: ["die Angelegenheit"],
@@ -7709,6 +7854,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 135,
     synonyms: {
       B1: ["mies", "übel"],
       B2: ["mangelhaft"],
@@ -7726,6 +7872,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2190,
     synonyms: {
       A2: ["bereits"],
     },
@@ -7742,6 +7889,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 2.09,
     family: "der Erzieher",
     synonyms: {
       B1: ["die Kindergärtnerin"],
@@ -7759,6 +7907,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.69,
   },
   {
     id: 522,
@@ -7772,6 +7921,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.15,
     family: "der Architekt",
   },
   {
@@ -7786,22 +7936,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 524,
-    word: "du sagen",
-    translation: "to say 'du' / to address informally",
-    definition: "Jemanden mit dem vertrauten 'du' ansprechen.",
-    example: "Können wir du sagen? – Ja, gerne.",
-    exampleTranslation: "Can we use 'du' with each other? – Yes, gladly.",
-    thema: "Soziales & Kontakt",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["duzen"],
-    },
+    frequency: 63.1,
   },
   {
     id: 525,
@@ -7815,6 +7950,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.9,
     synonyms: {
       B1: ["die Staatsangehörigkeit"],
     },
@@ -7831,6 +7967,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12.6,
     family: "Italien",
   },
   {
@@ -7845,6 +7982,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 372,
     family: "Deutsch",
   },
   {
@@ -7859,6 +7997,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 7.59,
     family: "Polen",
   },
   {
@@ -7873,6 +8012,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 6.76,
     family: "Syrien",
   },
   {
@@ -7888,6 +8028,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.78,
     family: "die Eltern",
   },
   {
@@ -7902,6 +8043,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 490,
     family: "sehen",
     synonyms: {
       A2: ["schauen"],
@@ -7920,6 +8062,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 234,
     synonyms: {
       B2: ["verbleiben", "verweilen"],
     },
@@ -7936,6 +8079,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 309,
   },
   {
     id: 534,
@@ -7949,27 +8093,9 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12.6,
     synonyms: {
       A2: ["holen"],
-    },
-  },
-  {
-    id: 535,
-    word: "spazieren gehen",
-    translation: "to go for a walk",
-    definition: "Zum Vergnügen zu Fuß gehen.",
-    example: "Wir gehen sonntags immer spazieren.",
-    exampleTranslation: "We always go for a walk on Sundays.",
-    thema: "Freizeit & Kultur",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "gehen",
-    synonyms: {
-      A2: ["einen Spaziergang machen"],
-      B1: ["bummeln"],
-      C1: ["flanieren"],
     },
   },
   {
@@ -7984,6 +8110,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 603,
   },
   {
     id: 537,
@@ -7997,6 +8124,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1320,
     synonyms: {
       B1: ["in der Lage sein"],
       C1: ["vermögen"],
@@ -8014,6 +8142,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 18.2,
     family: "machen",
     synonyms: {
       A2: ["teilnehmen"],
@@ -8033,6 +8162,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 4.47,
     synonyms: {
       A2: ["das Plätzchen"],
       B1: ["das Gebäck"],
@@ -8050,6 +8180,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 8.71,
   },
   {
     id: 541,
@@ -8063,6 +8194,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 309,
     family: "spielen",
   },
   {
@@ -8078,6 +8210,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.1,
     family: "das Haus",
   },
   {
@@ -8092,6 +8225,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 138,
     family: "kaufen",
     synonyms: {
       A2: ["einkaufen"],
@@ -8110,6 +8244,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 5.01,
     synonyms: {
       B1: ["anbringen"],
     },
@@ -8126,6 +8261,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 7.41,
     synonyms: {
       B1: ["ausbessern"],
       B2: ["instand setzen"],
@@ -8143,6 +8279,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 288,
     family: "der Platz",
     synonyms: {
       A2: ["der Ort"],
@@ -8161,6 +8298,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 263,
     family: "spielen",
   },
   {
@@ -8175,6 +8313,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 63.1,
     synonyms: {
       A2: ["spannend"],
       B2: ["fesselnd"],
@@ -8192,6 +8331,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 26.3,
     synonyms: {
       B1: ["öde"],
       B2: ["eintönig"],
@@ -8209,6 +8349,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 50.1,
     synonyms: {
       A1: ["freundlich"],
       A2: ["sympathisch", "lieb"],
@@ -8227,6 +8368,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 195,
     synonyms: {
       B1: ["schließlich"],
       B2: ["letztlich"],
@@ -8244,6 +8386,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 9.77,
     family: "die Suppe",
   },
   {
@@ -8258,6 +8401,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 603,
     synonyms: {
       A1: ["da"],
     },
@@ -8274,37 +8418,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 555,
-    word: "Spaß haben",
-    translation: "to have fun",
-    definition: "Freude an einer Aktivität haben.",
-    example: "Wir haben viel Spaß im Deutschkurs.",
-    exampleTranslation: "We have a lot of fun in the German course.",
-    thema: "Freizeit & Kultur",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "der Spaß",
-    synonyms: {
-      B1: ["sich amüsieren"],
-    },
-  },
-  {
-    id: 556,
-    word: "Glück haben",
-    translation: "to be lucky",
-    definition: "In einer Situation begünstigt sein.",
-    example: "Du hast im Spiel Glück gehabt.",
-    exampleTranslation: "You were lucky in the game.",
-    thema: "Gefühle",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "das Glück",
+    frequency: 5.37,
   },
   {
     id: 557,
@@ -8318,6 +8432,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 7.41,
     family: "süß",
     synonyms: {
       B2: ["die Naschereien"],
@@ -8335,6 +8450,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 37.2,
     synonyms: {
       A2: ["der Kurs"],
       B2: ["die Lehrveranstaltung"],
@@ -8352,6 +8468,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 178,
     synonyms: {
       A2: ["die Verabredung"],
       B2: ["die Zusammenkunft"],
@@ -8367,6 +8484,7 @@ export const A1_Vocabulary = [
     thema: "Feste",
     level: "A1",
     type: "Word",
+    frequency: 30.2,
     priority: "High",
     favorite: true,
     synonyms: { B1: ["die Trauung"], C1: ["die Vermählung"] },
@@ -8383,6 +8501,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 8.51,
     synonyms: {
       A2: ["nett"],
       B1: ["angenehm"],
@@ -8401,6 +8520,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.31,
     family: "das Zimmer",
   },
   {
@@ -8415,6 +8535,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.57,
     family: "das Zimmer",
     synonyms: {
       A2: ["das Büro"],
@@ -8432,6 +8553,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 11.5,
   },
   {
     id: 565,
@@ -8445,6 +8567,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 95.5,
   },
   {
     id: 566,
@@ -8458,6 +8581,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 115,
     synonyms: {
       A1: ["das Badezimmer"],
     },
@@ -8474,6 +8598,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 46.8,
   },
   {
     id: 568,
@@ -8487,6 +8612,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 229,
   },
   {
     id: 569,
@@ -8500,6 +8626,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 13.5,
     family: "die Toilette",
     synonyms: {
       A1: ["das WC"],
@@ -8518,6 +8645,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.35,
     family: "die Toilette",
     synonyms: {
       A2: ["das Damen-WC"],
@@ -8535,6 +8663,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.2,
     family: "die Toilette",
     synonyms: {
       A2: ["das Herren-WC"],
@@ -8552,6 +8681,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 87.1,
   },
   {
     id: 573,
@@ -8565,6 +8695,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 15.1,
     family: "der Tisch",
   },
   {
@@ -8579,6 +8710,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 43.7,
     synonyms: {
       A2: ["unglücklich"],
       B2: ["betrübt", "niedergeschlagen"],
@@ -8596,6 +8728,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 18.8,
     synonyms: {
       A2: ["das Shirt"],
     },
@@ -8612,6 +8745,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.62,
   },
   {
     id: 577,
@@ -8625,6 +8759,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.87,
   },
   {
     id: 578,
@@ -8638,6 +8773,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 5.75,
     family: "waschen",
   },
   {
@@ -8652,6 +8788,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 16.2,
   },
   {
     id: 580,
@@ -8665,6 +8802,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.45,
     synonyms: {
       B1: ["das Spülbecken"],
     },
@@ -8681,6 +8819,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.75,
     family: "der Kaffee",
   },
   {
@@ -8695,23 +8834,11 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 21.9,
     synonyms: {
       A2: ["trainieren"],
       B2: ["einüben"],
     },
-  },
-  {
-    id: 583,
-    word: "es gibt",
-    translation: "there is / there are",
-    definition: "Das Vorhandensein von etwas ausdrücken.",
-    example: "Es gibt eine schöne Küche in der Wohnung.",
-    exampleTranslation: "There is a nice kitchen in the apartment.",
-    thema: "Grammatik",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
   },
   {
     id: 584,
@@ -8725,6 +8852,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 229,
     synonyms: {
       A2: ["modern"],
       B2: ["neuartig"],
@@ -8742,6 +8870,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2450,
   },
   {
     id: 586,
@@ -8755,6 +8884,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.23,
     synonyms: {
       A2: ["altmodisch"],
       B2: ["veraltet"],
@@ -8773,6 +8903,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 57.5,
     synonyms: {
       A2: ["leise", "still"],
       B2: ["gelassen"],
@@ -8790,6 +8921,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 49.0,
   },
   {
     id: 589,
@@ -8803,6 +8935,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1000,
     synonyms: {
       B1: ["reichlich"],
       B2: ["zahlreich"],
@@ -8820,6 +8953,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 562,
     synonyms: {
       A2: ["wieso", "weshalb"],
       B2: ["weswegen"],
@@ -8837,6 +8971,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 162,
   },
   {
     id: 592,
@@ -8850,6 +8985,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 87.1,
   },
   {
     id: 593,
@@ -8863,6 +8999,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3090,
   },
   {
     id: 594,
@@ -8876,6 +9013,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 36.3,
     synonyms: {
       B1: ["die Annonce"],
       B2: ["das Inserat"],
@@ -8893,6 +9031,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 9.55,
     synonyms: {
       B1: ["aufwecken"],
     },
@@ -8909,6 +9048,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 6.76,
     family: "der Meter",
   },
   {
@@ -8923,6 +9063,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 251,
     synonyms: {
       B1: ["fern", "entfernt"],
     },
@@ -8939,6 +9080,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 19.5,
     family: "der Platz",
     synonyms: {
       B1: ["der Stellplatz"],
@@ -8956,6 +9098,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 53.7,
   },
   {
     id: 600,
@@ -8969,6 +9112,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 562,
   },
   {
     id: 601,
@@ -8982,6 +9126,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 107,
   },
   {
     id: 602,
@@ -8995,6 +9140,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 69.2,
     family: "die Lust",
     synonyms: {
       A2: ["witzig", "komisch"],
@@ -9013,6 +9159,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 18.2,
     synonyms: {
       A2: ["günstig"],
       B1: ["preiswert"],
@@ -9031,40 +9178,11 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 186,
     family: "der Anfang",
     synonyms: {
       A2: ["der Beginn", "der Start"],
     },
-  },
-  {
-    id: 605,
-    word: "am Anfang",
-    translation: "at the beginning",
-    definition: "Zu Beginn einer Sache.",
-    example: "Am Anfang lernen wir die Grundlagen.",
-    exampleTranslation: "At the beginning we learn the basics.",
-    thema: "Zeit & Jahreszeiten",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["zu Beginn"],
-      B1: ["anfangs", "zunächst"],
-    },
-  },
-  {
-    id: 606,
-    word: "zu wenig Platz haben",
-    translation: "to have too little space",
-    definition: "Nicht genug Raum zur Verfügung haben.",
-    example: "In dieser kleinen Wohnung haben wir zu wenig Platz.",
-    exampleTranslation: "In this small apartment we have too little space.",
-    thema: "Haus & Küche",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
   },
   {
     id: 607,
@@ -9079,74 +9197,8 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.1,
     family: "wohnen",
-  },
-  
-  {
-    id: 609,
-    word: "in der Stadt",
-    translation: "in the city",
-    definition: "Mitten im urbanen Stadtgebiet sein.",
-    example: "Viele Menschen arbeiten tagsüber in der Stadt.",
-    exampleTranslation: "Many people work in the city during the day.",
-    thema: "Orte & Länder",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 610,
-    word: "mit Garten",
-    translation: "with a garden",
-    definition: "Eine Immobilie, die über einen Garten verfügt.",
-    example: "Wir suchen ein Haus mit Garten für die Kinder.",
-    exampleTranslation:
-      "We are looking for a house with a garden for the kids.",
-    thema: "Haus & Küche",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 611,
-    word: "mit Balkon",
-    translation: "with a balcony",
-    definition: "Eine Wohnung, die einen Balkon besitzt.",
-    example: "Diese kleine Wohnung hat einen Balkon.",
-    exampleTranslation: "This small apartment has a balcony.",
-    thema: "Haus & Küche",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 612,
-    word: "mit Pool",
-    translation: "with a pool",
-    definition: "Ausgestattet mit einem Schwimmbecken.",
-    example: "Das Haus im Süden hat einen Pool im Garten.",
-    exampleTranslation: "The house in the south has a pool in the garden.",
-    thema: "Haus & Küche",
-    priority: "Low",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 613,
-    word: "nette Nachbarn",
-    translation: "nice neighbors",
-    definition: "Freundliche Menschen, die nebenan wohnen.",
-    example: "Wir haben sehr nette Nachbarn im Haus.",
-    exampleTranslation: "We have very nice neighbors in the house.",
-    thema: "Haus & Küche",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
   },
   {
     id: 614,
@@ -9160,6 +9212,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 77.6,
     family: "das Glück",
     synonyms: {
       A2: ["froh"],
@@ -9177,6 +9230,7 @@ export const A1_Vocabulary = [
     thema: "Natur & Tiere",
     level: "A1",
     type: "Word",
+    frequency: 457,
     priority: "High",
     favorite: false,
   },
@@ -9192,6 +9246,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 7.24,
     family: "der Platz",
   },
   {
@@ -9206,6 +9261,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 52.5,
   },
   {
     id: 618,
@@ -9219,6 +9275,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 81.9,
   },
   {
     id: 619,
@@ -9232,6 +9289,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 427,
     synonyms: {
       A1: ["die Menschen"],
     },
@@ -9248,6 +9306,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 309,
     synonyms: {
       A2: ["kaum"],
     },
@@ -9264,6 +9323,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 724,
   },
   {
     id: 622,
@@ -9277,6 +9337,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3090,
   },
   {
     id: 623,
@@ -9290,6 +9351,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4470,
   },
   {
     id: 624,
@@ -9303,6 +9365,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 5.01,
     synonyms: {
       A2: ["parken", "hinstellen"],
       B1: ["ausschalten"],
@@ -9320,6 +9383,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 53.7,
     synonyms: {
       B1: ["gestattet"],
       B2: ["zulässig"],
@@ -9337,6 +9401,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.57,
     family: "das Kind",
     synonyms: {
       B1: ["der Buggy"],
@@ -9354,6 +9419,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 817,
   },
   {
     id: 628,
@@ -9367,6 +9433,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1510,
     synonyms: {
       B2: ["erneut"],
       C1: ["abermals"],
@@ -9384,6 +9451,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12.9,
   },
   {
     id: 630,
@@ -9397,6 +9465,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 794,
   },
   {
     id: 631,
@@ -9410,6 +9479,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.95,
     synonyms: {
       A2: ["sich entspannen", "sich ausruhen"],
       B1: ["relaxen"],
@@ -9427,6 +9497,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 95.5,
   },
   {
     id: 633,
@@ -9440,6 +9511,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.55,
     family: "spielen",
     synonyms: {
       B1: ["das Videospiel"],
@@ -9459,6 +9531,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 178,
     synonyms: {
       B1: ["sich verabreden"],
       B2: ["begegnen"],
@@ -9476,6 +9549,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 891,
     synonyms: {
       A2: ["leicht"],
       B1: ["simpel"],
@@ -9494,6 +9568,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 25.7,
     family: "der Chat",
   },
   {
@@ -9508,6 +9583,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 43.7,
   },
   {
     id: 638,
@@ -9521,6 +9597,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.56,
   },
   {
     id: 639,
@@ -9534,6 +9611,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.22,
     family: "der Ball",
   },
   {
@@ -9548,6 +9626,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 17.0,
     family: "kennen",
   },
   {
@@ -9562,27 +9641,11 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.04,
     family: "kommen",
     synonyms: {
       A2: ["mitgehen"],
       B1: ["begleiten"],
-    },
-  },
-  {
-    id: 642,
-    word: "schon lange",
-    translation: "for a long time",
-    definition: "Bereits seit längerer Zeit andauernd.",
-    example: "Ich wohne hier schon lange.",
-    exampleTranslation: "I have been living here for a long time.",
-    thema: "Zeit & Jahreszeiten",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["seit Langem"],
-      B1: ["längst"],
     },
   },
   {
@@ -9597,6 +9660,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 15.8,
     family: "das Zimmer",
   },
   {
@@ -9611,6 +9675,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 28.8,
     synonyms: {
       A2: ["toll", "super"],
       B1: ["großartig", "herrlich"],
@@ -9630,6 +9695,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 3.8,
     family: "der Abend",
     synonyms: {
       A1: ["der Samstag"],
@@ -9647,6 +9713,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 9.55,
     family: "der Zahn",
   },
   {
@@ -9661,6 +9728,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 93.3,
     family: "das Zimmer",
     synonyms: {
       A2: ["der Raum"],
@@ -9678,6 +9746,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 6.76,
     family: "schwimmen",
     synonyms: {
       B1: ["das Hallenbad", "die Schwimmhalle"],
@@ -9696,6 +9765,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.01,
     family: "antworten",
   },
   {
@@ -9710,26 +9780,11 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 112,
     synonyms: {
       A1: ["gehen"],
       A2: ["rennen"],
       B1: ["joggen"],
-    },
-  },
-  {
-    id: 652,
-    word: "für Jung und Alt",
-    translation: "for young and old",
-    definition: "Für Menschen jeden Alters geeignet.",
-    example: "Das Stadtfest ist ein Angebot für Jung und Alt.",
-    exampleTranslation: "The city festival is an offer for young and old.",
-    thema: "Alltag",
-    priority: "Low",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["für jedes Alter"],
     },
   },
   {
@@ -9744,6 +9799,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.75,
     family: "die Stadt",
   },
   {
@@ -9758,6 +9814,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 83.2,
     synonyms: {
       A2: ["die Übung"],
     },
@@ -9774,6 +9831,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.11,
     family: "der Sommer",
   },
   {
@@ -9788,27 +9846,10 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.0,
     family: "der Sport",
     synonyms: {
       B1: ["die Sportbar"],
-    },
-  },
-  {
-    id: 657,
-    word: "Rad fahren",
-    translation: "to ride a bike / to cycle",
-    definition: "Sich mit dem Fahrrad fortbewegen.",
-    example: "Bei gutem Wetter fahre ich gerne Rad.",
-    exampleTranslation: "In good weather I like cycling.",
-    thema: "Sport & Spiele",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "fahren",
-    synonyms: {
-      A1: ["Fahrrad fahren"],
-      B1: ["radeln"],
     },
   },
   {
@@ -9823,6 +9864,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.98,
     family: "die Stadt",
     synonyms: {
       B1: ["der Stadtrundgang"],
@@ -9841,6 +9883,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 224,
   },
   {
     id: 660,
@@ -9854,24 +9897,11 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 38.9,
     synonyms: {
       B1: ["der Teenager"],
       B2: ["der Heranwachsende"],
     },
-  },
-  {
-    id: 661,
-    word: "pro Person",
-    translation: "per person",
-    definition: "Für jedes einzelne Individuum berechnet.",
-    example: "Der Eintritt kostet zehn Euro pro Person.",
-    exampleTranslation: "Admission costs ten euros per person.",
-    thema: "Finanzen",
-    level: "A1",
-    type: "Phrase",
-    priority: "High",
-    favorite: false,
-    synonyms: { B1: ["je Person", "pro Kopf"] },
   },
   {
     id: 662,
@@ -9885,23 +9915,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 663,
-    word: "einverstanden sein mit",
-    translation: "to agree / to be in agreement",
-    definition: "Mit einem Vorschlag oder Plan zufrieden sein.",
-    example: "Bist du mit dem Plan einverstanden? – Ja, einverstanden!",
-    exampleTranslation: "Do you agree with the plan? – Yes, agreed!",
-    thema: "Grundverben",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["zustimmen"],
-      B2: ["einwilligen"],
-    },
+    frequency: 31.6,
   },
   {
     id: 664,
@@ -9915,6 +9929,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 9.33,
   },
   {
     id: 665,
@@ -9928,6 +9943,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.71,
     family: "das Rad",
     synonyms: {
       A2: ["die Radtour"],
@@ -9946,6 +9962,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 43.7,
     family: "der Ball",
   },
   {
@@ -9960,61 +9977,11 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 70.8,
     family: "die Karte",
     synonyms: {
       A2: ["das Ticket"],
       B1: ["die Eintrittskarte"],
-    },
-  },
-  
-  {
-    id: 669,
-    word: "letzten Monat",
-    translation: "last month",
-    definition: "Der Monat direkt vor dem aktuellen Monat.",
-    example: "Letzten Monat habe ich einen Deutschkurs begonnen.",
-    exampleTranslation: "Last month I started a German course.",
-    thema: "Zeit & Jahreszeiten",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["vergangenen Monat"],
-    },
-  },
-  {
-    id: 670,
-    word: "letztes Jahr",
-    translation: "last year",
-    definition: "Das Jahr direkt vor dem aktuellen Jahr.",
-    example: "Letztes Jahr waren wir in Spanien im Urlaub.",
-    exampleTranslation: "Last year we were on vacation in Spain.",
-    thema: "Zeit & Jahreszeiten",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "das Jahr",
-    synonyms: {
-      B1: ["vergangenes Jahr"],
-    },
-  },
-  {
-    id: 671,
-    word: "letzte Woche",
-    translation: "last week",
-    definition: "Die Woche direkt vor der aktuellen Woche.",
-    example: "Letzte Woche hatte ich viel zu tun.",
-    exampleTranslation: "Last week I had a lot to do.",
-    thema: "Zeit & Jahreszeiten",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "die Woche",
-    synonyms: {
-      B1: ["vergangene Woche"],
     },
   },
   {
@@ -10029,6 +9996,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 389,
     family: "der Teil",
     synonyms: {
       A2: ["das Stück"],
@@ -10047,6 +10015,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.68,
     family: "fahren",
   },
   {
@@ -10061,6 +10030,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 60.3,
     family: "der Künstler",
     synonyms: {
       C1: ["der Kunstschaffende"],
@@ -10078,6 +10048,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 38.8,
   },
   {
     id: 676,
@@ -10091,6 +10062,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 30.9,
     synonyms: {
       B2: ["das Weblog"],
     },
@@ -10107,6 +10079,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 56.2,
     family: "fliegen",
     synonyms: {
       A2: ["der Airport"],
@@ -10124,6 +10097,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 3.16,
     family: "fliegen",
     synonyms: {
       A2: ["der Start"],
@@ -10141,6 +10115,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.35,
     family: "fliegen",
     synonyms: {
       A2: ["der Passagier"],
@@ -10159,6 +10134,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 11.7,
     synonyms: {
       B1: ["das Reisegepäck"],
     },
@@ -10175,6 +10151,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.83,
   },
   {
     id: 682,
@@ -10188,6 +10165,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 22.4,
     synonyms: {
       A2: ["die Unordnung"],
       B1: ["das Durcheinander"],
@@ -10206,6 +10184,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 11.5,
     family: "der Künstler",
   },
   {
@@ -10220,6 +10199,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 83.2,
     family: "der Lehrer",
     synonyms: {
       B2: ["die Lehrkraft", "der Pädagoge"],
@@ -10237,6 +10217,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 16.6,
     family: "der Schauspieler",
     synonyms: {
       B2: ["die Darstellerin"],
@@ -10254,6 +10235,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.96,
     family: "der Kurs",
   },
   {
@@ -10268,6 +10250,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 240,
   },
   {
     id: 688,
@@ -10281,6 +10264,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.06,
     family: "die Stunde",
     synonyms: {
       B1: ["die Schnupperstunde"],
@@ -10298,6 +10282,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 10.5,
     family: "der Techniker",
   },
   {
@@ -10312,6 +10297,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.11,
     family: "der Techniker",
   },
   {
@@ -10326,6 +10312,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 2.45,
     family: "die Familie",
     synonyms: {
       A2: ["der Verwandte"],
@@ -10344,6 +10331,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 12.9,
   },
   {
     id: 693,
@@ -10357,6 +10345,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.57,
     family: "schreiben",
     synonyms: {
       A1: ["der Stift"],
@@ -10375,6 +10364,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 3.31,
   },
   {
     id: 695,
@@ -10388,6 +10378,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.39,
     family: "die Schule",
   },
   {
@@ -10402,6 +10393,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.02,
     family: "der Kurs",
   },
   {
@@ -10416,6 +10408,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 28.8,
   },
   {
     id: 698,
@@ -10429,6 +10422,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 182,
     family: "Europa",
   },
   {
@@ -10443,6 +10437,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 25.7,
   },
   {
     id: 700,
@@ -10456,6 +10451,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.98,
   },
   {
     id: 701,
@@ -10469,6 +10465,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 20.9,
   },
   {
     id: 702,
@@ -10482,33 +10479,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 703,
-    word: "Sehr geehrte Damen und Herren",
-    translation: "Dear Sir or Madam",
-    definition: "Formelle Anrede in offiziellen Briefen.",
-    example: "Sehr geehrte Damen und Herren, hiermit bewerbe ich mich...",
-    exampleTranslation: "Dear Sir or Madam, I hereby apply...",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 704,
-    word: "Mit freundlichen Grüßen",
-    translation: "With kind regards / Sincerely",
-    definition: "Formelle Abschiedsformel in Briefen.",
-    example: "Mit freundlichen Grüßen, Anna Schmidt.",
-    exampleTranslation: "Sincerely, Anna Schmidt.",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "der Gruß",
+    frequency: 174,
   },
   {
     id: 705,
@@ -10522,6 +10493,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 21.4,
   },
   {
     id: 706,
@@ -10535,6 +10507,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.79,
   },
   {
     id: 707,
@@ -10548,6 +10521,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 8.71,
     family: "der Karneval",
     synonyms: {
       B1: ["der Fasching", "die Fastnacht"],
@@ -10566,6 +10540,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.48,
     family: "die Karte",
     synonyms: {
       A2: ["das Monatsticket"],
@@ -10583,6 +10558,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 30.9,
   },
   {
     id: 710,
@@ -10596,6 +10572,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12000,
   },
   {
     id: 711,
@@ -10609,6 +10586,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 5.55,
     family: "die Karte",
   },
   {
@@ -10623,6 +10601,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 19.5,
     synonyms: {
       B1: ["das Wi-Fi"],
     },
@@ -10639,6 +10618,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3390,
   },
   {
     id: 714,
@@ -10653,6 +10633,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3470,
   },
   {
     id: 715,
@@ -10666,6 +10647,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 8710,
   },
   {
     id: 716,
@@ -10679,6 +10661,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 832,
   },
   {
     id: 717,
@@ -10692,6 +10675,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.86,
     family: "fahren",
     synonyms: {
       A2: ["der Passagier"],
@@ -10710,6 +10694,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 7.94,
     synonyms: {
       C1: ["das Bildnis"],
     },
@@ -10726,6 +10711,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 288,
   },
   {
     id: 720,
@@ -10739,6 +10725,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 269,
   },
   {
     id: 721,
@@ -10752,6 +10739,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 44.7,
   },
   {
     id: 722,
@@ -10765,6 +10753,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.29,
     family: "das Gespräch",
     synonyms: {
       B1: ["das Vorstellungsgespräch"],
@@ -10782,6 +10771,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1660,
   },
   {
     id: 724,
@@ -10795,6 +10785,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 8130,
   },
   {
     id: 725,
@@ -10808,6 +10799,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 10.7,
     family: "Europa",
   },
   {
@@ -10822,6 +10814,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 28800,
   },
   {
     id: 727,
@@ -10835,6 +10828,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 178,
   },
   {
     id: 728,
@@ -10848,22 +10842,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 729,
-    word: "und so weiter (usw.)",
-    translation: "and so on (etc.)",
-    definition: "Man sagt es am Ende einer Aufzählung.",
-    example: "Wir kaufen Äpfel, Bananen, Orangen und so weiter.",
-    exampleTranslation: "We buy apples, bananas, oranges and so on.",
-    thema: "Grammatik",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["und so fort"],
-    },
+    frequency: 1.7,
   },
   {
     id: 730,
@@ -10877,41 +10856,9 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 77.6,
     synonyms: {
       A2: ["das Postamt"],
-    },
-  },
-  {
-    id: 731,
-    word: "auf sein",
-    translation: "to be open",
-    definition: "Eine Tür, ein Fenster oder ein Geschäft ist offen.",
-    example: "Das Fenster ist auf.",
-    exampleTranslation: "The window is open.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["offen sein", "geöffnet sein"],
-    },
-  },
-  {
-    id: 732,
-    word: "aus sein",
-    translation: "to be over / to be off",
-    definition: "Etwas ist zu Ende oder ausgeschaltet.",
-    example: "Um ein Uhr ist die Schule aus.",
-    exampleTranslation: "School is over at one o'clock.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["vorbei sein"],
-      B1: ["zu Ende sein"],
     },
   },
   {
@@ -10926,41 +10873,9 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.07,
     synonyms: {
       B1: ["die Personalabteilung"],
-    },
-  },
-  {
-    id: 734,
-    word: "zu sein",
-    translation: "to be closed",
-    definition: "Etwas ist nicht geöffnet.",
-    example: "Am Sonntag ist die Bibliothek zu.",
-    exampleTranslation: "The library is closed on Sundays.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["geschlossen sein"],
-    },
-  },
-  {
-    id: 735,
-    word: "geschlossen sein",
-    translation: "to be closed",
-    definition: "Nicht geöffnet sein, zum Beispiel ein Geschäft.",
-    example: "Die Apotheke ist heute geschlossen.",
-    exampleTranslation: "The pharmacy is closed today.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "schließen",
-    synonyms: {
-      A1: ["zu sein"],
     },
   },
   {
@@ -10976,6 +10891,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.45,
     family: "die Arbeit",
     synonyms: {
       B2: ["der Anstellungsvertrag"],
@@ -10994,6 +10910,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.71,
     synonyms: {
       B1: ["das Meldeamt"],
       B2: ["das Einwohnermeldeamt"],
@@ -11011,6 +10928,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 79.4,
     synonyms: {
       A2: ["die Fahrt"],
       B1: ["der Trip"],
@@ -11028,6 +10946,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 20.0,
     synonyms: {
       A1: ["schön"],
       B1: ["attraktiv"],
@@ -11046,6 +10965,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 93.3,
     synonyms: {
       B1: ["erläutern"],
       B2: ["darlegen"],
@@ -11063,6 +10983,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 23.4,
     synonyms: {
       B1: ["wahnsinnig", "irre"],
     },
@@ -11079,6 +11000,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 141,
   },
   {
     id: 743,
@@ -11094,6 +11016,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 148,
     synonyms: {
       B1: ["begreifen"],
       B2: ["nachvollziehen"],
@@ -11111,6 +11034,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 29.5,
     family: "lieben",
     synonyms: {
       A2: ["nett"],
@@ -11129,6 +11053,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 5.37,
     family: "lieben",
   },
   {
@@ -11143,6 +11068,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.51,
     family: "der Ring",
   },
   {
@@ -11157,6 +11083,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 110,
     synonyms: {
       B1: ["anhaben"],
       B2: ["transportieren"],
@@ -11174,23 +11101,10 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.35,
     synonyms: {
       B2: ["der Radierer"],
     },
-  },
-  {
-    id: 749,
-    word: "Tennis spielen",
-    translation: "to play tennis",
-    definition: "Mit Schläger und Ball auf einem Platz spielen.",
-    example: "Am Samstag spielen wir Tennis.",
-    exampleTranslation: "We play tennis on Saturday.",
-    thema: "Sport & Spiele",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "spielen",
   },
   {
     id: 750,
@@ -11204,6 +11118,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 204,
     synonyms: {
       A2: ["gleich"],
       B2: ["umgehend", "augenblicklich"],
@@ -11222,6 +11137,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 7.38,
   },
   {
     id: 752,
@@ -11235,6 +11151,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.22,
     family: "der Chat",
   },
   {
@@ -11249,6 +11166,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 19.1,
   },
   {
     id: 754,
@@ -11262,6 +11180,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.23,
     synonyms: {
       B1: ["ein Fax schicken"],
     },
@@ -11278,6 +11197,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 26.9,
     family: "das Herz",
     synonyms: {
       B1: ["warmherzig"],
@@ -11297,6 +11217,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 151,
     synonyms: {
       B1: ["unterstützen"],
       B2: ["beistehen"],
@@ -11314,6 +11235,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.4,
     synonyms: {
       A2: ["reinkommen"],
       B1: ["eintreten", "betreten"],
@@ -11331,6 +11253,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.79,
   },
   {
     id: 759,
@@ -11344,6 +11267,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 18.2,
     synonyms: {
       B1: ["sich trauen lassen"],
       C1: ["sich vermählen"],
@@ -11361,6 +11285,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.72,
     family: "die Mail",
     synonyms: {
       A2: ["eine E-Mail schicken"],
@@ -11378,6 +11303,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 20.9,
     family: "nehmen",
     synonyms: {
       A2: ["mitbringen"],
@@ -11396,6 +11322,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 24.5,
     synonyms: {
       A2: ["das Päckchen"],
       B1: ["die Sendung"],
@@ -11413,6 +11340,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 31.6,
   },
   {
     id: 764,
@@ -11426,6 +11354,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 6.46,
     synonyms: {
       B1: ["ausdrücken"],
       B2: ["in Worte fassen"],
@@ -11443,6 +11372,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.2,
   },
   {
     id: 766,
@@ -11456,6 +11386,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 33.1,
     synonyms: {
       A2: ["heißen"],
       B2: ["besagen"],
@@ -11473,6 +11404,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.07,
     family: "der Teil",
   },
   {
@@ -11487,6 +11419,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 55.0,
     synonyms: {
       A2: ["die Prüfung"],
       B1: ["die Klausur"],
@@ -11504,6 +11437,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 11.7,
     family: "der Ingenieur",
   },
   {
@@ -11518,6 +11452,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.55,
     family: "der Ingenieur",
   },
   {
@@ -11532,6 +11467,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 61.7,
     synonyms: {
       A2: ["toll", "klasse"],
       B1: ["lässig"],
@@ -11549,6 +11485,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.58,
     family: "das Jahr",
   },
   {
@@ -11563,6 +11500,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.79,
     family: "der Sekretär",
   },
   {
@@ -11577,6 +11515,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.07,
     family: "der Sekretär",
   },
   {
@@ -11591,6 +11530,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 55.0,
     family: "das Land",
   },
   {
@@ -11605,6 +11545,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 13.2,
   },
   {
     id: 777,
@@ -11618,6 +11559,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 115,
     family: "der Meter",
   },
   {
@@ -11632,6 +11574,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.24,
     family: "die Geburt",
   },
   {
@@ -11646,6 +11589,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 64.6,
     family: "der Meter",
   },
   {
@@ -11660,6 +11604,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.41,
     family: "die Geburt",
   },
   {
@@ -11674,6 +11619,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 64.6,
   },
   {
     id: 782,
@@ -11687,6 +11633,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 4.57,
     synonyms: {
       A2: ["die Nationalität"],
       B1: ["die Staatsbürgerschaft"],
@@ -11704,6 +11651,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 22.9,
     family: "das Glück",
     synonyms: {
       B1: ["die Gratulation"],
@@ -11721,6 +11669,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 174,
     family: "das Glück",
     synonyms: {
       B1: ["die Freude"],
@@ -11739,6 +11688,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 58.9,
     family: "der Geburtstag",
   },
   {
@@ -11753,6 +11703,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.25,
     family: "die Karte",
   },
   {
@@ -11768,6 +11719,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.11,
     family: "der Geburtstag",
   },
   {
@@ -11782,6 +11734,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.37,
     family: "der Kuchen",
   },
   {
@@ -11796,6 +11749,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 35.5,
     synonyms: {
       B2: ["das Präsent", "die Gabe"],
     },
@@ -11812,6 +11766,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.98,
     synonyms: {
       A2: ["der Ballon"],
     },
@@ -11826,6 +11781,7 @@ export const A1_Vocabulary = [
     thema: "Finanzen",
     level: "A1",
     type: "Word",
+    frequency: 12.9,
     priority: "Medium",
     favorite: false,
     synonyms: { B1: ["der Coupon"] },
@@ -11842,6 +11798,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 7.94,
     family: "das Kilo",
     synonyms: {
       A1: ["das Kilo"],
@@ -11859,6 +11816,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 9.55,
     family: "das Jahr",
   },
   {
@@ -11873,6 +11831,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 17.8,
   },
   {
     id: 795,
@@ -11886,6 +11845,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 120,
     family: "der Sommer",
   },
   {
@@ -11900,6 +11860,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 55.0,
   },
   {
     id: 797,
@@ -11913,6 +11874,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 69.2,
   },
   {
     id: 798,
@@ -11926,6 +11888,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 107,
   },
   {
     id: 799,
@@ -11939,6 +11902,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 102,
   },
   {
     id: 800,
@@ -11950,6 +11914,7 @@ export const A1_Vocabulary = [
     thema: "Finanzen",
     level: "A1",
     type: "Word",
+    frequency: 12.9,
     priority: "Medium",
     favorite: true,
     synonyms: {"B1":["der Coupon"]},
@@ -11966,6 +11931,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 129,
   },
   {
     id: 802,
@@ -11979,6 +11945,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 148,
   },
   {
     id: 803,
@@ -11992,6 +11959,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 126,
   },
   {
     id: 804,
@@ -12005,6 +11973,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 126,
   },
   {
     id: 805,
@@ -12018,6 +11987,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 132,
   },
   {
     id: 806,
@@ -12031,6 +12001,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 148,
   },
   {
     id: 807,
@@ -12044,6 +12015,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 126,
     family: "Oktober",
   },
   {
@@ -12058,6 +12030,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 132,
   },
   {
     id: 809,
@@ -12071,6 +12044,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 110,
   },
   {
     id: 810,
@@ -12084,6 +12058,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 3.31,
     synonyms: {
       B2: ["der Rodel"],
     },
@@ -12100,6 +12075,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 67.6,
     family: "Italien",
   },
   {
@@ -12114,6 +12090,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 15.8,
   },
   {
     id: 813,
@@ -12127,6 +12104,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 52.5,
     family: "England",
   },
   {
@@ -12141,6 +12119,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 24.0,
     family: "schwimmen",
   },
   {
@@ -12155,6 +12134,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.03,
     synonyms: {
       B1: ["die Ordnungszahl"],
     },
@@ -12171,6 +12151,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12.6,
     family: "England",
   },
   {
@@ -12185,6 +12166,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 955,
   },
   {
     id: 818,
@@ -12198,6 +12180,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 14.8,
   },
   {
     id: 819,
@@ -12211,6 +12194,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 15.8,
     family: "danken",
     synonyms: {
       A2: ["sich bedanken"],
@@ -12229,6 +12213,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 95.5,
     synonyms: {
       A2: ["mögen"],
       B2: ["zusagen"],
@@ -12246,6 +12231,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.4,
     family: "Europa",
   },
   {
@@ -12260,6 +12246,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 10.7,
     family: "Italien",
   },
   {
@@ -12274,6 +12261,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.88,
   },
   {
     id: 824,
@@ -12287,6 +12275,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 398,
     family: "geben",
     synonyms: {
       A2: ["reichen"],
@@ -12305,6 +12294,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 17.8,
     synonyms: {
       B1: ["verschenken"],
     },
@@ -12321,6 +12311,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 77.6,
     family: "England",
   },
   {
@@ -12335,6 +12326,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.43,
     synonyms: {
       B2: ["das Konfekt"],
     },
@@ -12351,6 +12343,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 4.47,
     family: "die Schule",
   },
   {
@@ -12365,6 +12358,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 26.9,
   },
   {
     id: 830,
@@ -12378,6 +12372,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.05,
     family: "die Schule",
     synonyms: {
       A2: ["die Sprachschule"],
@@ -12395,6 +12390,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.71,
     family: "süß",
     synonyms: {
       B1: ["die Leckerei"],
@@ -12412,6 +12408,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 29.5,
     family: "brauchen",
     synonyms: {
       A2: ["die Tradition"],
@@ -12430,6 +12427,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 81.3,
     synonyms: {
       B1: ["zeitig"],
       B2: ["frühzeitig"],
@@ -12447,6 +12445,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 17.4,
     synonyms: {
       B1: ["rechtzeitig"],
       B2: ["termingerecht"],
@@ -12465,6 +12464,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12.5,
   },
   {
     id: 836,
@@ -12478,19 +12478,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 837,
-    word: "um Mitternacht",
-    translation: "at midnight",
-    definition: "Genau um zwölf Uhr nachts.",
-    example: "Um Mitternacht begrüßen wir das neue Jahr.",
-    exampleTranslation: "At midnight we welcome the new year.",
-    thema: "Zeit & Jahreszeiten",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
+    frequency: 31.6,
   },
   {
     id: 838,
@@ -12504,6 +12492,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 5.62,
   },
   {
     id: 839,
@@ -12517,6 +12506,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4570,
   },
   {
     id: 840,
@@ -12530,6 +12520,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 5.13,
     synonyms: {
       B2: ["der Schaumwein"],
     },
@@ -12546,6 +12537,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 41.7,
   },
   {
     id: 842,
@@ -12561,6 +12553,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 58.9,
   },
   {
     id: 843,
@@ -12574,26 +12567,10 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 468,
     synonyms: {
       A2: ["der Schluss"],
       B1: ["der Abschluss"],
-    },
-  },
-  {
-    id: 844,
-    word: "zu Ende sein",
-    translation: "to be over / to come to an end",
-    definition: "Vorbei sein, beendet sein.",
-    example: "Der Film ist zu Ende.",
-    exampleTranslation: "The movie is over.",
-    thema: "Zeit & Jahreszeiten",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["vorbei sein"],
-      B1: ["aus sein"],
     },
   },
   {
@@ -12608,6 +12585,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.63,
   },
   {
     id: 846,
@@ -12621,6 +12599,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.0,
   },
   {
     id: 847,
@@ -12634,6 +12613,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.4,
     family: "fahren",
     synonyms: {
       A2: ["das Ticket"],
@@ -12652,6 +12632,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 81.3,
     synonyms: {
       A2: ["die Bahn"],
     },
@@ -12668,6 +12649,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 46.8,
     synonyms: {
       A2: ["das Boot"],
     },
@@ -12684,6 +12666,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 457,
   },
   {
     id: 851,
@@ -12697,23 +12680,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 852,
-    word: "in Ordnung",
-    translation: "all right / okay",
-    definition: "Alles ist gut oder genehmigt.",
-    example: "Das ist in Ordnung, wir machen das so.",
-    exampleTranslation: "That's all right, we'll do it that way.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["okay", "alles klar"],
-      B1: ["einverstanden"],
-    },
+    frequency: 1.58,
   },
   {
     id: 853,
@@ -12727,6 +12694,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1700,
   },
   {
     id: 854,
@@ -12740,6 +12708,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.08,
   },
   {
     id: 855,
@@ -12753,6 +12722,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 93.3,
   },
   {
     id: 856,
@@ -12766,6 +12736,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1910,
   },
   {
     id: 857,
@@ -12779,6 +12750,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 28.8,
     family: "fliegen",
     synonyms: {
       B1: ["der Flieger"],
@@ -12797,6 +12769,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 52.5,
     family: "sehen",
     synonyms: {
       A2: ["das TV"],
@@ -12814,6 +12787,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.34,
     synonyms: {
       B1: ["der Nahverkehr"],
       B2: ["der ÖPNV"],
@@ -12831,23 +12805,11 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.91,
     family: "fahren",
     synonyms: {
       A2: ["losfahren", "wegfahren"],
     },
-  },
-  {
-    id: 861,
-    word: "zu Fuß",
-    translation: "on foot",
-    definition: "Gehend, ohne Fahrzeug.",
-    example: "Der Weg ist kurz, wir gehen zu Fuß.",
-    exampleTranslation: "The way is short, we are going on foot.",
-    thema: "Reisen & Verkehr",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
   },
   {
     id: 862,
@@ -12861,6 +12823,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 9770,
   },
   {
     id: 863,
@@ -12874,19 +12837,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 864,
-    word: "am Bahnhof",
-    translation: "at the train station",
-    definition: "Am Standort des Bahnhofs.",
-    example: "Wir treffen uns am Bahnhof.",
-    exampleTranslation: "We are meeting at the train station.",
-    thema: "Orte & Länder",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
+    frequency: 10200,
   },
   {
     id: 865,
@@ -12900,6 +12851,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12.3,
     family: "kommen",
     synonyms: {
       B1: ["erreichen"],
@@ -12916,6 +12868,7 @@ export const A1_Vocabulary = [
     thema: "Reisen & Verkehr",
     level: "A1",
     type: "Word",
+    frequency: 4.37,
     family: "fahren",
     priority: "High",
     favorite: true,
@@ -12930,6 +12883,7 @@ export const A1_Vocabulary = [
     thema: "Reisen & Verkehr",
     level: "A1",
     type: "Word",
+    frequency: 7.08,
     family: "fahren",
     priority: "High",
     favorite: true,
@@ -12946,6 +12900,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.07,
     family: "fahren",
   },
   {
@@ -12960,6 +12915,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 2.09,
   },
   {
     id: 870,
@@ -12973,6 +12929,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 5.62,
     synonyms: {
       B2: ["die Geltungsdauer"],
     },
@@ -12989,6 +12946,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 145,
   },
   {
     id: 872,
@@ -13002,6 +12960,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.56,
     family: "fahren",
     synonyms: {
       B1: ["die Hinreise"],
@@ -13019,6 +12978,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.72,
   },
   {
     id: 874,
@@ -13032,6 +12992,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 126,
   },
   
   
@@ -13047,6 +13008,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1820,
   },
   {
     id: 878,
@@ -13060,6 +13022,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 13.2,
   },
   {
     id: 879,
@@ -13073,6 +13036,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 7.41,
     synonyms: {
       A2: ["halt"],
     },
@@ -13089,6 +13053,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 7.76,
     family: "machen",
     synonyms: {
       A1: ["öffnen"],
@@ -13106,6 +13071,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 11.2,
   },
   {
     id: 882,
@@ -13119,6 +13085,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 15.1,
     synonyms: {
       B1: ["die Kathedrale"],
       B2: ["das Münster"],
@@ -13136,6 +13103,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 9.77,
     family: "halten",
   },
   {
@@ -13150,6 +13118,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 27.5,
   },
   {
     id: 885,
@@ -13163,6 +13132,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.47,
     family: "schreiben",
   },
   {
@@ -13177,6 +13147,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 10.0,
   },
   {
     id: 887,
@@ -13190,6 +13161,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 7.76,
   },
   {
     id: 888,
@@ -13203,6 +13175,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.07,
     family: "die Stadt",
     synonyms: {
       A2: ["die Innenstadt", "das Zentrum"],
@@ -13222,6 +13195,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 8.13,
   },
   {
     id: 890,
@@ -13235,6 +13209,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 19.5,
     synonyms: {
       B2: ["der Gockel"],
     },
@@ -13251,6 +13226,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.4,
   },
   {
     id: 892,
@@ -13264,6 +13240,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 44.7,
   },
   {
     id: 893,
@@ -13277,6 +13254,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 56.2,
   },
   {
     id: 894,
@@ -13290,6 +13268,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 37.2,
   },
   {
     id: 895,
@@ -13303,6 +13282,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 53.7,
   },
   {
     id: 896,
@@ -13317,6 +13297,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 72.4,
     family: "der Arzt",
     synonyms: {
       A2: ["der Doktor"],
@@ -13335,6 +13316,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.51,
     family: "der Arzt",
     synonyms: {
       B1: ["der Praxistermin"],
@@ -13352,6 +13334,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 200,
   },
   {
     id: 899,
@@ -13365,6 +13348,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.02,
     synonyms: {
       B1: ["die Sprechzeiten"],
     },
@@ -13381,6 +13365,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.05,
     family: "der Teil",
   },
   {
@@ -13395,6 +13380,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 200,
     synonyms: {
       C1: ["das Haupt"],
     },
@@ -13411,6 +13397,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 25.1,
   },
   {
     id: 903,
@@ -13424,6 +13411,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 28.8,
     synonyms: {
       B1: ["die Kehle"],
     },
@@ -13440,6 +13428,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 55.0,
   },
   {
     id: 905,
@@ -13453,6 +13442,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 64.6,
   },
   {
     id: 906,
@@ -13466,6 +13456,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 23.4,
     family: "der Bauch",
     synonyms: {
       A2: ["der Magen"],
@@ -13484,6 +13475,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.66,
     synonyms: {
       B1: ["schmerzen"],
     },
@@ -13500,6 +13492,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 120,
   },
   {
     id: 909,
@@ -13513,6 +13506,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.68,
     family: "besuchen",
     synonyms: {
       B1: ["der Praxisbesuch"],
@@ -13530,6 +13524,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 23.4,
   },
   {
     id: 911,
@@ -13544,6 +13539,7 @@ export const A1_Vocabulary = [
     thema: "Gesundheit",
     level: "A1",
     type: "Word",
+    frequency: 0.2,
     family: "krank",
     priority: "Medium",
     favorite: true,
@@ -13560,6 +13556,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.69,
     family: "kommen",
     synonyms: {
       A2: ["zurückkommen"],
@@ -13578,6 +13575,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 19.1,
     family: "entschuldigen",
   },
   {
@@ -13592,6 +13590,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.89,
   },
   {
     id: 915,
@@ -13605,6 +13604,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 8.71,
   },
   {
     id: 916,
@@ -13618,6 +13618,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.5,
     family: "der Saft",
   },
   {
@@ -13632,6 +13633,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.43,
   },
   {
     id: 918,
@@ -13645,6 +13647,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 204,
     family: "lieben",
   },
   {
@@ -13659,6 +13662,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.1,
   },
   {
     id: 920,
@@ -13672,6 +13676,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.04,
   },
   {
     id: 921,
@@ -13683,6 +13688,7 @@ export const A1_Vocabulary = [
     thema: "Gesundheit",
     level: "A1",
     type: "Word",
+    frequency: 0.2,
     family: "krank",
     priority: "Medium",
     favorite: true,
@@ -13699,6 +13705,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.0,
     family: "der Kurs",
   },
   {
@@ -13713,6 +13720,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 70.8,
     family: "die Lust",
     synonyms: {
       B2: ["die Neigung"],
@@ -13731,6 +13739,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.55,
     synonyms: {
       B2: ["der Krankengymnast"],
     },
@@ -13747,6 +13756,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.35,
     family: "der Trainer",
     synonyms: {
       B1: ["der Coach"],
@@ -13764,6 +13774,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.65,
     family: "der Trainer",
     synonyms: {
       A2: ["der Trainer"],
@@ -13782,6 +13793,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.45,
     family: "der Ball",
     synonyms: {
       A2: ["der Fußballclub"],
@@ -13799,6 +13811,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.89,
     synonyms: {
       B1: ["ungleichmäßig"],
       B2: ["sporadisch"],
@@ -13816,6 +13829,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 245,
     synonyms: {
       A2: ["deswegen", "darum"],
       B1: ["daher"],
@@ -13835,6 +13849,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 55.0,
     family: "hoffen",
   },
   {
@@ -13849,6 +13864,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 18.6,
     family: "anrufen",
     synonyms: {
       B1: ["das Telefonat"],
@@ -13866,6 +13882,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 22.1,
     synonyms: {
       B1: ["die Aufgabenliste"],
     },
@@ -13882,6 +13899,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 170,
     synonyms: {
       A2: ["glauben", "nachdenken"],
       B1: ["überlegen"],
@@ -13901,6 +13919,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 27.5,
     synonyms: {
       A1: ["ansehen"],
       A2: ["angucken"],
@@ -13919,6 +13938,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.12,
     synonyms: {
       A2: ["austauschen"],
       B1: ["ersetzen"],
@@ -13936,6 +13956,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.79,
     family: "programmieren",
   },
   {
@@ -13950,6 +13971,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 891,
   },
   {
     id: 938,
@@ -13963,6 +13985,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 9550,
   },
   {
     id: 939,
@@ -13976,6 +13999,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 7.24,
   },
   {
     id: 940,
@@ -13990,6 +14014,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 7.08,
     family: "die Arbeit",
     synonyms: {
       A2: ["ohne Arbeit"],
@@ -14008,6 +14033,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 58.9,
     synonyms: {
       A2: ["üblich"],
       B1: ["gewöhnlich"],
@@ -14026,6 +14052,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.24,
     family: "die Nacht",
   },
   {
@@ -14040,6 +14067,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 11.2,
     synonyms: {
       A1: ["der Kindergarten"],
       B1: ["die Kindertagesstätte"],
@@ -14057,6 +14085,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 9770,
   },
   {
     id: 945,
@@ -14070,6 +14099,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2040,
   },
   {
     id: 946,
@@ -14083,6 +14113,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 955,
   },
   {
     id: 947,
@@ -14096,6 +14127,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1020,
   },
   {
     id: 948,
@@ -14110,6 +14142,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 8.32,
     synonyms: {
       B2: ["das Gastgewerbe"],
     },
@@ -14126,6 +14159,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12.3,
     family: "die Informatik",
   },
   {
@@ -14140,6 +14174,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.91,
     synonyms: {
       B1: ["die Stellenanzeige"],
       B2: ["die Stellenausschreibung"],
@@ -14157,6 +14192,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.02,
     family: "die Arbeit",
     synonyms: {
       A2: ["der Arbeitsplatz"],
@@ -14175,6 +14211,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 12.6,
     family: "bezahlen",
     synonyms: {
       A2: ["der Lohn"],
@@ -14194,6 +14231,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.83,
     family: "die Konferenz",
     synonyms: {
       B1: ["der Besprechungsraum", "der Tagungsraum"],
@@ -14211,6 +14249,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 8.32,
     synonyms: {
       B1: ["die Konferenz"],
       B2: ["der Kongress"],
@@ -14228,6 +14267,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.11,
     synonyms: {
       B1: ["der Besprechungsraum", "der Konferenzraum"],
     },
@@ -14244,6 +14284,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.26,
   },
   {
     id: 957,
@@ -14257,6 +14298,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.47,
     family: "die Arbeit",
     synonyms: {
       B1: ["das Berufsleben"],
@@ -14275,6 +14317,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 47.9,
     synonyms: {
       B2: ["der Rundfunk"],
     },
@@ -14291,6 +14334,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.87,
     family: "der Platz",
   },
   {
@@ -14306,6 +14350,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 5.5,
     family: "das Haus",
   },
   {
@@ -14320,6 +14365,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 195,
     synonyms: {
       A2: ["schwierig"],
       B1: ["kompliziert"],
@@ -14338,6 +14384,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 174,
     synonyms: {
       A2: ["einfach"],
       B2: ["mühelos"],
@@ -14356,6 +14403,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.95,
     family: "die Schule",
   },
   {
@@ -14371,25 +14419,12 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.55,
     family: "das Kind",
     synonyms: {
       A2: ["die Krippe"],
       B1: ["die Kita"],
     },
-  },
-  {
-    id: 965,
-    word: "ein Instrument lernen",
-    translation: "to learn an instrument",
-    definition: "Das Spielen eines Musikinstruments erlernen.",
-    example: "Es ist nie zu spät, ein Instrument zu lernen.",
-    exampleTranslation: "It is never too late to learn an instrument.",
-    thema: "Freizeit & Kultur",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    family: "lernen",
   },
   {
     id: 966,
@@ -14403,6 +14438,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 25.7,
   },
   {
     id: 967,
@@ -14416,6 +14452,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12.6,
     synonyms: {
       A2: ["der Jugendliche"],
     },
@@ -14432,6 +14469,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 589,
     synonyms: {
       A2: ["jetzt"],
       B1: ["momentan", "eben"],
@@ -14450,6 +14488,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.12,
     family: "fahren",
   },
   {
@@ -14464,6 +14503,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 2.63,
   },
   {
     id: 971,
@@ -14477,6 +14517,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.29,
   },
   {
     id: 972,
@@ -14490,6 +14531,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 5.01,
   },
   {
     id: 973,
@@ -14503,6 +14545,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 15.8,
   },
   {
     id: 974,
@@ -14516,23 +14559,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 975,
-    word: "gar nicht",
-    translation: "not at all",
-    definition: "Überhaupt nicht.",
-    example: "Das Wetter ist heute gar nicht schlecht.",
-    exampleTranslation: "The weather today is not bad at all.",
-    thema: "Grammatik-Grundlagen",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["überhaupt nicht"],
-      B2: ["keineswegs", "keinesfalls"],
-    },
+    frequency: 0.51,
   },
   {
     id: 976,
@@ -14546,6 +14573,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 51.3,
     synonyms: {
       B1: ["das Schreiben"],
     },
@@ -14562,6 +14590,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 11.7,
     synonyms: {
       A2: ["die Tour"],
       B2: ["die Exkursion"],
@@ -14579,6 +14608,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 6.61,
     family: "gehen",
     synonyms: {
       A2: ["anfangen", "beginnen"],
@@ -14597,6 +14627,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.05,
     family: "geben",
   },
   {
@@ -14611,6 +14642,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 64.6,
   },
   {
     id: 981,
@@ -14625,6 +14657,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.83,
     family: "der Zahn",
     synonyms: {
       B1: ["das Zahnweh"],
@@ -14642,6 +14675,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 21.4,
   },
   {
     id: 983,
@@ -14655,6 +14689,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.56,
     family: "die Musik",
   },
   {
@@ -14669,6 +14704,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 3.63,
     synonyms: {
       B1: ["die Violine"],
     },
@@ -14685,6 +14721,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.31,
   },
   {
     id: 986,
@@ -14698,6 +14735,7 @@ export const A1_Vocabulary = [
     thema: "Freizeit & Kultur",
     level: "A1",
     type: "Word",
+    frequency: 4.79,
     priority: "Medium",
     favorite: true,
   },
@@ -14713,6 +14751,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 3.55,
   },
   {
     id: 988,
@@ -14726,6 +14765,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1660,
     synonyms: {
       A2: ["trotzdem"],
       B1: ["jedoch"],
@@ -14745,6 +14785,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.0,
   },
   {
     id: 990,
@@ -14758,23 +14799,11 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 115,
     synonyms: {
       B1: ["der Irrtum"],
       B2: ["das Versehen"],
     },
-  },
-  {
-    id: 991,
-    word: "zum Teil",
-    translation: "partially / in part",
-    definition: "Nicht vollständig, teilweise.",
-    example: "Die Fragen waren zum Teil sehr schwer.",
-    exampleTranslation: "The questions were partly very difficult.",
-    thema: "Grammatik-Grundlagen",
-    level: "A1",
-    type: "phrase",
-    priority: "Medium",
-    favorite: false,
   },
   {
     id: 992,
@@ -14788,6 +14817,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 105,
     synonyms: {
       A2: ["die Antwort"],
       B2: ["der Ausweg"],
@@ -14805,6 +14835,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 14.5,
     synonyms: {
       A2: ["probieren", "testen"],
       B1: ["erproben"],
@@ -14822,6 +14853,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 2.57,
     family: "das Buch",
   },
   {
@@ -14836,6 +14868,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 5.05,
     family: "lernen",
   },
   {
@@ -14851,6 +14884,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 11.7,
   },
   {
     id: 997,
@@ -14864,6 +14898,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 7.08,
   },
   {
     id: 998,
@@ -14877,25 +14912,12 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 562,
     synonyms: {
       A2: ["echt"],
       B1: ["tatsächlich"],
       C1: ["wahrhaftig"],
     },
-  },
-  {
-    id: 999,
-    word: "auswendig lernen",
-    translation: "to memorize / to learn by heart",
-    definition: "Etwas im Gedächtnis behalten durch Lernen.",
-    example: "Wir müssen die Vokabeln auswendig lernen.",
-    exampleTranslation: "We have to memorize the vocabulary.",
-    thema: "Schule und Lernen",
-    level: "A1",
-    type: "phrase",
-    family: "lernen",
-    priority: "High",
-    favorite: false,
   },
   
   {
@@ -14910,6 +14932,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 309,
     synonyms: {
       A2: ["andere"],
       B1: ["zusätzliche"],
@@ -14927,6 +14950,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 4.9,
     family: "geben",
     synonyms: {
       B1: ["weiterreichen"],
@@ -14945,6 +14969,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.09,
     family: "der Computer",
     synonyms: {
       B2: ["das IT-Unternehmen"],
@@ -14962,6 +14987,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 6.31,
     family: "der Erzieher",
     synonyms: {
       B1: ["der Kindergärtner"],
@@ -14980,6 +15006,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.31,
   },
   
   {
@@ -14992,6 +15019,7 @@ export const A1_Vocabulary = [
     thema: "Medien",
     level: "A1",
     type: "word",
+    frequency: 2.57,
     family: "das Buch",
     priority: "Low",
     favorite: true,
@@ -15008,6 +15036,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 229,
     synonyms: {
       B1: ["der Verkaufsstand"],
     },
@@ -15024,6 +15053,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.78,
   },
   {
     id: 1011,
@@ -15035,6 +15065,7 @@ export const A1_Vocabulary = [
     thema: "Medien",
     level: "A1",
     type: "word",
+    frequency: 7.08,
     priority: "Medium",
     favorite: true,
   },
@@ -15050,6 +15081,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.1,
     family: "das Herz",
   },
   
@@ -15065,6 +15097,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 4.68,
     family: "Weihnachten",
   },
   {
@@ -15079,6 +15112,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 16.2,
     synonyms: {
       A2: ["aufstellen"],
       B1: ["errichten"],
@@ -15098,6 +15132,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 5.75,
     synonyms: {
       A1: ["anschauen", "ansehen"],
       B1: ["betrachten"],
@@ -15115,6 +15150,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 14.5,
     synonyms: {
       A2: ["wunderbar", "schön"],
       B1: ["großartig"],
@@ -15133,6 +15169,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 3.39,
     family: "die Wurst",
   },
   {
@@ -15147,6 +15184,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.31,
     family: "die Kartoffel",
     synonyms: {
       B2: ["der Reibekuchen"],
@@ -15164,6 +15202,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.29,
   },
   {
     id: 1021,
@@ -15177,6 +15216,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.88,
     synonyms: {
       A1: ["die Pommes"],
     },
@@ -15193,6 +15233,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 3.63,
   },
   {
     id: 1023,
@@ -15206,6 +15247,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.74,
     family: "der Bauch",
     synonyms: {
       A2: ["die Bauchschmerzen"],
@@ -15224,6 +15266,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 2.04,
     synonyms: {
       A2: ["unmodern"],
       B2: ["veraltet", "überholt"],
@@ -15242,6 +15285,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.71,
   },
   {
     id: 1026,
@@ -15256,6 +15300,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.06,
     family: "Weihnachten",
     synonyms: {
       B1: ["die Christbaumkugel"],
@@ -15273,6 +15318,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 34.7,
     family: "der Ring",
   },
   {
@@ -15287,6 +15333,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.74,
   },
   {
     id: 1029,
@@ -15300,6 +15347,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 11.7,
   },
   {
     id: 1030,
@@ -15313,6 +15361,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 42.7,
     family: "Weihnachten",
   },
   {
@@ -15327,6 +15376,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.39,
   },
   {
     id: 1032,
@@ -15340,6 +15390,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.04,
     family: "die Karte",
     synonyms: {
       A2: ["das Konzertticket"],
@@ -15357,6 +15408,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 32.4,
   },
   {
     id: 1034,
@@ -15370,6 +15422,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.78,
     synonyms: {
       B2: ["der Pfefferkuchen"],
     },
@@ -15387,6 +15440,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.32,
     family: "der Karneval",
     synonyms: {
       B1: ["der Faschingsumzug"],
@@ -15405,6 +15459,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 63.1,
     synonyms: {
       B1: ["gefragt"],
       B2: ["nachgefragt"],
@@ -15422,6 +15477,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 2.51,
     synonyms: {
       A2: ["das Fest"],
       B2: ["die Kirmes"],
@@ -15439,6 +15495,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 5.89,
     family: "Oktober",
     synonyms: {
       B2: ["die Wiesn"],
@@ -15457,6 +15514,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.76,
   },
   {
     id: 1040,
@@ -15471,6 +15529,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 20.9,
   },
   {
     id: 1041,
@@ -15484,6 +15543,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.02,
   },
   {
     id: 1042,
@@ -15497,6 +15557,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 2.75,
     family: "Weihnachten",
     synonyms: {
       A2: ["der Tannenbaum"],
@@ -15515,6 +15576,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.79,
     family: "Weihnachten",
   },
   {
@@ -15529,22 +15591,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 1045,
-    word: "per E-Mail",
-    translation: "by email",
-    definition: "Durch elektronische Post.",
-    example: "Schicken Sie mir bitte die Bewerbung per E-Mail.",
-    exampleTranslation: "Please send me the application by email.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["via E-Mail"],
-    },
+    frequency: 0.01,
   },
   {
     id: 1046,
@@ -15558,6 +15605,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.54,
     family: "fragen",
     synonyms: {
       B1: ["die Nachfrage"],
@@ -15575,6 +15623,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.23,
     synonyms: {
       A2: ["die Bedienung"],
     },
@@ -15591,6 +15640,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.26,
     family: "die Stunde",
     synonyms: {
       B1: ["der Stundensatz"],
@@ -15608,6 +15658,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 0.04,
     family: "kaufen",
     synonyms: {
       B1: ["die Aushilfe"],
@@ -15625,26 +15676,11 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 32.4,
     family: "die Zeit",
     synonyms: {
       B1: ["die Zeitspanne"],
       B2: ["die Periode"],
-    },
-  },
-  {
-    id: 1051,
-    word: "pro Stunde",
-    translation: "per hour",
-    definition: "Berechnet für jede Stunde.",
-    example: "Der Lohn beträgt fünfzehn Euro pro Stunde.",
-    exampleTranslation: "The wage is fifteen euros per hour.",
-    thema: "Zeit & Jahreszeiten",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["je Stunde"],
     },
   },
   {
@@ -15659,6 +15695,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 20.9,
     synonyms: {
       A2: ["der Unsinn"],
       B1: ["der Blödsinn"],
@@ -15677,6 +15714,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 22.9,
     synonyms: {
       B2: ["der Irrsinn", "die Verrücktheit"],
     },
@@ -15693,6 +15731,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 0.02,
     synonyms: {
       B1: ["zusammenknüllen"],
     },
@@ -15710,6 +15749,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.12,
     family: "der Platz",
     synonyms: {
       B1: ["die Lehrstelle"],
@@ -15727,6 +15767,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 4.9,
     synonyms: {
       A2: ["der Plan"],
       B2: ["das Vorhaben"],
@@ -15744,6 +15785,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 41.7,
   },
   {
     id: 1058,
@@ -15757,6 +15799,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 13.2,
   },
   {
     id: 1059,
@@ -15770,25 +15813,10 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 2.45,
     family: "der Abend",
     synonyms: {
       B1: ["der Weihnachtsabend"],
-    },
-  },
-  {
-    id: 1060,
-    word: "im Erdgeschoss",
-    translation: "on the ground floor",
-    definition: "Das unterste Stockwerk eines Hauses auf Straßenebene.",
-    example: "Ihre Wohnung ist im Erdgeschoss.",
-    exampleTranslation: "Their apartment is on the ground floor.",
-    thema: "Haus & Küche",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["parterre"],
     },
   },
   {
@@ -15805,6 +15833,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 57.5,
     family: "bezahlen",
     synonyms: {
       A1: ["zahlen"],
@@ -15824,6 +15853,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 513,
     synonyms: {
       A2: ["möchten"],
       B2: ["beabsichtigen"],
@@ -15841,2196 +15871,9 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 123,
     synonyms: {
       A2: ["der Teil"],
-    },
-  },
-  {
-    id: 1064,
-    word: "Oh nein!",
-    translation: "Oh no!",
-    definition: "Ausruf bei schlechten Nachrichten.",
-    example: "Oh nein! Ich habe meinen Schlüssel vergessen.",
-    exampleTranslation: "Oh no! I forgot my key.",
-    thema: "Gefühle",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1065,
-    word: "Wie schön!",
-    translation: "How lovely!",
-    definition: "Ausruf, wenn man etwas schön findet.",
-    example: "Du hast dein Zimmer neu gestrichen. Wie schön!",
-    exampleTranslation: "You painted your room. How lovely!",
-    thema: "Gefühle",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Wie toll!"],
-      B1: ["Wie wunderbar!"],
-    },
-  },
-  {
-    id: 1066,
-    word: "Alles klar",
-    translation: "All good / Got it / Understood",
-    definition:
-      "Man bestätigt, dass alles in Ordnung ist oder verstanden wurde.",
-    example: "Alles klar, bis morgen!",
-    exampleTranslation: "All good, see you tomorrow!",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["Okay"],
-      A2: ["In Ordnung"],
-      B1: ["Verstanden"],
-    },
-  },
-  
-  {
-    id: 1068,
-    word: "Schön, dich zu sehen",
-    translation: "Nice to see you",
-    definition: "Höfliche Begrüßung.",
-    example: "Schön, dich zu sehen!",
-    exampleTranslation: "Nice to see you!",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1069,
-    word: "Viel Spaß!",
-    translation: "Have fun! / Enjoy!",
-    definition: "Man wünscht jemandem Freude.",
-    example: "Ihr geht ins Kino? Viel Spaß!",
-    exampleTranslation: "You're going to the cinema? Have fun!",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["Viel Vergnügen!"],
-    },
-  },
-  
-  {
-    id: 1071,
-    word: "Freut mich!",
-    translation: "Nice to meet you!",
-    definition: "Höfliche Reaktion bei der ersten Begegnung.",
-    example: "Ich bin Lena. – Freut mich!",
-    exampleTranslation: "I'm Lena. – Nice to meet you!",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["Angenehm!"],
-      B2: ["Sehr erfreut!"],
-    },
-  },
-  {
-    id: 1072,
-    word: "Hast du Haustiere?",
-    translation: "Do you have any pets?",
-    definition: "Frage nach Tieren.",
-    example: "Hast du Haustiere?",
-    exampleTranslation: "Do you have any pets?",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1073,
-    word: "Bis bald!",
-    translation: "See you soon!",
-    definition: "Verabschiedung.",
-    example: "Bis bald!",
-    exampleTranslation: "See you soon!",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["Bis demnächst!"],
-    },
-  },
-  {
-    id: 1074,
-    word: "Klingt gut",
-    translation: "Sounds good",
-    definition: "Man stimmt zu.",
-    example: "Wir treffen uns um acht. – Klingt gut!",
-    exampleTranslation: "We'll meet at eight. – Sounds good!",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Das klingt gut"],
-      B1: ["Hört sich gut an"],
-    },
-  },
-  {
-    id: 1075,
-    word: "Zum Beispiel",
-    translation: "For example",
-    definition: "Leitet ein Beispiel ein.",
-    example: "Ich mag Obst, zum Beispiel Äpfel.",
-    exampleTranslation: "I like fruit, for example apples.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["Beispielsweise"],
-    },
-  },
-  
-  {
-    id: 1077,
-    word: "Hallo, hier spricht...",
-    translation: "Hello, this is... speaking",
-    definition: "Meldung am Telefon.",
-    example: "Hallo, hier spricht Maria Schmidt.",
-    exampleTranslation: "Hello, this is Maria Schmidt speaking.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Hallo, hier ist..."],
-    },
-  },
-  {
-    id: 1078,
-    word: "Wo treffen wir uns?",
-    translation: "Where shall we meet?",
-    definition: "Frage nach dem Treffpunkt.",
-    example: "Wo treffen wir uns?",
-    exampleTranslation: "Where shall we meet?",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1079,
-    word: "Halb sieben",
-    translation: "Half past six",
-    definition: "Uhrzeit.",
-    example: "Es ist halb sieben.",
-    exampleTranslation: "It's half past six.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Sechs Uhr dreißig"],
-    },
-  },
-  {
-    id: 1080,
-    word: "Viertel vor acht",
-    translation: "Quarter to eight",
-    definition: "Uhrzeit.",
-    example: "Es ist Viertel vor acht.",
-    exampleTranslation: "It's quarter to eight.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Sieben Uhr fünfundvierzig"],
-      B1: ["Dreiviertel acht"],
-    },
-  },
-  {
-    id: 1081,
-    word: "Wann fängt es an?",
-    translation: "What time does it start?",
-    definition: "Frage nach dem Beginn.",
-    example: "Wann fängt es an?",
-    exampleTranslation: "What time does it start?",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Wann beginnt es?"],
-    },
-  },
-  {
-    id: 1082,
-    word: "Wie fühlst du dich?",
-    translation: "How are you feeling?",
-    definition: "Frage nach dem Befinden.",
-    example: "Wie fühlst du dich?",
-    exampleTranslation: "How are you feeling?",
-    thema: "Gefühle",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Wie geht es dir?"],
-    },
-  },
-  {
-    id: 1083,
-    word: "Ich bin müde",
-    translation: "I am tired",
-    definition: "Zustand.",
-    example: "Ich bin müde.",
-    exampleTranslation: "I'm tired.",
-    thema: "Gefühle",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["Ich bin erschöpft"],
-    },
-  },
-  {
-    id: 1084,
-    word: "Ich bin glücklich",
-    translation: "I am happy",
-    definition: "Gefühl.",
-    example: "Ich bin glücklich.",
-    exampleTranslation: "I'm happy.",
-    thema: "Gefühle",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ich bin froh"],
-      B1: ["Ich bin zufrieden"],
-    },
-  },
-  {
-    id: 1085,
-    word: "Ich bin traurig",
-    translation: "I am sad",
-    definition: "Gefühl.",
-    example: "Ich bin traurig.",
-    exampleTranslation: "I'm sad.",
-    thema: "Gefühle",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ich bin unglücklich"],
-      B2: ["Ich bin betrübt"],
-    },
-  },
-  {
-    id: 1086,
-    word: "Das tut weh",
-    translation: "That hurts",
-    definition: "Schmerz.",
-    example: "Aua, das tut weh!",
-    exampleTranslation: "Ouch, that hurts!",
-    thema: "Gefühle",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["Das schmerzt"],
-    },
-  },
-  {
-    id: 1087,
-    word: "Es tut mir leid",
-    translation: "I am sorry",
-    definition: "Entschuldigung.",
-    example: "Es tut mir leid!",
-    exampleTranslation: "I'm sorry!",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Entschuldigung"],
-      B1: ["Verzeihung"],
-      B2: ["Ich bedauere"],
-    },
-  },
-  {
-    id: 1088,
-    word: "Danke dir!",
-    translation: "Thanks!",
-    definition: "Dank.",
-    example: "Danke dir!",
-    exampleTranslation: "Thanks!",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["Danke!"],
-      A2: ["Danke schön!"],
-    },
-  },
-  {
-    id: 1089,
-    word: "Danke für deine Hilfe",
-    translation: "Thanks for your help",
-    definition: "Dank.",
-    example: "Danke für deine Hilfe!",
-    exampleTranslation: "Thanks for your help!",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Vielen Dank für deine Hilfe"],
-      B1: ["Ich bin dir dankbar für deine Hilfe"],
-    },
-  },
-  {
-    id: 1090,
-    word: "Gern geschehen",
-    translation: "You are welcome",
-    definition: "Antwort auf Dank.",
-    example: "Danke! – Gern geschehen.",
-    exampleTranslation: "Thanks! – You're welcome.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Bitte schön", "Kein Problem"],
-      B1: ["Nichts zu danken"],
-      B2: ["Keine Ursache"],
-    },
-  },
-  {
-    id: 1091,
-    word: "Sie ist sehr nett",
-    translation: "She is very nice",
-    definition: "Beschreibung.",
-    example: "Sie ist sehr nett.",
-    exampleTranslation: "She's very nice.",
-    thema: "Charakter",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Sie ist sehr freundlich", "Sie ist sehr lieb"],
-      B2: ["Sie ist sehr liebenswürdig"],
-    },
-  },
-  {
-    id: 1092,
-    word: "Sie ist meine beste Freundin",
-    translation: "She is my best friend",
-    definition: "Beziehung.",
-    example: "Sie ist meine beste Freundin.",
-    exampleTranslation: "She's my best friend.",
-    thema: "Gesellschaft",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["Sie ist meine engste Freundin"],
-    },
-  },
-  {
-    id: 1093,
-    word: "Er ist mein Nachbar",
-    translation: "He is my neighbour",
-    definition: "Beziehung.",
-    example: "Er ist mein Nachbar.",
-    exampleTranslation: "He's my neighbour.",
-    thema: "Gesellschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1094,
-    word: "Ich mag ihn",
-    translation: "I like him",
-    definition: "Sympathie.",
-    example: "Ich mag ihn.",
-    exampleTranslation: "I like him.",
-    thema: "Gesellschaft",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ich finde ihn nett"],
-      B1: ["Er ist mir sympathisch"],
-    },
-  },
-  {
-    id: 1095,
-    word: "Es schneit",
-    translation: "It is snowing",
-    definition: "Wetter.",
-    example: "Es schneit.",
-    exampleTranslation: "It's snowing.",
-    thema: "Natur & Tiere",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1096,
-    word: "Es ist windig",
-    translation: "It is windy",
-    definition: "Wetter.",
-    example: "Es ist windig.",
-    exampleTranslation: "It's windy.",
-    thema: "Natur & Tiere",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1097,
-    word: "Es ist wolkig",
-    translation: "It is cloudy",
-    definition: "Wetter.",
-    example: "Es ist wolkig.",
-    exampleTranslation: "It's cloudy.",
-    thema: "Natur & Tiere",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["Es ist bewölkt"],
-    },
-  },
-  {
-    id: 1098,
-    word: "Der Himmel ist grau",
-    translation: "The sky is grey",
-    definition: "Wetter.",
-    example: "Der Himmel ist grau.",
-    exampleTranslation: "The sky is grey.",
-    thema: "Natur & Tiere",
-    priority: "Low",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1099,
-    word: "Die Sonne scheint",
-    translation: "The sun is shining",
-    definition: "Wetter.",
-    example: "Die Sonne scheint.",
-    exampleTranslation: "The sun is shining.",
-    thema: "Natur & Tiere",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Es ist sonnig"],
-    },
-  },
-  {
-    id: 1100,
-    word: "Mir ist kalt",
-    translation: "I am cold",
-    definition: "Körpergefühl.",
-    example: "Mir ist kalt.",
-    exampleTranslation: "I'm cold.",
-    thema: "Gesundheit",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      B1: ["Ich friere"],
-    },
-  },
-  {
-    id: 1101,
-    word: "Mir ist warm",
-    translation: "I am warm",
-    definition: "Körpergefühl.",
-    example: "Mir ist warm.",
-    exampleTranslation: "I'm warm.",
-    thema: "Gesundheit",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1102,
-    word: "Mir ist heiß",
-    translation: "I am hot",
-    definition: "Körpergefühl.",
-    example: "Mir ist heiß.",
-    exampleTranslation: "I'm hot.",
-    thema: "Gesundheit",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1103,
-    word: "Der Frühling ist da",
-    translation: "Spring is here",
-    definition: "Jahreszeit.",
-    example: "Der Frühling ist da.",
-    exampleTranslation: "Spring is here.",
-    thema: "Natur & Tiere",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1104,
-    word: "Der Herbst ist da",
-    translation: "Autumn is here",
-    definition: "Jahreszeit.",
-    example: "Der Herbst ist da.",
-    exampleTranslation: "Autumn is here.",
-    thema: "Natur & Tiere",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1105,
-    word: "Wollen wir uns treffen?",
-    translation: "Shall we meet up?",
-    definition: "Vorschlag.",
-    example: "Wollen wir uns treffen?",
-    exampleTranslation: "Shall we meet up?",
-    thema: "Freizeit & Kultur",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Sollen wir uns treffen?"],
-      B1: ["Wollen wir uns verabreden?"],
-    },
-  },
-  {
-    id: 1106,
-    word: "Kommst du mit?",
-    translation: "Do you want to come along?",
-    definition: "Einladung.",
-    example: "Kommst du mit?",
-    exampleTranslation: "Are you coming along?",
-    thema: "Freizeit & Kultur",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Gehst du mit?"],
-      B1: ["Hast du Lust mitzukommen?"],
-    },
-  },
-  {
-    id: 1107,
-    word: "Sprechen Sie Englisch?",
-    translation: "Do you speak English?",
-    definition: "Frage.",
-    example: "Sprechen Sie Englisch?",
-    exampleTranslation: "Do you speak English?",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Können Sie Englisch sprechen?"],
-    },
-  },
-  {
-    id: 1108,
-    word: "Ich spreche kein Deutsch.",
-    translation: "I don't speak German.",
-    definition: "Sprachproblem.",
-    example: "Ich spreche kein Deutsch.",
-    exampleTranslation: "I don't speak German.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ich kann kein Deutsch."],
-    },
-  },
-  {
-    id: 1109,
-    word: "Vielen Dank.",
-    translation: "Thank you very much.",
-    definition: "Dank.",
-    example: "Vielen Dank.",
-    exampleTranslation: "Thank you very much.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["Danke."],
-      A2: ["Danke schön."],
-      B1: ["Besten Dank."],
-      B2: ["Herzlichen Dank."],
-    },
-  },
-  {
-    id: 1110,
-    word: "In Ordnung.",
-    translation: "OK.",
-    definition: "Zustimmung.",
-    example: "In Ordnung. Wir treffen uns um acht.",
-    exampleTranslation: "OK. We'll meet at eight.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["Okay."],
-      A2: ["Alles klar."],
-      B1: ["Einverstanden."],
-    },
-  },
-  {
-    id: 1111,
-    word: "Sehr gut.",
-    translation: "Very good.",
-    definition: "Lob.",
-    example: "Sehr gut, danke.",
-    exampleTranslation: "Very good, thank you.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Prima.", "Super."],
-      B1: ["Ausgezeichnet."],
-      B2: ["Hervorragend."],
-    },
-  },
-  {
-    id: 1112,
-    word: "Sie sind sehr freundlich.",
-    translation: "You are very kind.",
-    definition: "Kompliment.",
-    example: "Sie sind sehr freundlich.",
-    exampleTranslation: "You are very kind.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Sie sind sehr nett."],
-      B2: ["Sie sind sehr liebenswürdig."],
-    },
-  },
-  {
-    id: 1113,
-    word: "Gute Nacht.",
-    translation: "Good night.",
-    definition: "Wunsch vor dem Schlafen.",
-    example: "Gute Nacht!",
-    exampleTranslation: "Good night!",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1114,
-    word: "Wie heißen Sie?",
-    translation: "What's your name?",
-    definition: "Frage nach dem Namen.",
-    example: "Wie heißen Sie?",
-    exampleTranslation: "What's your name?",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["Wie ist Ihr Name?"],
-    },
-  },
-  {
-    id: 1115,
-    word: "Wie geht es Ihnen?",
-    translation: "How are you?",
-    definition: "Höfliche Frage nach dem Befinden.",
-    example: "Wie geht es Ihnen?",
-    exampleTranslation: "How are you?",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1116,
-    word: "Sehr gut, danke.",
-    translation: "Very well, thank you.",
-    definition: "Antwort.",
-    example: "Sehr gut, danke.",
-    exampleTranslation: "Very well, thank you.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1117,
-    word: "Gut, danke.",
-    translation: "Fine, thanks.",
-    definition: "Antwort.",
-    example: "Gut, danke.",
-    exampleTranslation: "Fine, thanks.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "word",
-  },
-  {
-    id: 1118,
-    word: "Und Ihnen?",
-    translation: "And you?",
-    definition: "Rückfrage.",
-    example: "Und Ihnen?",
-    exampleTranslation: "And you?",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1119,
-    word: "Woher kommen Sie?",
-    translation: "Where are you from?",
-    definition: "Frage nach der Herkunft.",
-    example: "Woher kommen Sie?",
-    exampleTranslation: "Where are you from?",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Wo kommen Sie her?"],
-    },
-  },
-  {
-    id: 1120,
-    word: "Bis später!",
-    translation: "See you later!",
-    definition: "Abschied.",
-    example: "Bis später!",
-    exampleTranslation: "See you later!",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Bis nachher!"],
-    },
-  },
-  {
-    id: 1121,
-    word: "Bis morgen!",
-    translation: "See you tomorrow!",
-    definition: "Abschied.",
-    example: "Bis morgen!",
-    exampleTranslation: "See you tomorrow!",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1122,
-    word: "Viel Glück!",
-    translation: "Good luck!",
-    definition: "Wunsch.",
-    example: "Viel Glück!",
-    exampleTranslation: "Good luck!",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Alles Gute!"],
-      B1: ["Toi, toi, toi!"],
-    },
-  },
-  {
-    id: 1123,
-    word: "Bitte sprechen Sie Englisch.",
-    translation: "Please speak English.",
-    definition: "Bitte.",
-    example: "Bitte sprechen Sie Englisch.",
-    exampleTranslation: "Please speak English.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Sprechen Sie bitte Englisch."],
-    },
-  },
-  {
-    id: 1124,
-    word: "Bitte sprechen Sie langsam.",
-    translation: "Speak slowly, please.",
-    definition: "Bitte.",
-    example: "Bitte sprechen Sie langsam.",
-    exampleTranslation: "Speak slowly, please.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Sprechen Sie bitte langsam."],
-    },
-  },
-  {
-    id: 1125,
-    word: "Ich verstehe.",
-    translation: "I understand.",
-    definition: "Verstehen.",
-    example: "Ich verstehe.",
-    exampleTranslation: "I understand.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ich habe verstanden."],
-      B1: ["Ich begreife."],
-    },
-  },
-  {
-    id: 1126,
-    word: "Ich verstehe nicht.",
-    translation: "I don't understand.",
-    definition: "Verstehen.",
-    example: "Ich verstehe nicht.",
-    exampleTranslation: "I don't understand.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ich habe nicht verstanden."],
-      B1: ["Ich begreife das nicht."],
-    },
-  },
-  {
-    id: 1127,
-    word: "Verstehen Sie?",
-    translation: "Do you understand?",
-    definition: "Frage.",
-    example: "Verstehen Sie?",
-    exampleTranslation: "Do you understand?",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Haben Sie verstanden?"],
-    },
-  },
-  {
-    id: 1128,
-    word: "Ich spreche nur wenig Deutsch.",
-    translation: "I speak a little German.",
-    definition: "Sprachniveau.",
-    example: "Ich spreche nur wenig Deutsch.",
-    exampleTranslation: "I speak only a little German.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ich spreche ein bisschen Deutsch."],
-    },
-  },
-  {
-    id: 1129,
-    word: "Was bedeutet das?",
-    translation: "What does that mean?",
-    definition: "Frage.",
-    example: "Was bedeutet das?",
-    exampleTranslation: "What does that mean?",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Was heißt das?"],
-    },
-  },
-  {
-    id: 1130,
-    word: "Es gibt...",
-    translation: "There is... / There are...",
-    definition: "Existenz.",
-    example: "Es gibt hier ein Café.",
-    exampleTranslation: "There is a café here.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1131,
-    word: "Können Sie mir helfen?",
-    translation: "Can you help me?",
-    definition: "Bitte.",
-    example: "Können Sie mir helfen?",
-    exampleTranslation: "Can you help me?",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Könnten Sie mir helfen?"],
-      B1: ["Würden Sie mir helfen?"],
-    },
-  },
-  
-  
-  {
-    id: 1134,
-    word: "Ist es kostenlos?",
-    translation: "Is it free?",
-    definition: "Frage.",
-    example: "Ist es kostenlos?",
-    exampleTranslation: "Is it free?",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ist es gratis?"],
-      B1: ["Ist es umsonst?"],
-    },
-  },
-  {
-    id: 1135,
-    word: "Wo sind die Toiletten?",
-    translation: "Where are the toilets?",
-    definition: "Frage nach dem Weg.",
-    example: "Wo sind die Toiletten?",
-    exampleTranslation: "Where are the toilets?",
-    thema: "Reisen & Verkehr",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["Wo ist die Toilette?"],
-    },
-  },
-  
-  {
-    id: 1137,
-    word: "Zu viel.",
-    translation: "Too much.",
-    definition: "Menge.",
-    example: "Das ist zu viel.",
-    exampleTranslation: "That's too much.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1138,
-    word: "Wie spät ist es?",
-    translation: "What time is it?",
-    definition: "Frage.",
-    example: "Wie spät ist es?",
-    exampleTranslation: "What time is it?",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Wie viel Uhr ist es?"],
-    },
-  },
-  {
-    id: 1139,
-    word: "Ist es täglich geöffnet?",
-    translation: "Is this open daily?",
-    definition: "Frage.",
-    example: "Ist es täglich geöffnet?",
-    exampleTranslation: "Is this open daily?",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Haben Sie jeden Tag geöffnet?"],
-    },
-  },
-  {
-    id: 1140,
-    word: "Wie lange dauert es?",
-    translation: "How long does it take?",
-    definition: "Frage.",
-    example: "Wie lange dauert es?",
-    exampleTranslation: "How long does it take?",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["Wie lang dauert es?"],
-    },
-  },
-  {
-    id: 1141,
-    word: "Wie weit ist es?",
-    translation: "How far?",
-    definition: "Frage.",
-    example: "Wie weit ist es?",
-    exampleTranslation: "How far is it?",
-    thema: "Reisen & Verkehr",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ist es weit?"],
-    },
-  },
-  {
-    id: 1142,
-    word: "Warum nicht?",
-    translation: "Why not?",
-    definition: "Frage.",
-    example: "Warum nicht?",
-    exampleTranslation: "Why not?",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Wieso nicht?"],
-      B2: ["Weshalb nicht?"],
-    },
-  },
-  
-  
-  {
-    id: 1145,
-    word: "Wie bitte?",
-    translation: "What? (didn't hear)",
-    definition: "Rückfrage.",
-    example: "Wie bitte?",
-    exampleTranslation: "Pardon?",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Wie?", "Was haben Sie gesagt?"],
-      B2: ["Pardon?"],
-    },
-  },
-  {
-    id: 1146,
-    word: "Akzeptieren Sie Kreditkarten?",
-    translation: "Do you accept credit cards?",
-    definition: "Frage beim Bezahlen.",
-    example: "Akzeptieren Sie Kreditkarten?",
-    exampleTranslation: "Do you accept credit cards?",
-    thema: "Finanzen",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Nehmen Sie Kreditkarten?", "Kann ich mit Kreditkarte zahlen?"],
-    },
-  },
-  {
-    id: 1147,
-    word: "Herzlichen Glückwunsch zum Geburtstag!",
-    translation: "Happy birthday!",
-    definition: "Glückwunsch.",
-    example: "Herzlichen Glückwunsch zum Geburtstag!",
-    exampleTranslation: "Happy birthday!",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Alles Gute zum Geburtstag!"],
-      B1: ["Ich gratuliere zum Geburtstag!"],
-    },
-  },
-  {
-    id: 1148,
-    word: "Wohin fahren Sie?",
-    translation: "Where are you going?",
-    definition: "Frage.",
-    example: "Wohin fahren Sie?",
-    exampleTranslation: "Where are you going?",
-    thema: "Reisen & Verkehr",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Wohin möchten Sie fahren?"],
-    },
-  },
-  {
-    id: 1149,
-    word: "Wann kommt er an?",
-    translation: "When will it arrive?",
-    definition: "Frage.",
-    example: "Wann kommt er an?",
-    exampleTranslation: "When does it arrive?",
-    thema: "Reisen & Verkehr",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Wann ist er da?"],
-      B2: ["Wann trifft er ein?"],
-    },
-  },
-  {
-    id: 1150,
-    word: "Zu dieser Adresse.",
-    translation: "To this address.",
-    definition: "Taxifahrt.",
-    example: "Zu dieser Adresse, bitte.",
-    exampleTranslation: "To this address, please.",
-    thema: "Reisen & Verkehr",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1151,
-    word: "Es tut mir sehr leid.",
-    translation: "I am very sorry.",
-    definition: "Entschuldigung.",
-    example: "Es tut mir sehr leid.",
-    exampleTranslation: "I am very sorry.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Es tut mir wirklich leid."],
-      B2: ["Ich bedauere das sehr."],
-    },
-  },
-  {
-    id: 1152,
-    word: "Wie viel kostet das?",
-    translation: "How much?",
-    definition: "Frage.",
-    example: "Wie viel kostet das?",
-    exampleTranslation: "How much is that?",
-    thema: "Finanzen",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["Was kostet das?"],
-      A2: ["Wie teuer ist das?"],
-    },
-  },
-  {
-    id: 1153,
-    word: "Ich nehme es.",
-    translation: "I'll take it.",
-    definition: "Entscheidung.",
-    example: "Ich nehme es.",
-    exampleTranslation: "I'll take it.",
-    thema: "Finanzen",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ich kaufe es.", "Das nehme ich."],
-    },
-  },
-  {
-    id: 1154,
-    word: "Wie viel ist es?",
-    translation: "How much is it?",
-    definition: "Frage nach dem Preis.",
-    example: "Wie viel ist es?",
-    exampleTranslation: "How much is it?",
-    thema: "Finanzen",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["Was kostet das?"],
-    },
-  },
-  
-  {
-    id: 1156,
-    word: "Kann ich jetzt bezahlen?",
-    translation: "Can I pay now?",
-    definition: "Frage.",
-    example: "Kann ich jetzt bezahlen?",
-    exampleTranslation: "Can I pay now?",
-    thema: "Finanzen",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Darf ich jetzt zahlen?"],
-    },
-  },
-  {
-    id: 1157,
-    word: "Die Rechnung, bitte.",
-    translation: "The bill, please.",
-    definition: "Bitte im Restaurant.",
-    example: "Die Rechnung, bitte.",
-    exampleTranslation: "The bill, please.",
-    thema: "Essen & Gastronomie",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "word",
-    synonyms: {
-      A2: ["Zahlen, bitte."],
-      B1: ["Ich möchte bezahlen."],
-    },
-  },
-  {
-    id: 1158,
-    word: "Wir hätten gern einen Tisch für zwei.",
-    translation: "We'd like a table for two.",
-    definition: "Wunsch im Restaurant.",
-    example: "Wir hätten gern einen Tisch für zwei.",
-    exampleTranslation: "We'd like a table for two.",
-    thema: "Essen & Gastronomie",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Wir möchten einen Tisch für zwei."],
-    },
-  },
-  {
-    id: 1159,
-    word: "Ist dieser Tisch frei?",
-    translation: "Is this table free?",
-    definition: "Frage im Restaurant.",
-    example: "Ist dieser Tisch frei?",
-    exampleTranslation: "Is this table free?",
-    thema: "Essen & Gastronomie",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ist hier noch frei?", "Ist der Tisch noch frei?"],
-    },
-  },
-  {
-    id: 1160,
-    word: "Darf ich hier sitzen?",
-    translation: "May I sit here?",
-    definition: "Frage.",
-    example: "Darf ich hier sitzen?",
-    exampleTranslation: "May I sit here?",
-    thema: "Essen & Gastronomie",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ist hier noch ein Platz frei?", "Kann ich mich hierher setzen?"],
-    },
-  },
-  {
-    id: 1161,
-    word: "Dürfen wir hier sitzen?",
-    translation: "May we sit here?",
-    definition: "Frage.",
-    example: "Dürfen wir hier sitzen?",
-    exampleTranslation: "May we sit here?",
-    thema: "Essen & Gastronomie",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Können wir uns hierher setzen?"],
-    },
-  },
-  {
-    id: 1162,
-    word: "Was ist das für ein Gericht?",
-    translation: "What kind of dish is that?",
-    definition: "Frage.",
-    example: "Was ist das für ein Gericht?",
-    exampleTranslation: "What kind of dish is that?",
-    thema: "Essen & Gastronomie",
-    level: "A1",
-    type: "Phrase",
-    priority: "Medium",
-    favorite: false,
-    synonyms: {"A2":["Was für ein Gericht ist das?"]},
-  },
-  {
-    id: 1163,
-    word: "Was ist das?",
-    translation: "What is that? (pointing)",
-    definition: "Frage.",
-    example: "Was ist das?",
-    exampleTranslation: "What is that?",
-    thema: "Essen & Gastronomie",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1164,
-    word: "Bitte, noch eins.",
-    translation: "One more, please.",
-    definition: "Bitte.",
-    example: "Bitte, noch eins.",
-    exampleTranslation: "One more, please.",
-    thema: "Essen & Gastronomie",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Noch eins, bitte."],
-    },
-  },
-  {
-    id: 1165,
-    word: "Ich bin satt.",
-    translation: "I'm full.",
-    definition: "Aussage.",
-    example: "Ich bin satt.",
-    exampleTranslation: "I'm full.",
-    thema: "Essen & Gastronomie",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ich habe genug."],
-    },
-  },
-  {
-    id: 1166,
-    word: "Ich hätte gern ein...",
-    translation: "I'd like a...",
-    definition: "Wunsch.",
-    example: "Ich hätte gern ein Bier.",
-    exampleTranslation: "I'd like a beer.",
-    thema: "Essen & Gastronomie",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["Ich möchte ein..."],
-    },
-  },
-  
-  {
-    id: 1168,
-    word: "Kein Alkohol.",
-    translation: "No alcohol.",
-    definition: "Wunsch.",
-    example: "Kein Alkohol, bitte.",
-    exampleTranslation: "No alcohol, please.",
-    thema: "Essen & Gastronomie",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1169,
-    word: "Auf Ihre Gesundheit!",
-    translation: "To your health!",
-    definition: "Trinkspruch.",
-    example: "Auf Ihre Gesundheit!",
-    exampleTranslation: "To your health!",
-    thema: "Freizeit & Kultur",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["Prost!"],
-      A2: ["Zum Wohl!"],
-    },
-  },
-  {
-    id: 1170,
-    word: "Es gefällt mir.",
-    translation: "I like it.",
-    definition: "Gefallen ausdrücken.",
-    example: "Das Bild gefällt mir.",
-    exampleTranslation: "I like the picture.",
-    thema: "Denken & Meinung",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ich mag es.", "Ich finde es schön."],
-      B2: ["Es sagt mir zu."],
-    },
-  },
-  {
-    id: 1171,
-    word: "Wo ist die Post?",
-    translation: "Where is the post office?",
-    definition: "Frage.",
-    example: "Wo ist die Post?",
-    exampleTranslation: "Where is the post office?",
-    thema: "Reisen & Verkehr",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Wo ist das Postamt?"],
-    },
-  },
-  
-  {
-    id: 1173,
-    word: "Rufen Sie einen Arzt!",
-    translation: "Call a doctor.",
-    definition: "Notruf.",
-    example: "Rufen Sie einen Arzt!",
-    exampleTranslation: "Call a doctor!",
-    thema: "Sicherheit",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Holen Sie einen Arzt!"],
-    },
-  },
-  {
-    id: 1174,
-    word: "Rufen Sie die Polizei!",
-    translation: "Call the police!",
-    definition: "Notruf.",
-    example: "Rufen Sie die Polizei!",
-    exampleTranslation: "Call the police!",
-    thema: "Sicherheit",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Holen Sie die Polizei!"],
-      B1: ["Verständigen Sie die Polizei!"],
-    },
-  },
-  {
-    id: 1175,
-    word: "Wie lang dauert es?",
-    translation: "How long will it take?",
-    definition: "Frage.",
-    example: "Wie lange dauert es?",
-    exampleTranslation: "How long will it take?",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["Wie lange dauert es?"],
-    },
-  },
-  {
-    id: 1176,
-    word: "Ich bin krank.",
-    translation: "I am sick.",
-    definition: "Krankheit.",
-    example: "Ich bin krank.",
-    exampleTranslation: "I'm ill.",
-    thema: "Gesundheit",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Mir geht es nicht gut."],
-      B1: ["Ich bin erkrankt."],
-    },
-  },
-  {
-    id: 1177,
-    word: "Hier tut es weh.",
-    translation: "It hurts here.",
-    definition: "Schmerz.",
-    example: "Hier tut es weh.",
-    exampleTranslation: "It hurts here.",
-    thema: "Gesundheit",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Hier habe ich Schmerzen."],
-      B1: ["Hier schmerzt es."],
-    },
-  },
-  {
-    id: 1178,
-    word: "Autsch! Das tut weh!",
-    translation: "Ouch! That hurts!",
-    definition: "Schmerz.",
-    example: "Autsch! Das tut weh!",
-    exampleTranslation: "Ouch! That hurts!",
-    thema: "Gesundheit",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  
-  {
-    id: 1180,
-    word: "Wohin gehen Sie?",
-    translation: "Where are you going?",
-    definition: "Frage.",
-    example: "Wohin gehen Sie?",
-    exampleTranslation: "Where are you going?",
-    thema: "Reisen & Verkehr",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Wohin möchten Sie gehen?"],
-    },
-  },
-  {
-    id: 1181,
-    word: "Wie heißt du?",
-    translation: "What's your name?",
-    definition: "Frage.",
-    example: "Wie heißt du?",
-    exampleTranslation: "What's your name?",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["Wie ist dein Name?"],
-    },
-  },
-  {
-    id: 1182,
-    word: "Wie alt bist du?",
-    translation: "How old are you?",
-    definition: "Frage.",
-    example: "Wie alt bist du?",
-    exampleTranslation: "How old are you?",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1183,
-    word: "Wie alt bin ich?",
-    translation: "How old am I?",
-    definition: "Frage.",
-    example: "Wie alt bin ich?",
-    exampleTranslation: "How old am I?",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1184,
-    word: "Bitte schön.",
-    translation: "You're welcome.",
-    definition: "Antwort auf Dank.",
-    example: "Danke! – Bitte schön.",
-    exampleTranslation: "Thanks! – You're welcome.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Gern geschehen."],
-      B1: ["Nichts zu danken."],
-      B2: ["Keine Ursache."],
-    },
-  },
-  {
-    id: 1185,
-    word: "Ich liebe dich.",
-    translation: "I love you.",
-    definition: "Zuneigung.",
-    example: "Ich liebe dich.",
-    exampleTranslation: "I love you.",
-    thema: "Gefühle",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1186,
-    word: "Haben Sie ein Zimmer frei?",
-    translation: "Do you have a room?",
-    definition: "Frage im Hotel.",
-    example: "Haben Sie ein Zimmer frei?",
-    exampleTranslation: "Do you have a room available?",
-    thema: "Reisen & Verkehr",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ist ein Zimmer frei?"],
-    },
-  },
-  {
-    id: 1187,
-    word: "Was kostet das?",
-    translation: "How much is it?",
-    definition: "Frage.",
-    example: "Was kostet das?",
-    exampleTranslation: "How much does that cost?",
-    thema: "Finanzen",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["Wie viel kostet das?"],
-      A2: ["Wie teuer ist das?"],
-    },
-  },
-  {
-    id: 1188,
-    word: "Frohe Weihnachten!",
-    translation: "Merry Christmas!",
-    definition: "Festtagswunsch.",
-    example: "Frohe Weihnachten!",
-    exampleTranslation: "Merry Christmas!",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Fröhliche Weihnachten!"],
-      B1: ["Frohes Fest!"],
-    },
-  },
-  {
-    id: 1189,
-    word: "Ein frohes neues Jahr!",
-    translation: "Happy New Year!",
-    definition: "Festtagswunsch.",
-    example: "Ein frohes neues Jahr!",
-    exampleTranslation: "Happy New Year!",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Frohes neues Jahr!"],
-      B1: ["Guten Rutsch!"],
-    },
-  },
-  {
-    id: 1190,
-    word: "Ist es weit?",
-    translation: "Is it far?",
-    definition: "Frage.",
-    example: "Ist es weit?",
-    exampleTranslation: "Is it far?",
-    thema: "Reisen & Verkehr",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Wie weit ist es?"],
-    },
-  },
-  {
-    id: 1191,
-    word: "Sprechen Sie bitte langsamer.",
-    translation: "Please speak more slowly.",
-    definition: "Höfliche Bitte.",
-    example: "Sprechen Sie bitte langsamer.",
-    exampleTranslation: "Please speak more slowly.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Können Sie bitte langsamer sprechen?"],
-    },
-  },
-  {
-    id: 1192,
-    word: "Ich weiß nicht",
-    translation: "I don't know.",
-    definition: "Unwissen.",
-    example: "Ich weiß nicht, wo er ist.",
-    exampleTranslation: "I don't know where he is.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Keine Ahnung", "Das weiß ich nicht"],
-    },
-  },
-  {
-    id: 1193,
-    word: "Wo ist der Bahnhof?",
-    translation: "Where is the station?",
-    definition: "Frage nach dem Weg.",
-    example: "Wo ist der Bahnhof?",
-    exampleTranslation: "Where is the station?",
-    thema: "Reisen & Verkehr",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Wo finde ich den Bahnhof?"],
-    },
-  },
-  {
-    id: 1194,
-    word: "Wie komme ich zum Bahnhof?",
-    translation: "How do I get to the station?",
-    definition: "Frage nach dem Weg.",
-    example: "Wie komme ich zum Bahnhof?",
-    exampleTranslation: "How do I get to the station?",
-    thema: "Reisen & Verkehr",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Wo geht es zum Bahnhof?"],
-      B1: ["Wie gelange ich zum Bahnhof?"],
-    },
-  },
-  {
-    id: 1195,
-    word: "Wo ist die Toilette?",
-    translation: "Where is the toilet?",
-    definition: "Frage nach dem Weg.",
-    example: "Wo ist die Toilette?",
-    exampleTranslation: "Where is the toilet?",
-    thema: "Reisen & Verkehr",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A1: ["Wo ist das WC?"],
-    },
-  },
-  {
-    id: 1196,
-    word: "Ich habe eine Reservierung.",
-    translation: "I have a reservation.",
-    definition: "Aussage im Hotel.",
-    example: "Ich habe eine Reservierung.",
-    exampleTranslation: "I have a reservation.",
-    thema: "Reisen & Verkehr",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ich habe reserviert."],
-      B1: ["Ich habe eine Buchung."],
-    },
-  },
-  {
-    id: 1197,
-    word: "Ein Ticket bitte.",
-    translation: "One ticket, please.",
-    definition: "Kauf einer Fahrkarte.",
-    example: "Ein Ticket bitte.",
-    exampleTranslation: "One ticket, please.",
-    thema: "Reisen & Verkehr",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Eine Fahrkarte, bitte."],
-    },
-  },
-  {
-    id: 1198,
-    word: "Kann ich mit Karte zahlen?",
-    translation: "Can I pay by card?",
-    definition: "Frage beim Bezahlen.",
-    example: "Kann ich mit Karte zahlen?",
-    exampleTranslation: "Can I pay by card?",
-    thema: "Finanzen",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Nehmen Sie Karten?"],
-      B1: ["Ist Kartenzahlung möglich?"],
-    },
-  },
-  {
-    id: 1199,
-    word: "Wo kann ich essen?",
-    translation: "Where can I eat?",
-    definition: "Frage.",
-    example: "Wo kann ich essen?",
-    exampleTranslation: "Where can I eat?",
-    thema: "Essen & Gastronomie",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Wo gibt es etwas zu essen?"],
-    },
-  },
-  {
-    id: 1200,
-    word: "Die Speisekarte, bitte.",
-    translation: "The menu, please.",
-    definition: "Bitte im Restaurant.",
-    example: "Die Speisekarte, bitte.",
-    exampleTranslation: "The menu, please.",
-    thema: "Essen & Gastronomie",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "word",
-    synonyms: {
-      A2: ["Die Karte, bitte."],
-    },
-  },
-  {
-    id: 1201,
-    word: "Ohne Zwiebeln, bitte.",
-    translation: "Without onions, please.",
-    definition: "Wunsch im Restaurant.",
-    example: "Ohne Zwiebeln, bitte.",
-    exampleTranslation: "Without onions, please.",
-    thema: "Essen & Gastronomie",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1202,
-    word: "Es war sehr lecker.",
-    translation: "It was very tasty.",
-    definition: "Kompliment.",
-    example: "Es war sehr lecker.",
-    exampleTranslation: "It was very tasty.",
-    thema: "Essen & Gastronomie",
-    priority: "Medium",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Es hat sehr gut geschmeckt."],
-      B1: ["Es war köstlich."],
-    },
-  },
-  {
-    id: 1203,
-    word: "Noch ein Wasser, bitte.",
-    translation: "Another water, please.",
-    definition: "Bestellung.",
-    example: "Noch ein Wasser, bitte.",
-    exampleTranslation: "Another water, please.",
-    thema: "Essen & Gastronomie",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Noch ein Glas Wasser, bitte."],
-    },
-  },
-  {
-    id: 1204,
-    word: "Und dir?",
-    translation: "And you?",
-    definition: "Rückfrage.",
-    example: "Wie geht es dir? – Gut, und dir?",
-    exampleTranslation: "How are you? – Fine, and you?",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Und bei dir?"],
-    },
-  },
-  {
-    id: 1205,
-    word: "Schön, Sie kennenzulernen.",
-    translation: "Nice to meet you.",
-    definition: "Höfliche Begrüßung.",
-    example: "Schön, Sie kennenzulernen.",
-    exampleTranslation: "Nice to meet you.",
-    thema: "Soziales & Kontakt",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Freut mich, Sie kennenzulernen."],
-      B1: ["Angenehm."],
-      B2: ["Sehr erfreut."],
-    },
-  },
-  {
-    id: 1206,
-    word: "Wie alt sind Sie?",
-    translation: "How old are you?",
-    definition: "Frage nach dem Alter.",
-    example: "Wie alt sind Sie?",
-    exampleTranslation: "How old are you?",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-  },
-  {
-    id: 1207,
-    word: "Alles gut?",
-    translation: "Everything OK?",
-    definition: "Frage.",
-    example: "Alles gut?",
-    exampleTranslation: "Everything OK?",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Alles in Ordnung?", "Alles klar?"],
-    },
-  },
-  {
-    id: 1208,
-    word: "Moment bitte.",
-    translation: "One moment, please.",
-    definition: "Bitte um Geduld.",
-    example: "Moment bitte.",
-    exampleTranslation: "One moment, please.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Einen Moment, bitte."],
-      B1: ["Augenblick, bitte."],
-    },
-  },
-  {
-    id: 1209,
-    word: "Ich bin unterwegs.",
-    translation: "I'm on my way.",
-    definition: "Aussage.",
-    example: "Ich bin unterwegs.",
-    exampleTranslation: "I'm on my way.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ich bin auf dem Weg."],
-    },
-  },
-  {
-    id: 1210,
-    word: "Bin gleich da.",
-    translation: "I'll be there in a minute.",
-    definition: "Aussage.",
-    example: "Bin gleich da.",
-    exampleTranslation: "I'll be there in a minute.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ich bin gleich da.", "Ich komme sofort."],
-    },
-  },
-  {
-    id: 1211,
-    word: "Ich habe Hunger.",
-    translation: "I'm hungry.",
-    definition: "Körpergefühl.",
-    example: "Ich habe Hunger.",
-    exampleTranslation: "I'm hungry.",
-    thema: "Gesundheit",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ich bin hungrig."],
-    },
-  },
-  {
-    id: 1212,
-    word: "Ich habe Durst.",
-    translation: "I'm thirsty.",
-    definition: "Körpergefühl.",
-    example: "Ich habe Durst.",
-    exampleTranslation: "I'm thirsty.",
-    thema: "Gesundheit",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Ich bin durstig."],
-    },
-  },
-  {
-    id: 1213,
-    word: "Das macht nichts.",
-    translation: "That doesn't matter.",
-    definition: "Antwort.",
-    example: "Das macht nichts.",
-    exampleTranslation: "That doesn't matter.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "A1",
-    type: "phrase",
-    synonyms: {
-      A2: ["Kein Problem.", "Das ist nicht schlimm."],
-      B1: ["Das spielt keine Rolle."],
     },
   },
   {
@@ -18045,6 +15888,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 1.02,
   },
   {
     id: 1215,
@@ -18058,6 +15902,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 3.16,
   },
   {
     id: 1216,
@@ -18071,6 +15916,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 2.82,
   },
   {
     id: 1217,
@@ -18084,6 +15930,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 3.47,
   },
   {
     id: 1218,
@@ -18097,6 +15944,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 50.1,
   },
   {
     id: 1219,
@@ -18110,6 +15958,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 53.7,
   },
   {
     id: 1220,
@@ -18123,6 +15972,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 63.1,
   },
   {
     id: 1221,
@@ -18138,6 +15988,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 14.1,
   },
   {
     id: 1222,
@@ -18151,6 +16002,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 102,
   },
   {
     id: 1223,
@@ -18164,6 +16016,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 97.7,
   },
   {
     id: 1224,
@@ -18177,6 +16030,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 79.4,
   },
   {
     id: 1225,
@@ -18190,6 +16044,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 25.1,
   },
   {
     id: 1226,
@@ -18203,6 +16058,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 41.7,
   },
   {
     id: 1227,
@@ -18216,6 +16072,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 38.0,
   },
   {
     id: 1228,
@@ -18229,6 +16086,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 17.4,
   },
   {
     id: 1229,
@@ -18242,6 +16100,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 12.3,
   },
   {
     id: 1230,
@@ -18255,6 +16114,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 6.46,
   },
   {
     id: 1231,
@@ -18268,6 +16128,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 6.03,
   },
   {
     id: 1232,
@@ -18281,6 +16142,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 10.2,
   },
   {
     id: 1233,
@@ -18294,6 +16156,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 36.3,
   },
   {
     id: 1234,
@@ -18307,6 +16170,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 66.1,
   },
   {
     id: 1235,
@@ -18320,6 +16184,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 1.29,
   },
   {
     id: 1236,
@@ -18333,6 +16198,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 102,
   },
   {
     id: 1237,
@@ -18346,6 +16212,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 145,
   },
   {
     id: 1238,
@@ -18359,6 +16226,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 3.47,
   },
   {
     id: 1239,
@@ -18372,6 +16240,7 @@ export const A1_Vocabulary = [
     favorite: false,
     level: "A1",
     type: "word",
+    frequency: 9.77,
   },
   {
     id: 1240,
@@ -18385,6 +16254,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 2.45,
   },
   {
     id: 1241,
@@ -18398,6 +16268,7 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
+    frequency: 60.3,
   },
   {
     id: 1242,
@@ -18411,19 +16282,6 @@ export const A1_Vocabulary = [
     favorite: true,
     level: "A1",
     type: "word",
-  },
-  {
-    id: 1243,
-    word: "Kommst du mit ...?",
-    translation: "Are you coming along ...? / Are you coming with (me/us) ...?",
-    definition:
-      "Eine Frage, mit der man jemanden einlädt, eine Person oder Gruppe an einen Ort oder zu einer Aktivität zu begleiten.",
-    example: "Kommst du mit ins Kino?",
-    exampleTranslation: "Are you coming with me to the cinema?",
-    thema: "Alltag",
-    level: "A1",
-    type: "Phrase",
-    priority: "High",
-    favorite: false,
+    frequency: 1.26,
   },
 ];

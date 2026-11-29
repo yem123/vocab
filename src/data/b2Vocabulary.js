@@ -11,6 +11,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.66,
     synonyms: {
       B1: ["der Arbeitstisch"],
     },
@@ -27,6 +28,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     family: "führen",
     synonyms: {
       B1: ["zurückverfolgen"],
@@ -45,6 +47,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     synonyms: {
       B1: ["die Wissbegier"],
     },
@@ -61,6 +64,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.22,
     family: "bewerben",
     synonyms: {
       B1: ["das Bewerbungscoaching"],
@@ -78,25 +82,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 28.2,
     synonyms: {
       B1: ["größtenteils", "überwiegend"],
-    },
-  },
-  {
-    id: 6505,
-    word: "Kontakt bekommen",
-    translation: "to make contact, to get in touch",
-    definition: "Die Verbindung zu jemandem herstellen oder erhalten.",
-    example: "Auf der Messe konnte ich schnell neuen Kontakt bekommen.",
-    exampleTranslation: "At the fair, I was able to make new contacts quickly.",
-    thema: "Gesellschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "kommen",
-    synonyms: {
-      B1: ["in Kontakt treten"],
     },
   },
   {
@@ -111,6 +99,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
     synonyms: {
       B1: ["die Neuerung"],
       C1: ["die Neuheit"],
@@ -128,6 +117,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
     family: "spezialisieren",
     synonyms: {
       B1: ["die Fachrichtung"],
@@ -146,6 +136,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.27,
     synonyms: {
       B1: ["verbreitet", "häufig"],
       C1: ["geläufig"],
@@ -166,6 +157,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.06,
     synonyms: {
       B1: ["die Teeküche"],
     },
@@ -183,6 +175,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.7,
     synonyms: {
       B1: ["die Zunahme", "die Entwicklung"],
     },
@@ -199,6 +192,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.07,
     family: "stellen",
     synonyms: {
       B1: ["die Stellenanzeige eines Suchenden"],
@@ -216,6 +210,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.71,
     synonyms: {
       B1: ["die Bewertung", "die Beurteilung"],
     },
@@ -232,6 +227,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.16,
     synonyms: {
       B1: ["der Fußboden in der Küche"],
     },
@@ -248,6 +244,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     synonyms: {
       B1: ["aufbauend - zerstörend"],
     },
@@ -264,6 +261,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.44,
     family: "arbeiten",
     synonyms: {
       B1: ["der Stellensuchende", "die Stellensuchende"],
@@ -284,6 +282,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     synonyms: {
       B1: ["zeigen", "spiegeln"],
     },
@@ -300,6 +299,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 10.7,
     family: "der Riss",
   },
   {
@@ -316,6 +316,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     synonyms: {
       B1: ["ungeordnet - ordentlich"],
     },
@@ -332,6 +333,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.04,
     synonyms: {
       B1: ["gut im Verhandeln"],
     },
@@ -348,6 +350,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 37.2,
     synonyms: {
       B1: ["die Abwehr"],
     },
@@ -364,6 +367,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 33.0,
     synonyms: {
       B1: ["etwas erledigen"],
       B2: ["sich einer Sache annehmen"],
@@ -383,6 +387,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.1,
     synonyms: {
       B1: ["herkömmlich - neuartig"],
     },
@@ -399,6 +404,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     family: "stellen",
     synonyms: {
       B1: ["der Gehaltswunsch"],
@@ -416,23 +422,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
-  },
-  {
-    id: 6525,
-    word: "einen Handwerker bestellen",
-    translation: "to book / call a craftsman",
-    definition: "Einen Fachmann für Reparaturen anfordern.",
-    example: "Wegen des Wasserschadens müssen wir einen Handwerker bestellen.",
-    exampleTranslation:
-      "Because of the water damage, we have to call a craftsman.",
-    thema: "Handwerk",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["einen Handwerker rufen"],
-    },
+    frequency: 2.95,
   },
   {
     id: 6526,
@@ -448,6 +438,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.07,
     synonyms: {
       B1: ["emotional - sachlich"],
     },
@@ -465,6 +456,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     family: "arbeiten",
     synonyms: {
       B1: ["das Beschäftigungsverhältnis"],
@@ -482,6 +474,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 57.5,
     synonyms: {
       B1: ["andererseits", "erneut"],
     },
@@ -499,6 +492,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.62,
     synonyms: {
       B1: ["übereilt"],
       C1: ["vorschnell"],
@@ -516,6 +510,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.1,
     synonyms: {
       B1: ["das Firmengeheimnis"],
     },
@@ -532,6 +527,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     synonyms: {
       B1: ["effektiv", "wirkungsvoll"],
       C1: ["effizient"],
@@ -551,6 +547,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     synonyms: {
       B1: ["anspornend - entmutigend"],
     },
@@ -567,6 +564,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.26,
     synonyms: {
       B1: ["die Krankschreibung"],
     },
@@ -583,6 +581,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.8,
     synonyms: {
       B1: ["akademisch"],
       C1: ["wissenschaftsbasiert"],
@@ -603,6 +602,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.41,
     synonyms: {
       B1: ["herausfordernd - vermittelnd"],
     },
@@ -619,6 +619,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.36,
     synonyms: {
       B1: ["das Weiterzahlen des Lohns"],
     },
@@ -635,6 +636,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     synonyms: {
       B1: ["während"],
     },
@@ -651,6 +653,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 1.41,
     synonyms: {
       B1: ["die Abwicklung"],
     },
@@ -667,6 +670,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.82,
     synonyms: {
       B1: ["die Einarbeitungszeit"],
     },
@@ -686,6 +690,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 1.78,
     synonyms: {
       B1: ["die Verfügbarkeit"],
     },
@@ -702,6 +707,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     synonyms: {
       B1: ["das Einkommen", "das Gehalt"],
     },
@@ -716,6 +722,7 @@ export const B2_Vocabulary = [
     thema: "Wirtschaft",
     level: "B2",
     type: "Word",
+    frequency: 4.77,
     priority: "Medium",
     favorite: false,
     synonyms: {"B1":["das zuständige Unternehmen"]},
@@ -732,26 +739,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.19,
     synonyms: {
       B1: ["die Geheimhaltung"],
-    },
-  },
-  {
-    id: 6547,
-    word: "einen Schaden beheben",
-    translation: "to repair damage, to fix a defect",
-    definition: "Einen aufgetretenen Mangel reparieren.",
-    example:
-      "Die Elektriker arbeiten daran, den Schaden schnellstmöglich zu beheben.",
-    exampleTranslation:
-      "The electricians are working to fix the damage as quickly as possible.",
-    thema: "Handwerk",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["einen Schaden reparieren"],
     },
   },
   {
@@ -766,6 +756,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.08,
     family: "anweisen",
     synonyms: {
       B1: ["die Vorgabe", "der Befehl"],
@@ -785,6 +776,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.9,
     family: "beziehen",
     synonyms: {
       B1: ["Bezug nehmen auf"],
@@ -802,6 +794,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.29,
     synonyms: {
       B1: ["die Krankschreibung"],
     },
@@ -818,6 +811,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 1.37,
     family: "annehmen",
     synonyms: {
       B1: ["die entstandenen Schwierigkeiten"],
@@ -835,6 +829,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     synonyms: {
       B1: ["der Elektroschock"],
     },
@@ -851,6 +846,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.01,
     synonyms: {
       B1: ["der Instandsetzungsauftrag"],
     },
@@ -867,6 +863,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     synonyms: {
       B1: ["das Unwohlsein"],
       C1: ["die Nausea"],
@@ -884,6 +881,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     synonyms: {
       B1: ["verringern", "senken"],
       C1: ["schmälern"],
@@ -901,6 +899,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.18,
     synonyms: {
       B1: ["der Großabnehmerrabatt"],
     },
@@ -918,6 +917,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     synonyms: {
       B1: ["der Zulieferer", "die Zulieferin"],
     },
@@ -934,6 +934,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.35,
     synonyms: {
       B1: ["die Ermäßigung", "der Rabatt"],
     },
@@ -952,6 +953,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     synonyms: {
       B1: ["das Tiefkühlessen"],
     },
@@ -968,24 +970,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     synonyms: {
       B1: ["die Maschinentechnik"],
-    },
-  },
-  {
-    id: 6561,
-    word: "Das ist nicht seine Schuld.",
-    translation: "That is not his fault.",
-    definition: "Er trägt keine Verantwortung für den Fehler.",
-    example: "Mach ihm keinen Vorwurf, das ist nicht seine Schuld.",
-    exampleTranslation: "Don't blame him, that is not his fault.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Er hat keine Schuld."],
     },
   },
   {
@@ -1002,6 +989,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.36,
     synonyms: {
       B1: ["Verpflegung mit allen Mahlzeiten"],
     },
@@ -1018,6 +1006,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.25,
     family: "sprechen",
     synonyms: {
       B1: ["der Konferenzraum"],
@@ -1035,6 +1024,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     synonyms: {
       B1: ["das Ziel", "die Absicht"],
     },
@@ -1051,25 +1041,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     synonyms: {
       B1: ["maßvoll", "mäßig"],
       C1: ["gemäßigt"],
-    },
-  },
-  {
-    id: 6566,
-    word: "alles inklusive",
-    translation: "all inclusive",
-    definition: "Alle Leistungen und Speisen sind im Preis enthalten.",
-    example: "Das Resort bietet einen tollen 'Alles inklusive'-Service.",
-    exampleTranslation: "The resort offers a great all-inclusive service.",
-    thema: "Reisen & Verkehr",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["All-inclusive"],
     },
   },
   {
@@ -1084,6 +1059,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 145,
     synonyms: {
       B1: ["außerdem", "darüber hinaus"],
     },
@@ -1100,6 +1076,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.34,
     synonyms: {
       B1: ["die Mitfahrgelegenheit"],
     },
@@ -1116,6 +1093,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.69,
     synonyms: {
       B1: ["die Nachmittagsschicht"],
     },
@@ -1133,6 +1111,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.62,
     synonyms: {
       B1: ["die Touristengruppe"],
     },
@@ -1149,6 +1128,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     synonyms: {
       B1: ["sittlich", "ethisch"],
     },
@@ -1167,6 +1147,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
     family: "spezialisieren",
     synonyms: {
       B1: ["sich konzentrieren auf"],
@@ -1185,6 +1166,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     synonyms: {
       B1: ["die Morgenschicht"],
     },
@@ -1202,6 +1184,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.16,
     synonyms: {
       B1: ["der Kioskeigentümer", "die Kioskeigentümerin"],
     },
@@ -1218,6 +1201,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.1,
     synonyms: {
       B1: ["die Flugstrecke"],
     },
@@ -1234,6 +1218,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
     synonyms: {
       B1: ["das Industriegebiet"],
     },
@@ -1252,6 +1237,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.2,
     synonyms: {
       B1: ["der Hotelkomplex"],
     },
@@ -1268,6 +1254,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.08,
     synonyms: {
       B1: ["das Glück"],
     },
@@ -1284,24 +1271,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.7,
     synonyms: {
       B1: ["als Grundlage"],
-    },
-  },
-  {
-    id: 6580,
-    word: "im Krankheitsfall",
-    translation: "in case of illness",
-    definition: "Für den Fall, dass eine Person krank wird.",
-    example: "Im Krankheitsfall erhalten Sie Ihr Geld zurück.",
-    exampleTranslation: "In case of illness you will get your money back.",
-    thema: "Gesundheit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["wenn man krank ist"],
     },
   },
   {
@@ -1317,6 +1289,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
     synonyms: {
       B1: ["der zweite Hochschulabschluss"],
     },
@@ -1335,6 +1308,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.13,
     family: "das Motiv",
     synonyms: {
       B1: ["anspornen", "begeistern"],
@@ -1353,6 +1327,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.5,
     synonyms: {
       B1: ["die Vorlage", "das Modell"],
     },
@@ -1371,6 +1346,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.0,
     synonyms: {
       B1: ["die Schriftleitung"],
     },
@@ -1389,24 +1365,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.12,
     synonyms: {
       B1: ["der Frühbuchungsrabatt"],
-    },
-  },
-  {
-    id: 6586,
-    word: "unterwegs sein",
-    translation: "to be on the way, to be out and about",
-    definition: "Sich auf einer Reise oder dem Weg befinden.",
-    example: "Ich bin den ganzen Tag beruflich unterwegs.",
-    exampleTranslation: "I am out and about on business all day.",
-    thema: "Reisen & Verkehr",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["auf Reisen sein"],
     },
   },
   {
@@ -1421,6 +1382,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     synonyms: {
       B1: ["die Qualitätskontrolle"],
     },
@@ -1437,6 +1399,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
     synonyms: {
       B1: ["die Norm", "das Kriterium"],
     },
@@ -1453,6 +1416,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.43,
     synonyms: {
       B1: ["volljährig", "erwachsen"],
     },
@@ -1469,6 +1433,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.22,
     synonyms: {
       B1: ["das Sortiment"],
     },
@@ -1486,26 +1451,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     synonyms: {
       B1: ["der Fund", "die Entdeckung"],
-    },
-  },
-  {
-    id: 6592,
-    word: "Besorgungen machen",
-    translation: "to run errands",
-    definition:
-      "Notwendige Einkäufe oder Erledigungen außerhalb des Hauses tätigen.",
-    example: "Ich fahre in die Stadt, um ein paar Besorgungen zu machen.",
-    exampleTranslation: "I'm going into town to run a few errands.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Besorgung",
-    synonyms: {
-      B1: ["Einkäufe erledigen"],
     },
   },
   {
@@ -1522,6 +1470,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.32,
     synonyms: {
       B1: ["schwarzseherisch - zuversichtlich"],
     },
@@ -1538,6 +1487,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     synonyms: {
       B1: ["großartig", "phänomenal"],
     },
@@ -1557,25 +1507,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.22,
     synonyms: {
       B1: ["die Stornoversicherung"],
-    },
-  },
-  {
-    id: 6596,
-    word: "zur Verfügung stehen",
-    translation: "to be available",
-    definition: "Für jemanden bereitstehen oder nutzbar sein.",
-    example: "Für Fragen stehe ich Ihnen gerne zur Verfügung.",
-    exampleTranslation: "I am gladly at your disposal for any questions.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "stehen",
-    synonyms: {
-      B1: ["verfügbar sein"],
     },
   },
   {
@@ -1590,6 +1524,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.32,
     synonyms: {
       B1: ["die HR-Abteilung", "das Personalwesen"],
     },
@@ -1606,6 +1541,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     synonyms: {
       B1: ["die Stellenbörse"],
     },
@@ -1622,6 +1558,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.95,
     family: "arbeiten",
     synonyms: {
       B1: ["der Aufseher", "die Aufseherin"],
@@ -1640,6 +1577,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     synonyms: {
       B1: ["die Gesundheit", "das Wohlsein"],
     },
@@ -1656,6 +1594,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     synonyms: {
       B1: ["der Ablauf", "die Funktionsweise"],
     },
@@ -1672,6 +1611,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     synonyms: {
       B1: ["das Scheitern", "der Fehlschlag"],
       C1: ["das Fiasko"],
@@ -1689,6 +1629,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     synonyms: {
       B1: ["grüblerisch", "ernst"],
       C1: ["sinnierend"],
@@ -1707,6 +1648,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     synonyms: {
       B1: ["wünschen", "wollen"],
     },
@@ -1724,43 +1666,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.27,
     synonyms: {
       B1: ["eilen", "sich beeilen"],
       C1: ["hasten"],
-    },
-  },
-  {
-    id: 6606,
-    word: "einen Kiosk betreiben",
-    translation: "to run a kiosk",
-    definition: "Als Inhaber ein Kiosk-Geschäft führen.",
-    example: "Er hat beschlossen, einen Kiosk zu betreiben.",
-    exampleTranslation: "He decided to run a kiosk.",
-    thema: "Wirtschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["einen Kiosk führen"],
-    },
-  },
-  {
-    id: 6607,
-    word: "einen Einblick bekommen in",
-    translation: "to get an insight (into)",
-    definition: "Informationen oder Einblicke in einen Bereich erhalten.",
-    example:
-      "Das Praktikum hat mir einen tollen Einblick in den Beruf gegeben.",
-    exampleTranslation:
-      "The internship gave me a great insight into the profession.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["einen Eindruck gewinnen"],
     },
   },
   {
@@ -1776,28 +1685,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.5,
     synonyms: {
       B1: ["die Schwierigkeit", "das Problem"],
       C1: ["der Pferdefuß"],
-    },
-  },
-  {
-    id: 6609,
-    word: "eine Versicherung abschließen",
-    translation: "to take out an insurance policy",
-    definition: "Einen Versicherungsvertrag eingehen.",
-    example:
-      "Vor der Reise habe ich eine Auslandskrankenversicherung abgeschlossen.",
-    exampleTranslation:
-      "Before the trip, I took out international health insurance.",
-    thema: "Finanzen",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "abschließen",
-    synonyms: {
-      B1: ["eine Versicherung eingehen"],
     },
   },
   {
@@ -1813,6 +1704,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     synonyms: {
       B1: ["schwierig", "hochwertig"],
       C1: ["ambitioniert"],
@@ -1830,6 +1722,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.1,
     synonyms: {
       B1: ["das Ansehen", "das Bild"],
       B2: ["der Ruf"],
@@ -1847,6 +1740,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.69,
     synonyms: {
       B1: ["die Karrierechancen", "die Beförderungsmöglichkeiten"],
     },
@@ -1863,6 +1757,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.05,
     synonyms: {
       B1: ["der Engroshändler", "die Engroshändlerin"],
     },
@@ -1879,6 +1774,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.4,
     synonyms: {
       B1: ["vielleicht", "eventuell"],
       C1: ["unter Umständen"],
@@ -1896,6 +1792,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.5,
     synonyms: {
       B1: ["vermeiden", "umgehen"],
     },
@@ -1912,6 +1809,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     synonyms: {
       B1: ["der Argwohn"],
       C1: ["die Skepsis"],
@@ -1929,6 +1827,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     synonyms: {
       B1: ["die Betonung", "die Bestimmtheit"],
     },
@@ -1945,6 +1844,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.34,
     family: "die Besorgung",
     synonyms: {
       B1: ["der Einkauf", "die Erledigung"],
@@ -1962,6 +1862,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     synonyms: {
       B1: ["sich etwas einplanen"],
     },
@@ -1979,6 +1880,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     synonyms: {
       B1: ["das Rechnungswesen"],
       B2: ["die Buchhaltung"],
@@ -1997,6 +1899,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.41,
     family: "stellen",
     synonyms: {
       B1: ["jdn. befreien"],
@@ -2016,25 +1919,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.95,
     synonyms: {
       B1: ["verborgene Kosten"],
-    },
-  },
-  {
-    id: 6623,
-    word: "für die Kosten aufkommen",
-    translation: "to cover the costs, to bear the expenses",
-    definition: "Die Bezahlung der Kosten übernehmen.",
-    example: "Wer kommt für den Schaden und die Kosten auf?",
-    exampleTranslation: "Who will cover the damage and the costs?",
-    thema: "Finanzen",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "Kosten",
-    synonyms: {
-      B1: ["die Kosten übernehmen", "die Kosten tragen"],
     },
   },
   {
@@ -2050,6 +1937,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.7,
     synonyms: {
       B1: ["das regelmäßige Einkommen"],
     },
@@ -2066,6 +1954,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     synonyms: {
       B1: ["offiziell"],
       C1: ["formell"],
@@ -2083,6 +1972,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     family: "leisten",
     synonyms: {
       B1: ["die Zusatzleistungen"],
@@ -2100,6 +1990,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.78,
     family: "bewerben",
     synonyms: {
       B1: ["der Konkurrent", "die Konkurrentin"],
@@ -2117,6 +2008,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.13,
     synonyms: {
       B1: ["erstrebenswert"],
       C1: ["begehrenswert"],
@@ -2134,6 +2026,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     synonyms: {
       B1: ["das Kennzeichen", "die Eigenschaft"],
     },
@@ -2150,6 +2043,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     synonyms: {
       B1: ["argwöhnisch", "skeptisch"],
     },
@@ -2166,6 +2060,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     synonyms: {
       B1: ["unachtsam", "schlampig"],
       C1: ["fahrlässig"],
@@ -2184,6 +2079,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.24,
     synonyms: {
       B1: ["der Ortsansässige", "die Ortsansässige"],
       B2: ["der Anwohner"],
@@ -2202,6 +2098,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     synonyms: {
       B1: ["die flexible Arbeitszeit"],
     },
@@ -2221,6 +2118,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.65,
     family: "ertragen",
     synonyms: {
       B1: ["der Mietvertrag für Land"],
@@ -2238,6 +2136,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.27,
     synonyms: {
       B1: ["Kundenanfragen"],
     },
@@ -2254,6 +2153,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.66,
     synonyms: {
       B1: ["die Vorauszahlung", "die Kaution"],
     },
@@ -2271,6 +2171,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.8,
     family: "die Geschäftsbedingungen",
     synonyms: {
       B1: ["die Vertragsbedingungen"],
@@ -2288,6 +2189,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     synonyms: {
       B1: ["die Führung", "die Direktion"],
       C1: ["das Management"],
@@ -2305,6 +2207,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     synonyms: {
       B1: ["unhöflich"],
       B2: ["rücksichtslos"],
@@ -2322,6 +2225,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.09,
     synonyms: {
       B1: ["die Pflichtzeit"],
     },
@@ -2338,6 +2242,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.59,
     synonyms: {
       B1: ["einmalig", "unvergleichlich"],
       C1: ["unnachahmlich"],
@@ -2357,6 +2262,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.93,
     synonyms: {
       B1: ["auflösen"],
       C1: ["verscheuchen"],
@@ -2374,6 +2280,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     synonyms: {
       B1: ["die Vorgehensweise", "die Methode"],
     },
@@ -2392,6 +2299,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     synonyms: {
       B1: ["Schritt halten"],
       C1: ["standhalten"],
@@ -2409,27 +2317,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.5,
     family: "nachvollziehen",
     synonyms: {
       B1: ["verstehen", "begreifen"],
-    },
-  },
-  {
-    id: 6646,
-    word: "ein offenes Ohr für jemanden haben",
-    translation: "to lend an ear to someone, to be a good listener",
-    definition: "Bereit sein, jemandes Sorgen oder Probleme anzuhören.",
-    example: "Bei Problemen hat unser Chef immer ein offenes Ohr für uns.",
-    exampleTranslation:
-      "When there are problems, our boss always has an open ear for us.",
-    thema: "Charakter",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "jemanden",
-    synonyms: {
-      B1: ["zuhören"],
     },
   },
   {
@@ -2447,6 +2338,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.56,
     synonyms: {
       B1: ["der Schichtbetrieb"],
     },
@@ -2464,6 +2356,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     synonyms: {
       B1: ["das Angebot", "die Auswahl"],
     },
@@ -2483,26 +2376,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.22,
     synonyms: {
       B1: ["die Gesamtreise"],
-    },
-  },
-  {
-    id: 6650,
-    word: "Ich wäre Ihnen dankbar ...",
-    translation: "I would be grateful to you ...",
-    definition: "Eine höfliche Formulierung für eine Bitte.",
-    example:
-      "Ich wäre Ihnen dankbar, wenn Sie mir die Unterlagen bald schicken könnten.",
-    exampleTranslation:
-      "I would be grateful to you if you could send me the documents soon.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Ich wäre Ihnen erkenntlich ..."],
     },
   },
   {
@@ -2517,6 +2393,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.0,
     synonyms: {
       B1: ["absagen", "rückgängig machen"],
       C1: ["annullieren"],
@@ -2534,6 +2411,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     synonyms: {
       B1: ["ohne Probleme", "störungsfrei"],
       C1: ["einwandfrei"],
@@ -2551,6 +2429,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     synonyms: {
       B1: ["abschließen", "durchlaufen"],
     },
@@ -2567,6 +2446,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.04,
     synonyms: {
       B1: ["der Schichtwechsel"],
     },
@@ -2583,6 +2463,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
     synonyms: {
       B1: ["konkurrenzfähig"],
     },
@@ -2599,6 +2480,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.62,
     synonyms: {
       B1: ["zielgerichtet", "effektiv"],
     },
@@ -2615,6 +2497,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     synonyms: {
       B1: ["verringern", "so gering wie möglich halten"],
     },
@@ -2631,6 +2514,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     synonyms: {
       B1: ["in den nächsten Jahren"],
     },
@@ -2647,6 +2531,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
     family: "nachweisen",
     synonyms: {
       B1: ["beweisbar", "belegbar"],
@@ -2666,6 +2551,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.9,
     synonyms: {
       B1: ["das Finanzpolster", "die Rücklage"],
     },
@@ -2682,6 +2568,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.25,
     synonyms: {
       B1: ["die Anmeldung/Abmeldung im Hotel"],
     },
@@ -2698,6 +2585,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     synonyms: {
       B1: ["der Endpreis"],
     },
@@ -2714,6 +2602,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.85,
     synonyms: {
       B1: ["empfehlen", "raten"],
     },
@@ -2730,6 +2619,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     synonyms: {
       B1: ["geschäftlich"],
       C1: ["kommerziell"],
@@ -2749,6 +2639,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.01,
     synonyms: {
       B1: ["die Abstimmung", "die Organisation"],
     },
@@ -2765,6 +2656,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.05,
     synonyms: {
       B1: ["der Preis ohne Steuer"],
     },
@@ -2781,6 +2673,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 38.0,
     synonyms: {
       B1: ["fast", "beinahe"],
     },
@@ -2798,6 +2691,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.7,
     synonyms: {
       B1: ["der Vorrat", "das Polster"],
     },
@@ -2815,6 +2709,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.2,
     family: "begeistern",
     synonyms: {
       B1: ["die Freude", "die Leidenschaft"],
@@ -2833,6 +2728,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.04,
     synonyms: {
       B1: ["der Preis mit Steuer"],
     },
@@ -2849,6 +2745,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.29,
     synonyms: {
       B1: ["unwichtig", "nebenbei"],
       C1: ["marginal"],
@@ -2867,6 +2764,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     family: "verwirklichen",
     synonyms: {
       B1: ["die Umsetzung"],
@@ -2885,6 +2783,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.46,
     synonyms: {
       B1: ["das feste Gehalt"],
     },
@@ -2901,6 +2800,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.04,
     synonyms: {
       B1: ["der besondere Wunsch"],
     },
@@ -2917,6 +2817,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.79,
     family: "neigen",
     synonyms: {
       B1: ["tendieren zu", "dazu neigen"],
@@ -2935,6 +2836,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 21.4,
     synonyms: {
       B1: ["Nutzen ziehen aus"],
       B2: ["Vorteil haben von"],
@@ -2954,6 +2856,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.06,
     synonyms: {
       B1: ["die Karrierechance", "die Beförderungschance"],
     },
@@ -2970,6 +2873,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.1,
     synonyms: {
       B1: ["die Versandkosten"],
     },
@@ -2986,6 +2890,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     family: "neigen",
     synonyms: {
       B1: ["der Hang", "die Tendenz"],
@@ -3005,6 +2910,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     family: "der Existenzgründer",
     synonyms: {
       B1: ["der Gründerkurs"],
@@ -3022,6 +2928,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.7,
     family: "erkennen",
     synonyms: {
       B1: ["die Würdigung", "die Wertschätzung"],
@@ -3039,6 +2946,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.51,
     synonyms: {
       B1: ["die Teilzahlung"],
     },
@@ -3055,6 +2963,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
     synonyms: {
       B1: ["beachtlich", "erheblich"],
       C1: ["bemerkenswert"],
@@ -3073,6 +2982,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
     synonyms: {
       B1: ["die Geschäftsplanung"],
     },
@@ -3089,6 +2999,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.51,
     synonyms: {
       B1: ["völlig erschöpft", "erledigt"],
       C1: ["kaputt"],
@@ -3106,6 +3017,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.19,
     synonyms: {
       B1: ["der Skontoabzug"],
     },
@@ -3122,6 +3034,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     synonyms: {
       B1: ["in letzter Zeit"],
       C1: ["jüngst"],
@@ -3142,6 +3055,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.1,
     synonyms: {
       B1: ["der Unternehmensverbund"],
     },
@@ -3158,6 +3072,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     family: "anfordern",
     synonyms: {
       B1: ["die Bedingung", "die Voraussetzung"],
@@ -3175,6 +3090,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.44,
     synonyms: {
       B1: ["die Zahlung im Voraus"],
     },
@@ -3191,6 +3107,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     family: "neutral",
     synonyms: {
       B1: ["die Unparteilichkeit"],
@@ -3209,6 +3126,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.0,
     synonyms: {
       B1: ["der Chef", "die Chefin"],
     },
@@ -3227,6 +3145,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.25,
     synonyms: {
       B1: ["die Teamfähigkeit"],
     },
@@ -3243,6 +3162,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     synonyms: {
       B1: ["nicht früher als"],
     },
@@ -3259,6 +3179,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.5,
     synonyms: {
       B1: ["die Regel", "der Standard"],
       C1: ["die Richtschnur"],
@@ -3276,6 +3197,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.47,
     synonyms: {
       B1: ["die Rückgabe"],
     },
@@ -3295,6 +3217,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.71,
     family: "bewerben",
     synonyms: {
       B1: ["die Bewerbungsmappe"],
@@ -3312,6 +3235,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.59,
     synonyms: {
       B1: ["die Bezahlung in bar"],
     },
@@ -3328,6 +3252,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.8,
     synonyms: {
       B1: ["die Erforderlichkeit"],
       C1: ["die Unabdingbarkeit"],
@@ -3347,6 +3272,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.76,
     synonyms: {
       B1: ["die Transportorganisation"],
     },
@@ -3363,6 +3289,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     family: "vereinbaren",
     synonyms: {
       B1: ["verträglich", "kombinierbar"],
@@ -3382,6 +3309,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.98,
     synonyms: {
       B1: ["das Tätigkeitsprofil"],
     },
@@ -3398,6 +3326,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.47,
     synonyms: {
       B1: ["die Werkzeugkiste"],
     },
@@ -3416,6 +3345,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     synonyms: {
       B1: ["irreführen", "betrügen"],
       C1: ["hintergehen"],
@@ -3433,6 +3363,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.62,
     synonyms: {
       B1: ["die Einkommensteuer auf Lohn"],
     },
@@ -3449,6 +3380,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.94,
     synonyms: {
       B1: ["nicht betrunken"],
       C1: ["ernüchternd"],
@@ -3466,6 +3398,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
     synonyms: {
       B1: ["ablehnen"],
       C1: ["abweisen", "abschlagen"],
@@ -3483,6 +3416,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.43,
     synonyms: {
       B1: ["das Internetbanking"],
     },
@@ -3500,6 +3434,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     synonyms: {
       B1: ["der Bereichsleiter", "die Bereichsleiterin"],
     },
@@ -3517,6 +3452,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.7,
     synonyms: {
       B1: ["der Spott"],
     },
@@ -3535,6 +3471,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.17,
     synonyms: {
       B1: ["der Kopfschutz", "der Helm"],
     },
@@ -3553,6 +3490,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.5,
     family: "die Pleite",
     synonyms: {
       B1: ["der Bankrott", "die Zahlungsunfähigkeit"],
@@ -3575,6 +3513,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     synonyms: {
       B1: ["verbinden", "zusammenführen"],
     },
@@ -3591,6 +3530,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     synonyms: {
       B1: ["flüchtig", "unvollständig"],
       C1: ["seicht"],
@@ -3608,6 +3548,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.5,
     synonyms: {
       B1: ["die Übersicht", "das Resümee"],
       C1: ["das Fazit"],
@@ -3625,6 +3566,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.7,
     family: "der Umfang",
     synonyms: {
       B1: ["die Größe", "das Ausmaß"],
@@ -3642,6 +3584,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     synonyms: {
       B1: ["die Altersvorsorge"],
     },
@@ -3658,25 +3601,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.18,
     synonyms: {
       B1: ["die Änderung der Buchung"],
-    },
-  },
-  {
-    id: 6719,
-    word: "sanitäre Anlagen installieren",
-    translation: "to install sanitary facilities",
-    definition: "Toiletten und Waschbecken einbauen.",
-    example: "Die Handwerker installieren im Neubau die sanitären Anlagen.",
-    exampleTranslation:
-      "The craftsmen are installing the sanitary facilities in the new building.",
-    thema: "Handwerk",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Sanitäranlagen einbauen"],
     },
   },
   {
@@ -3691,26 +3618,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     synonyms: {
       B1: ["der Empfänger", "die Empfängerin"],
-    },
-  },
-  {
-    id: 6721,
-    word: "Verhandlungen führen mit",
-    translation: "to conduct negotiations",
-    definition:
-      "Gespräche führen, um eine Einigung oder einen Vertrag zu erzielen.",
-    example: "Die Firma führt derzeit Verhandlungen mit einem neuen Partner.",
-    exampleTranslation:
-      "The company is currently conducting negotiations with a new partner.",
-    thema: "Wirtschaft",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["verhandeln"],
     },
   },
   {
@@ -3725,6 +3635,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     synonyms: {
       B1: ["eindeutig", "klar"],
       C1: ["augenfällig"],
@@ -3742,6 +3653,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     synonyms: {
       B1: ["die Verbundenheit", "die Einheit"],
       C1: ["die Geschlossenheit"],
@@ -3760,6 +3672,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.05,
     family: "die Pleite",
     synonyms: {
       B1: ["Konkurs anmelden"],
@@ -3778,6 +3691,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 75.9,
     synonyms: {
       B1: ["der Ablauf", "der Prozess"],
       C1: ["die Vorgehensweise"],
@@ -3796,25 +3710,9 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     synonyms: {
       B1: ["voll belegt"],
-    },
-  },
-  {
-    id: 6727,
-    word: "verstopfte Rohre reinigen",
-    translation: "to clean clogged pipes",
-    definition: "Blockierte Abwasserrohre wieder frei machen.",
-    example: "Der Klempner kommt, um die verstopften Rohre zu reinigen.",
-    exampleTranslation: "The plumber is coming to clean the clogged pipes.",
-    thema: "Handwerk",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "reinigen",
-    synonyms: {
-      B1: ["Rohre freimachen", "Rohre säubern"],
     },
   },
   {
@@ -3829,6 +3727,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.94,
     synonyms: {
       B1: ["beinhalten", "einschließen"],
     },
@@ -3846,6 +3745,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     family: "arbeiten",
     synonyms: {
       B1: ["die Versicherung gegen Jobverlust"],
@@ -3863,6 +3763,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 33.9,
     synonyms: {
       B1: ["sowieso", "jedenfalls"],
     },
@@ -3879,6 +3780,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     synonyms: {
       B1: ["zu tun haben mit"],
       C1: ["in Verbindung stehen"],
@@ -3896,28 +3798,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.02,
     synonyms: {
       B1: ["die Mahnung"],
-    },
-  },
-  {
-    id: 6733,
-    word: "einen Auftrag vergeben/annehmen",
-    translation: "to award / accept an order or contract",
-    definition:
-      "Einen Arbeitsauftrag an jemanden übertragen oder selbst annehmen.",
-    example:
-      "Wir haben beschlossen, den Auftrag an dieses regionale Unternehmen zu vergeben.",
-    exampleTranslation:
-      "We have decided to award the contract to this regional company.",
-    thema: "Wirtschaft",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "annehmen",
-    synonyms: {
-      B1: ["einen Auftrag erteilen/übernehmen"],
     },
   },
   {
@@ -3934,6 +3817,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     synonyms: {
       B1: ["aussichtslos"],
       C1: ["verloren"],
@@ -3952,24 +3836,9 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.56,
     synonyms: {
       B1: ["die Mietsteigerung"],
-    },
-  },
-  {
-    id: 6736,
-    word: "einen Kredit aufnehmen",
-    translation: "to take out a loan",
-    definition: "Geld von einer Bank leihen und vertraglich binden.",
-    example: "Um das Auto zu bezahlen, musste sie einen Kredit aufnehmen.",
-    exampleTranslation: "To pay for the car, she had to take out a loan.",
-    thema: "Finanzen",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["ein Darlehen aufnehmen"],
     },
   },
   {
@@ -3984,6 +3853,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     synonyms: {
       B1: ["schreiben", "formulieren"],
       C1: ["abfassen"],
@@ -4001,6 +3871,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
     family: "orientieren",
     synonyms: {
       B1: ["sich zurechtfinden", "sich ausrichten"],
@@ -4018,6 +3889,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.15,
     synonyms: {
       B1: ["zurechnen"],
       C1: ["beimessen"],
@@ -4035,6 +3907,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.91,
     synonyms: {
       B1: ["strittig", "umkämpft"],
     },
@@ -4051,6 +3924,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     synonyms: {
       B1: ["die Mitarbeiter", "das Personal"],
     },
@@ -4069,6 +3943,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.21,
     synonyms: {
       B1: ["zu viel gebucht"],
     },
@@ -4086,6 +3961,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 4.27,
     synonyms: {
       B1: ["die Bestätigung", "die Zustimmung"],
     },
@@ -4102,6 +3978,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.98,
     synonyms: {
       B1: ["das Satzzeichen"],
     },
@@ -4120,6 +3997,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "die Haltung",
     synonyms: {
       B1: ["das Rechnungswesen"],
@@ -4137,6 +4015,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.5,
     synonyms: {
       B1: ["die Sichtweise", "die Aussicht"],
     },
@@ -4153,6 +4032,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
     synonyms: {
       B1: ["die Verantwortung"],
       C1: ["die Kompetenz"],
@@ -4170,6 +4050,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     synonyms: {
       B1: ["traurig", "deprimiert"],
       C1: ["mutlos"],
@@ -4187,6 +4068,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 28.8,
     synonyms: {
       B1: ["die Grundordnung", "der Zustand"],
     },
@@ -4206,6 +4088,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     synonyms: {
       B1: ["das Internetportal"],
     },
@@ -4222,6 +4105,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.8,
     family: "unabhängig",
     synonyms: {
       B1: ["die Selbstständigkeit", "die Freiheit"],
@@ -4239,6 +4123,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 30.9,
     synonyms: {
       B1: ["der Nachfolger", "die Nachfolgerin"],
     },
@@ -4255,6 +4140,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.6,
     synonyms: {
       B1: ["der Charakter"],
       C1: ["die Persönlichkeitsstruktur"],
@@ -4272,6 +4158,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     synonyms: {
       B1: ["richtig", "passend"],
       C1: ["einschlägig"],
@@ -4289,6 +4176,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.0,
     synonyms: {
       B1: ["das Ereignis"],
     },
@@ -4307,27 +4195,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.11,
     family: "kommen",
     synonyms: {
       B1: ["auf jdn. zugehen"],
-    },
-  },
-  {
-    id: 6757,
-    word: "in der Lage sein",
-    translation: "to be in a position to, to be able to",
-    definition:
-      "Fähig oder in der Lage sein, etwas zu tun (Hinweis auf Schreibfehler im Kursbuch: in der Lage sein).",
-    example: "Wir sind in der Lage, das Projekt termingerecht abzuschließen.",
-    exampleTranslation:
-      "We are in a position to complete the project on schedule.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["in der Lage sein"],
     },
   },
   {
@@ -4343,6 +4214,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.4,
     synonyms: {
       B1: ["die Immobilie", "das Gebäude"],
       B2: ["die Liegenschaft"],
@@ -4362,6 +4234,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.2,
     synonyms: {
       B1: ["das Geschäftsgelände"],
     },
@@ -4378,6 +4251,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 29.5,
     synonyms: {
       B1: ["nachgehen"],
       C1: ["anstreben"],
@@ -4395,6 +4269,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 34.7,
     family: "die Phase",
     synonyms: {
       B1: ["der Abschnitt", "die Stufe"],
@@ -4412,6 +4287,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     synonyms: {
       B1: ["die Verlässlichkeit"],
       B2: ["die Beständigkeit"],
@@ -4429,6 +4305,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     synonyms: {
       B1: ["unpassend", "unangebracht"],
     },
@@ -4445,6 +4322,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.45,
     synonyms: {
       B1: ["der Leiter der Personalabteilung"],
     },
@@ -4462,6 +4340,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.71,
     synonyms: {
       B1: ["seelisch", "mental"],
     },
@@ -4478,6 +4357,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     family: "der Riss",
     synonyms: {
       B1: ["der Wohnungsplan", "der Plan"],
@@ -4495,6 +4375,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     synonyms: {
       B1: ["unfair"],
     },
@@ -4511,6 +4392,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.7,
     family: "verfügen",
     synonyms: {
       B1: ["erhältlich", "vorhanden"],
@@ -4529,6 +4411,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 69.2,
     synonyms: {
       B1: ["die Stelle", "die Stellung"],
     },
@@ -4545,6 +4428,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.37,
     synonyms: {
       B1: ["optimistisch", "hoffnungsvoll"],
       C1: ["gewiss"],
@@ -4563,6 +4447,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.69,
     family: "der Existenzgründer",
     synonyms: {
       B1: ["der Firmengründer", "die Firmengründerin"],
@@ -4581,6 +4466,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     synonyms: {
       B1: ["die Hochschule für angewandte Wissenschaften"],
     },
@@ -4597,6 +4483,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     synonyms: {
       B1: ["heilend"],
       C1: ["heilsam"],
@@ -4612,6 +4499,7 @@ export const B2_Vocabulary = [
     thema: "Arbeit",
     level: "B2",
     type: "Word",
+    frequency: 19.8,
     priority: "High",
     favorite: false,
     synonyms: {"B1":["jdn. informieren","jdn. benachrichtigen"]},
@@ -4628,6 +4516,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.7,
     synonyms: {
       B1: ["zwangsläufig"],
       C1: ["unabwendbar"],
@@ -4645,6 +4534,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.8,
     family: "verfügen",
     synonyms: {
       B1: ["besitzen", "haben"],
@@ -4662,6 +4552,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     synonyms: {
       B1: ["die Schwierigkeit", "das Problemfeld"],
     },
@@ -4678,6 +4569,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.17,
     synonyms: {
       B1: ["zuteilen", "verteilen"],
       C1: ["zuordnen"],
@@ -4695,6 +4587,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.2,
     synonyms: {
       B1: ["die Tagesordnung"],
     },
@@ -4712,26 +4605,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     family: "der Versand",
     synonyms: {
       B1: ["die Zusendung", "die Auslieferung"],
-    },
-  },
-  {
-    id: 6781,
-    word: "alles im Griff haben",
-    translation: "to have everything under control",
-    definition: "Eine Situation vollkommen beherrschen.",
-    example: "Keine Sorge, ich habe die Situation völlig im Griff.",
-    exampleTranslation:
-      "Don't worry, I have the situation completely under control.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["alles unter Kontrolle haben"],
     },
   },
   {
@@ -4748,6 +4625,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.81,
     family: "der Interessent",
     synonyms: {
       B1: ["der Bewerber", "der Kandidat"],
@@ -4766,6 +4644,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     synonyms: {
       B1: ["die Beihilfe", "die Förderung"],
       C1: ["die Subvention"],
@@ -4783,6 +4662,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     synonyms: {
       B1: ["ähnlich"],
       C1: ["analog"],
@@ -4800,6 +4680,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.5,
     synonyms: {
       B1: ["die Leistungsfähigkeit"],
       C1: ["die Effizienz"],
@@ -4817,6 +4698,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     synonyms: {
       B1: ["unsicher", "fraglich"],
       C1: ["ungewiss"],
@@ -4834,6 +4716,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.93,
     synonyms: {
       B1: ["ungewollt", "versehentlich"],
     },
@@ -4851,6 +4734,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.2,
     family: "das Protokoll",
     synonyms: {
       B1: ["der Bericht", "die Niederschrift"],
@@ -4871,6 +4755,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 44.1,
     synonyms: {
       B1: ["der Lebenssinn"],
     },
@@ -4888,6 +4773,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.04,
     family: "der Interessent",
     synonyms: {
       B1: ["die Bewerberin", "die Kandidatin"],
@@ -4905,6 +4791,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     family: "ankündigen",
     synonyms: {
       B1: ["die Bekanntmachung", "die Mitteilung"],
@@ -4922,6 +4809,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     synonyms: {
       B1: ["schrecklich", "zerstörerisch"],
       C1: ["katastrophal"],
@@ -4939,6 +4827,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
     family: "prägen",
     synonyms: {
       B1: ["beeinflussen", "formen"],
@@ -4956,6 +4845,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     synonyms: {
       B1: ["ohne Zweifel", "sicher"],
       C1: ["unstreitig"],
@@ -4975,6 +4865,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.49,
     synonyms: {
       B1: ["der Arbeitsplan"],
     },
@@ -4991,6 +4882,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     synonyms: {
       B1: ["der Punkt der Tagesordnung"],
     },
@@ -5007,6 +4899,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 23.6,
     family: "gehen",
     synonyms: {
       B1: ["mit etwas gut zurechtkommen"],
@@ -5026,6 +4919,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     synonyms: {
       B1: ["die Wohnung im alten Haus"],
     },
@@ -5042,6 +4936,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     synonyms: {
       B1: ["ohne Grund"],
       C1: ["haltlos"],
@@ -5059,6 +4954,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     synonyms: {
       B1: ["geben", "überreichen", "vergeben"],
     },
@@ -5075,6 +4971,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     family: "prägen",
     synonyms: {
       B1: ["kurz und treffend", "klar"],
@@ -5092,6 +4989,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.2,
     synonyms: {
       B1: ["notwendig", "verpflichtend"],
       C1: ["unabdingbar"],
@@ -5109,6 +5007,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.01,
     family: "sprechen",
     synonyms: {
       B1: ["das Sitzungsprotokoll"],
@@ -5126,6 +5025,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.08,
     synonyms: {
       B1: ["genau", "exakt"],
     },
@@ -5142,6 +5042,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 47.9,
     family: "sich",
     synonyms: {
       B1: ["bestimmt", "gewiss"],
@@ -5157,6 +5058,7 @@ export const B2_Vocabulary = [
     thema: "Reisen & Verkehr",
     level: "B2",
     type: "Word",
+    frequency: 3.02,
     priority: "Medium",
     favorite: true,
     synonyms: {"A2":["der Aufzug"],"B1":["der Lift"]},
@@ -5173,6 +5075,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 51.3,
     family: "nehmen",
     synonyms: {
       B1: ["etwas annehmen", "etwas überlassen bekommen"],
@@ -5190,6 +5093,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     synonyms: {
       B1: ["angeblich"],
       C1: ["vorgeblich"],
@@ -5207,6 +5111,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 30.2,
     synonyms: {
       B1: ["sozusagen", "gewissermaßen"],
     },
@@ -5223,6 +5128,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
     synonyms: {
       B1: ["spöttisch"],
       C1: ["sarkastisch"],
@@ -5240,6 +5146,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     synonyms: {
       B1: ["das Unwohlsein"],
       C1: ["das Missbehagen"],
@@ -5258,6 +5165,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     synonyms: {
       B1: ["objektiv", "nüchtern"],
       C1: ["neutral"],
@@ -5275,6 +5183,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     family: "abschließen",
     synonyms: {
       B1: ["zum Schluss", "letztlich"],
@@ -5295,6 +5204,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.65,
     synonyms: {
       B1: ["der Erfolg", "das Glücksgefühl"],
     },
@@ -5311,6 +5221,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.76,
     synonyms: {
       B1: ["die Rückschau"],
     },
@@ -5327,6 +5238,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.5,
     family: "vermitteln",
     synonyms: {
       B1: ["übermitteln", "schlichten"],
@@ -5344,6 +5256,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     synonyms: {
       B1: ["grundlegend"],
       C1: ["extrem"],
@@ -5361,6 +5274,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     synonyms: {
       B1: ["gleichen"],
       C1: ["ähnlich sein"],
@@ -5379,6 +5293,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.75,
     family: "einhalten",
     synonyms: {
       B1: ["sich an etwas halten"],
@@ -5398,6 +5313,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.76,
     family: "neutral",
     synonyms: {
       B1: ["unparteiisch", "sachlich"],
@@ -5413,6 +5329,7 @@ export const B2_Vocabulary = [
     thema: "Handwerk",
     level: "B2",
     type: "Word",
+    frequency: 11.2,
     family: "legen",
     priority: "Medium",
     favorite: false,
@@ -5433,6 +5350,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 1.41,
     family: "verwalten",
     synonyms: {
       B1: ["die Immobilienverwaltung"],
@@ -5450,6 +5368,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     synonyms: {
       B1: ["notwendig", "unverzichtbar"],
       C1: ["unabdingbar"],
@@ -5467,6 +5386,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.24,
     synonyms: {
       B1: ["vergessen"],
     },
@@ -5483,6 +5403,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.4,
     synonyms: {
       B1: ["schnell", "zügig"],
       C1: ["geschwind"],
@@ -5500,6 +5421,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     synonyms: {
       B1: ["die Gleichheit"],
       C1: ["die Verwandtschaft"],
@@ -5517,6 +5439,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.43,
     family: "das Protokoll",
     synonyms: {
       B1: ["festhalten", "mitschreiben"],
@@ -5537,6 +5460,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.7,
     synonyms: {
       B1: ["die Besprechung", "die Tagung"],
     },
@@ -5553,6 +5477,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.75,
     synonyms: {
       B1: ["der Dichtungsring", "die Abdichtung"],
     },
@@ -5570,6 +5495,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
     synonyms: {
       B1: ["die Situation", "der Umstand"],
     },
@@ -5586,6 +5512,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.6,
     synonyms: {
       B1: ["die Einsicht", "der Verstand"],
     },
@@ -5602,6 +5529,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
     synonyms: {
       B1: ["vernünftig", "logisch"],
       C1: ["verstandesmäßig"],
@@ -5619,6 +5547,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     synonyms: {
       B1: ["wirtschaftlich"],
       C1: ["sparsam"],
@@ -5636,6 +5565,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     synonyms: {
       C1: ["untragbar"],
     },
@@ -5653,6 +5583,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.5,
     synonyms: {
       B1: ["mit Hilfe von", "durch"],
     },
@@ -5670,6 +5601,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.27,
     family: "bringen",
     synonyms: {
       B1: ["befestigen", "montieren"],
@@ -5688,6 +5620,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.68,
     synonyms: {
       B1: ["sich eintragen lassen"],
     },
@@ -5704,6 +5637,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     synonyms: {
       B1: ["der Projektor"],
     },
@@ -5720,6 +5654,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.1,
     family: "verpflichten",
     synonyms: {
       B1: ["die Pflicht"],
@@ -5737,6 +5672,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.98,
     synonyms: {
       B1: ["die Verantwortung"],
       C1: ["die Rechtfertigung"],
@@ -5754,6 +5690,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.13,
     family: "überdenken",
     synonyms: {
       B1: ["nochmals überlegen", "neu bewerten"],
@@ -5773,6 +5710,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.35,
     family: "arbeiten",
     synonyms: {
       B1: ["die Aufgabe", "der Auftrag"],
@@ -5790,6 +5728,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.0,
     synonyms: {
       B1: ["der Plan", "der Vorschlag"],
       C1: ["die Skizze"],
@@ -5807,6 +5746,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
     synonyms: {
       B1: ["der Schraubendreher"],
     },
@@ -5823,6 +5763,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 10.5,
     synonyms: {
       B1: ["das Ausziehen"],
     },
@@ -5839,6 +5780,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.51,
     synonyms: {
       B1: ["überraschend"],
       C1: ["unvorhergesehen"],
@@ -5856,6 +5798,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     family: "versammeln",
     synonyms: {
       B1: ["zusammenkommen"],
@@ -5873,6 +5816,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     synonyms: {
       B1: ["nachdenken", "überlegen"],
       C1: ["spiegeln"],
@@ -5892,6 +5836,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     family: "übereinstimmen",
     synonyms: {
       B1: ["gleich sein", "passen"],
@@ -5910,38 +5855,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.0,
     synonyms: {
       B1: ["die Projektionsfläche"],
-    },
-  },
-  {
-    id: 6851,
-    word: "einen Entwurf erstellen",
-    translation: "to prepare a draft / design",
-    definition: "Einen ersten Plan oder Entwurf anfertigen.",
-    example: "Vor dem Bau müssen wir einen detaillierten Entwurf erstellen.",
-    exampleTranslation: "Before construction, we need to prepare a detailed draft.",
-    thema: "Arbeit",
-    level: "B2",
-    type: "Phrase",
-    priority: "Medium",
-    favorite: false,
-    synonyms: {"B1":["einen Plan erstellen"]},
-  },
-  {
-    id: 6852,
-    word: "Metallstücke zusammenschweißen",
-    translation: "to weld pieces of metal together",
-    definition: "Metallteile durch Hitze dauerhaft verbinden.",
-    example: "Er muss die kaputten Metallstücke zusammenschweißen.",
-    exampleTranslation: "He has to weld the broken metal pieces together.",
-    thema: "Handwerk",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Metall verbinden"],
     },
   },
   {
@@ -5956,25 +5872,10 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 2.34,
     synonyms: {
       B1: ["renovieren", "erneuern"],
       B2: ["modernisieren"],
-    },
-  },
-  {
-    id: 6854,
-    word: "das Telefon abnehmen",
-    translation: "to pick up the phone, to answer the phone",
-    definition: "Den Hörer abheben, um einen Anruf entgegenzunehmen.",
-    example: "Warum nimmt niemand das Telefon ab?",
-    exampleTranslation: "Why is nobody answering the phone?",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["abheben"],
     },
   },
   {
@@ -5989,6 +5890,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.79,
     synonyms: {
       B1: ["vergeuden", "verschleudern"],
     },
@@ -6005,6 +5907,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.5,
     synonyms: {
       B1: ["die Regel", "die Vereinbarung"],
       C1: ["die Verordnung"],
@@ -6022,6 +5925,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     family: "übereinstimmen",
     synonyms: {
       B1: ["die Gleichheit", "die Einigung"],
@@ -6039,6 +5943,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     synonyms: {
       B1: ["unglaublich", "unvorstellbar"],
     },
@@ -6055,24 +5960,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.08,
     synonyms: {
       B1: ["das Faltblatt", "der Prospekt"],
-    },
-  },
-  {
-    id: 6860,
-    word: "Waschbecken montieren",
-    translation: "to assemble / install washbasins",
-    definition: "Ein Waschbecken fachgerecht anbringen und anschließen.",
-    example: "Der Klempner kommt, um das neue Waschbecken zu montieren.",
-    exampleTranslation: "The plumber is coming to install the new washbasin.",
-    thema: "Handwerk",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Waschbecken einbauen"],
     },
   },
   {
@@ -6085,6 +5975,7 @@ export const B2_Vocabulary = [
     thema: "Handwerk",
     level: "B2",
     type: "Word",
+    frequency: 0.24,
     priority: "Low",
     favorite: true,
     synonyms: {"B1":["glatt schleifen"]},
@@ -6101,6 +5992,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.79,
     synonyms: {
       B1: ["die Korkwand"],
     },
@@ -6119,6 +6011,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.34,
     synonyms: {
       B1: ["verstärken"],
       C1: ["verschlimmern"],
@@ -6136,6 +6029,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     synonyms: {
       B1: ["einstellen", "steuern"],
       C1: ["justieren"],
@@ -6153,6 +6047,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
     synonyms: {
       B1: ["unnötig"],
       C1: ["entbehrlich"],
@@ -6170,6 +6065,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.05,
     family: "stellen",
     synonyms: {
       B1: ["die Wiederholungsbestellung"],
@@ -6191,6 +6087,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.13,
     synonyms: {
       B1: ["die Hilfskraft", "die Teilzeitkraft"],
     },
@@ -6208,6 +6105,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.42,
     synonyms: {
       B1: ["das Bandmaß", "der Zollstock"],
     },
@@ -6225,6 +6123,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 1.51,
     synonyms: {
       B1: ["die Transportfirma", "das Umzugsunternehmen"],
     },
@@ -6241,6 +6140,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     synonyms: {
       B1: ["die Unruhe", "die Unduldsamkeit"],
     },
@@ -6259,6 +6159,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
     synonyms: {
       B1: ["intensivieren", "festigen"],
     },
@@ -6275,6 +6176,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.5,
     synonyms: {
       B1: ["der Radius"],
     },
@@ -6291,6 +6193,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.38,
     synonyms: {
       B2: ["höher", "vorrangig"],
       C1: ["oberste"],
@@ -6308,6 +6211,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.2,
     synonyms: {
       B1: ["die Aussicht", "die Perspektive"],
     },
@@ -6326,6 +6230,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.78,
     synonyms: {
       B1: ["die Hauptsaison im Sommer"],
     },
@@ -6343,27 +6248,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.59,
     synonyms: {
       B1: ["kaputt", "beschädigt"],
       C1: ["schadhaft"],
-    },
-  },
-  {
-    id: 6877,
-    word: "aus Sicherheitsgründen",
-    translation: "for safety reasons",
-    definition: "Aus Motiven des Schutzes und der Gefahrenvermeidung.",
-    example: "Aus Sicherheitsgründen bleibt das Gebäude heute geschlossen.",
-    exampleTranslation:
-      "For safety reasons, the building remains closed today.",
-    thema: "Sicherheit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "sich",
-    synonyms: {
-      B1: ["der Sicherheit wegen"],
     },
   },
   {
@@ -6381,6 +6269,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.01,
     synonyms: {
       B1: ["das Zusammenwirken"],
       C1: ["die Wechselwirkung"],
@@ -6398,6 +6287,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.1,
     synonyms: {
       B1: ["bekannt", "gewohnt"],
     },
@@ -6414,6 +6304,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     synonyms: {
       B1: ["wichtig", "bedeutsam"],
       C1: ["einschlägig"],
@@ -6431,6 +6322,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.6,
     synonyms: {
       B2: ["umfassend"],
       C1: ["allgemein"],
@@ -6448,6 +6340,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     synonyms: {
       B1: ["unsicher"],
     },
@@ -6466,6 +6359,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     synonyms: {
       B1: ["schwierig"],
       C1: ["heikel"],
@@ -6483,6 +6377,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.23,
     synonyms: {
       B1: ["das Abwasserrohr"],
     },
@@ -6501,6 +6396,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     synonyms: {
       B1: ["der Umleitungsauftrag"],
     },
@@ -6517,6 +6413,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.44,
     family: "die Bilanz",
     synonyms: {
       B1: ["der Jahresabschluss"],
@@ -6534,6 +6431,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     family: "verwalten",
     synonyms: {
       B1: ["leiten"],
@@ -6551,6 +6449,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     synonyms: {
       B1: ["die Bedeutung", "die Wichtigkeit"],
     },
@@ -6569,6 +6468,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     synonyms: {
       B1: ["zu hoch einschätzen"],
       C1: ["überbewerten"],
@@ -6587,6 +6487,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     family: "anstrengen",
     synonyms: {
       B1: ["sich bemühen"],
@@ -6605,6 +6506,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 309,
     synonyms: {
       B1: ["das Gesamte"],
       C1: ["die Gesamtheit"],
@@ -6623,25 +6525,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.37,
     synonyms: {
       B1: ["der Heimwerkermarkt"],
-    },
-  },
-  {
-    id: 6893,
-    word: "einen Nachsendeantrag stellen",
-    translation: "to submit a mail forwarding order",
-    definition: "Die Postnachsendung bei einem Umzug offiziell beauftragen.",
-    example: "Ich werde morgen online einen Nachsendeantrag stellen.",
-    exampleTranslation:
-      "I will submit a mail forwarding order online tomorrow.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Post umleiten lassen"],
     },
   },
   {
@@ -6656,6 +6542,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 37.2,
     synonyms: {
       B1: ["direkt", "sofort"],
       C1: ["unverzüglich"],
@@ -6673,6 +6560,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.24,
     synonyms: {
       B1: ["ablehnen"],
       C1: ["versagen"],
@@ -6690,6 +6578,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     synonyms: {
       B1: ["die Empfehlung", "der Beleg"],
     },
@@ -6706,6 +6595,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.79,
     synonyms: {
       B1: ["die Mehrarbeit"],
     },
@@ -6722,6 +6612,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.0,
     synonyms: {
       B1: ["die Rate", "der Anteil"],
     },
@@ -6739,6 +6630,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.5,
     synonyms: {
       B1: ["kompliziert", "vielschichtig"],
     },
@@ -6755,6 +6647,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 40.7,
     synonyms: {
       B1: ["der Gebrauch", "die Behandlung"],
     },
@@ -6772,6 +6665,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.04,
     synonyms: {
       B1: ["die Umzugskiste"],
     },
@@ -6789,6 +6683,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.82,
     family: "kommen",
     synonyms: {
       B1: ["vorankommen"],
@@ -6807,6 +6702,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     synonyms: {
       B1: ["durcheinanderbringen"],
       C1: ["irritieren"],
@@ -6824,6 +6720,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     synonyms: {
       B1: ["achten", "anerkennen"],
       C1: ["würdigen"],
@@ -6841,6 +6738,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.0,
     synonyms: {
       B1: ["die Sendung"],
       B2: ["die Weitergabe"],
@@ -6858,25 +6756,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     synonyms: {
       B1: ["stützen", "beweisen"],
       C1: ["erhärten"],
-    },
-  },
-  {
-    id: 6907,
-    word: "per Zufall",
-    translation: "by chance, accidentally",
-    definition: "Ungeplant oder ohne Absicht geschehend.",
-    example: "Wir haben uns per Zufall am Bahnhof getroffen.",
-    exampleTranslation: "We met by chance at the train station.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["zufällig"],
     },
   },
   {
@@ -6893,6 +6776,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 55.0,
     synonyms: {
       B1: ["der Plan", "der Entwurf"],
     },
@@ -6910,6 +6794,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     synonyms: {
       B1: ["das Immobilienbüro"],
     },
@@ -6926,6 +6811,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 33.9,
     synonyms: {
       B1: ["der Ort", "die Lage"],
     },
@@ -6944,6 +6830,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     family: "verzögern",
     synonyms: {
       B1: ["aufhalten", "verschieben"],
@@ -6961,6 +6848,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.02,
     synonyms: {
       B1: ["ändern", "überarbeiten"],
       C1: ["korrigieren"],
@@ -6978,60 +6866,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
     synonyms: {
       B1: ["kontrollieren", "beobachten"],
       C1: ["beaufsichtigen"],
-    },
-  },
-  {
-    id: 6914,
-    word: "Kritik üben/äußern an",
-    translation: "to criticize, to express criticism",
-    definition: "Sich kritisch zu einer Sache oder Person äußern.",
-    example: "Es ist wichtig, konstruktive Kritik zu äußern.",
-    exampleTranslation: "It is important to express constructive criticism.",
-    thema: "Gesellschaft",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["kritisieren"],
-    },
-  },
-  {
-    id: 6915,
-    word: "ein Ergebnis erzielen",
-    translation: "to achieve a result",
-    definition:
-      "Nach einer Anstrengung oder Verhandlung zu einem Resultat kommen.",
-    example: "Die Verhandlungen haben ein positives Ergebnis erzielt.",
-    exampleTranslation: "The negotiations achieved a positive result.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "erzielen",
-    synonyms: {
-      B1: ["etwas erreichen"],
-    },
-  },
-  {
-    id: 6916,
-    word: "für sich sprechen",
-    translation: "to speak for itself",
-    definition: "Offensichtlich und klar sein, ohne weitere Erklärung.",
-    example: "Die hervorragenden Verkaufszahlen sprechen für sich.",
-    exampleTranslation: "The excellent sales figures speak for themselves.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "sprechen",
-    synonyms: {
-      B1: ["selbst überzeugen"],
     },
   },
   {
@@ -7046,6 +6884,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     synonyms: {
       B1: ["die Sicherheitsleistung"],
     },
@@ -7064,6 +6903,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     synonyms: {
       B1: ["zu niedrig einschätzen"],
       C1: ["verkennen"],
@@ -7081,6 +6921,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     family: "verzögern",
     synonyms: {
       B1: ["der Aufschub", "die Verspätung"],
@@ -7098,6 +6939,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
     family: "richten",
     synonyms: {
       B1: ["die Vorgabe", "die Regel"],
@@ -7116,6 +6958,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     family: "überwiegen",
     synonyms: {
       B1: ["vorherrschen"],
@@ -7133,6 +6976,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.62,
     synonyms: {
       B1: ["der Berührungsbildschirm"],
     },
@@ -7149,6 +6993,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.5,
     synonyms: {
       B1: ["die Fähigkeit"],
       C1: ["die Befähigung"],
@@ -7168,26 +7013,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.4,
     synonyms: {
       B1: ["sich dauerhaft durchsetzen"],
-    },
-  },
-  {
-    id: 6925,
-    word: "eine Kaution hinterlegen",
-    translation: "to deposit a security",
-    definition:
-      "Die geforderte Kaution an den Vermieter überweisen oder übergeben.",
-    example: "Vor der Schlüsselübergabe müssen Sie die Kaution hinterlegen.",
-    exampleTranslation:
-      "Before handing over the keys, you must deposit the security.",
-    thema: "Finanzen",
-    priority: "High",
-    favorite: true,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["eine Kaution zahlen"],
     },
   },
   {
@@ -7203,6 +7031,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.23,
     synonyms: {
       B1: ["die Sammel-E-Mail"],
     },
@@ -7219,6 +7048,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.5,
     synonyms: {
       B1: ["die Vielzahl"],
       C1: ["die Heterogenität"],
@@ -7236,6 +7066,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     synonyms: {
       B1: ["wagen", "aufs Spiel setzen"],
       C1: ["in Kauf nehmen"],
@@ -7253,6 +7084,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 26.3,
     family: "überwiegen",
     synonyms: {
       B1: ["größtenteils", "meistens"],
@@ -7271,6 +7103,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.45,
     synonyms: {
       B1: ["freibleibend", "unverpflichtend"],
     },
@@ -7287,27 +7120,11 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     family: "machen",
     synonyms: {
       B1: ["der Praktiker", "die Praktikerin"],
       C1: ["der Tatmensch"],
-    },
-  },
-  {
-    id: 6932,
-    word: "etwas zur Verfügung stellen",
-    translation: "to make something available",
-    definition: "Etwas bereitstellen, damit andere es nutzen können.",
-    example: "Die Firma stellt allen Mitarbeitern einen Laptop zur Verfügung.",
-    exampleTranslation: "The company provides a laptop to all employees.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "stellen",
-    synonyms: {
-      B1: ["etwas bereitstellen"],
     },
   },
   {
@@ -7320,6 +7137,7 @@ export const B2_Vocabulary = [
     thema: "Haus & Küche",
     level: "B2",
     type: "Word",
+    frequency: 0.24,
     priority: "High",
     favorite: true,
     synonyms: {"B1":["der Besuchstermin"]},
@@ -7336,6 +7154,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     synonyms: {
       B1: ["erneuern"],
       C1: ["auf den neuesten Stand bringen"],
@@ -7353,6 +7172,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     synonyms: {
       B1: ["aussichtsreich"],
     },
@@ -7369,6 +7189,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.91,
     synonyms: {
       B1: ["die Abnahme", "die Verringerung"],
     },
@@ -7385,6 +7206,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.0,
     family: "überwinden",
     synonyms: {
       B1: ["meistern", "bewältigen"],
@@ -7403,25 +7225,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
     synonyms: {
       B1: ["sicher", "überlegen"],
       C1: ["abgeklärt"],
-    },
-  },
-  {
-    id: 6939,
-    word: "ohne Rücksicht auf Verluste",
-    translation: "regardless of losses, at all costs",
-    definition: "Ohne Beachtung möglicher negativer Folgen für andere.",
-    example: "Er verfolgt seine Ziele ohne Rücksicht auf Verluste.",
-    exampleTranslation: "He pursues his goals regardless of losses.",
-    thema: "Charakter",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["rücksichtslos"],
     },
   },
   {
@@ -7437,6 +7244,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 37.2,
     synonyms: {
       B1: ["der Stand", "die Ebene"],
     },
@@ -7454,6 +7262,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 21.9,
     synonyms: {
       B1: ["der Wirtschaftszweig"],
       C1: ["der Sektor"],
@@ -7471,6 +7280,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     synonyms: {
       B1: ["sich zurechtfinden", "steuern"],
     },
@@ -7487,6 +7297,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.98,
     family: "ankommen",
     synonyms: {
       B1: ["Fortschritte machen"],
@@ -7504,6 +7315,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.45,
     synonyms: {
       C1: ["taktlos"],
     },
@@ -7521,6 +7333,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 28.6,
     synonyms: {
       B1: ["das Jungunternehmen", "die Neugründung"],
     },
@@ -7537,6 +7350,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 30.9,
     family: "arbeiten",
     synonyms: {
       B1: ["der Dienstherr"],
@@ -7555,25 +7369,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.79,
     synonyms: {
       B1: ["objektiv", "vorurteilsfrei"],
-    },
-  },
-  {
-    id: 6948,
-    word: "überlastet sein",
-    translation: "to be overloaded, to be overworked",
-    definition: "Mehr Arbeit oder Last haben, als man bewältigen kann.",
-    example: "Wegen zu vieler Aufgaben fühlt sie sich im Moment überlastet.",
-    exampleTranslation:
-      "Because of too many tasks, she feels overworked at the moment.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["zu viel Arbeit haben"],
     },
   },
   {
@@ -7588,6 +7386,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.38,
     family: "voraussetzen",
     synonyms: {
       B1: ["erfordern"],
@@ -7608,6 +7407,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.66,
     synonyms: {
       B1: ["spontan handeln"],
     },
@@ -7624,6 +7424,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     synonyms: {
       B1: ["achtsam", "aufmerksam"],
       C1: ["taktvoll"],
@@ -7642,6 +7443,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.55,
     family: "schildern",
     synonyms: {
       B1: ["das Etikett"],
@@ -7659,6 +7461,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
     synonyms: {
       B1: ["überzeugt", "glaubhaft"],
       C1: ["stichhaltig"],
@@ -7676,6 +7479,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     synonyms: {
       B1: ["normalerweise", "gewöhnlich"],
       C1: ["gemeinhin"],
@@ -7694,6 +7498,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.78,
     synonyms: {
       B1: ["die Prüfliste"],
     },
@@ -7713,6 +7518,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.02,
     synonyms: {
       B1: ["die Geschäftsräume"],
     },
@@ -7729,6 +7535,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.76,
     synonyms: {
       B1: ["steuern", "lenken"],
     },
@@ -7745,6 +7552,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     synonyms: {
       B1: ["kaum möglich", "eher nicht"],
     },
@@ -7761,6 +7569,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.71,
     family: "arbeiten",
     synonyms: {
       B1: ["die Dienstunfähigkeit"],
@@ -7779,6 +7588,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.79,
     synonyms: {
       B1: ["nicht genug", "mangelhaft"],
       C1: ["ungenügend"],
@@ -7796,6 +7606,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 10.2,
     synonyms: {
       B1: ["die Abwechselung"],
       C1: ["die Kurzweil"],
@@ -7814,6 +7625,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.68,
     family: "legen",
     synonyms: {
       B1: ["sich verpflichten"],
@@ -7831,6 +7643,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     synonyms: {
       B1: ["verhindern", "vermeiden"],
     },
@@ -7847,6 +7660,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 26.9,
     synonyms: {
       B1: ["das Idol", "das Leitbild"],
     },
@@ -7865,28 +7679,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     family: "fortbilden",
     synonyms: {
       B1: ["der Weiterbildungsbedarf"],
-    },
-  },
-  {
-    id: 6966,
-    word: "den Teppich reinigen",
-    translation: "to clean the carpet",
-    definition: "Einen Teppich von Schmutz befreien.",
-    example:
-      "Wir müssen den Teppich im Wohnzimmer professionell reinigen lassen.",
-    exampleTranslation:
-      "We need to have the carpet in the living room professionally cleaned.",
-    thema: "Handwerk",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "reinigen",
-    synonyms: {
-      B1: ["den Teppich säubern"],
     },
   },
   {
@@ -7901,6 +7697,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     family: "erhalten",
     synonyms: {
       B1: ["der Tatbestand", "die Situation"],
@@ -7918,6 +7715,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.01,
     synonyms: {
       B1: ["das Schamgefühl"],
     },
@@ -7934,6 +7732,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     synonyms: {
       B1: ["die Wohltätigkeitsorganisation"],
     },
@@ -7950,6 +7749,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.07,
     family: "stellen",
     synonyms: {
       B1: ["die Befreiung von der Arbeit"],
@@ -7968,6 +7768,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 43.7,
     synonyms: {
       B1: ["die Beachtung", "die Konzentration"],
     },
@@ -7986,6 +7787,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     family: "anfordern",
     synonyms: {
       B1: ["die Sauberkeitsanforderung"],
@@ -8004,6 +7806,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     synonyms: {
       B1: ["der Optimierungsvorschlag"],
     },
@@ -8020,6 +7823,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.7,
     synonyms: {
       B1: ["der Ablauf", "der Prozess"],
     },
@@ -8036,6 +7840,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 30.2,
     synonyms: {
       B1: ["anscheinend", "vermeintlich"],
       C1: ["augenscheinlich"],
@@ -8053,6 +7858,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.27,
     synonyms: {
       B1: ["die Lehre", "die Ausbildung"],
     },
@@ -8069,6 +7875,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 30.2,
     synonyms: {
       B1: ["die Version", "die Alternative"],
       C1: ["die Spielart"],
@@ -8087,6 +7894,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.17,
     synonyms: {
       B1: ["die Lust am Ausprobieren"],
     },
@@ -8103,6 +7911,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     synonyms: {
       B1: ["hoffnungslos", "ratlos"],
     },
@@ -8121,6 +7930,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     synonyms: {
       B1: ["die Beweglichkeit"],
       B2: ["die Anpassungsfähigkeit"],
@@ -8138,6 +7948,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.09,
     family: "ausgleichen",
     synonyms: {
       B1: ["der Ausgleich durch Freizeit"],
@@ -8155,6 +7966,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     family: "vorgehen",
     synonyms: {
       B1: ["die Methode", "die Handlungsweise"],
@@ -8172,6 +7984,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 5.13,
     family: "schildern",
     synonyms: {
       B1: ["beschreiben", "erzählen"],
@@ -8191,6 +8004,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.48,
     synonyms: {
       B1: ["der Lehrabschluss"],
     },
@@ -8209,6 +8023,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.18,
     family: "machen",
     synonyms: {
       B1: ["sich Feinde machen"],
@@ -8227,6 +8042,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     synonyms: {
       B1: ["der Traditionalist"],
     },
@@ -8244,6 +8060,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.23,
     synonyms: {
       B1: ["der Zug zum Weiterfahren"],
     },
@@ -8258,6 +8075,7 @@ export const B2_Vocabulary = [
     thema: "Haus & Küche",
     level: "B2",
     type: "Word",
+    frequency: 0.13,
     priority: "Medium",
     favorite: true,
     synonyms: {"B1":["weitervermieten"]},
@@ -8274,6 +8092,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     synonyms: {
       B1: ["schwanken", "abweichen"],
       C1: ["differieren"],
@@ -8291,6 +8110,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 27.5,
     family: "vorgehen",
     synonyms: {
       B1: ["handeln", "verfahren"],
@@ -8306,6 +8126,7 @@ export const B2_Vocabulary = [
     thema: "Kommunikation",
     level: "B2",
     type: "Word",
+    frequency: 2.63,
     family: "schildern",
     priority: "Medium",
     favorite: true,
@@ -8323,6 +8144,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 21.4,
     synonyms: {
       B1: ["der erste Hochschulabschluss"],
     },
@@ -8339,25 +8161,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.59,
     synonyms: {
       B1: ["die Schutzkleidung"],
-    },
-  },
-  {
-    id: 6994,
-    word: "über Bord werfen",
-    translation: "to throw overboard, to abandon",
-    definition: "Etwas (z.B. Prinzipien oder Pläne) komplett aufgeben.",
-    example: "Man sollte seine Werte nicht einfach über Bord werfen.",
-    exampleTranslation: "One should not simply throw one's values overboard.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "werfen",
-    synonyms: {
-      B1: ["aufgeben", "verwerfen"],
     },
   },
   {
@@ -8373,6 +8179,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.41,
     synonyms: {
       B1: ["die Kündigungszeit"],
     },
@@ -8387,27 +8194,10 @@ export const B2_Vocabulary = [
     thema: "Haus & Küche",
     level: "B2",
     type: "Word",
+    frequency: 7.76,
     priority: "Medium",
     favorite: true,
     synonyms: {"B1":["die Abgabe","die Aushändigung"]},
-  },
-  {
-    id: 6997,
-    word: "einen schlechten Eindruck hinterlassen bei",
-    translation: "to leave a bad impression (on)",
-    definition: "Bewirken, dass andere eine negative Meinung über einen haben.",
-    example:
-      "Wer zu spät zum Vorstellungsgespräch kommt, hinterlässt einen schlechten Eindruck.",
-    exampleTranslation:
-      "Arriving late for the job interview leaves a bad impression.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["einen negativen Eindruck machen"],
-    },
   },
   {
     id: 6998,
@@ -8421,6 +8211,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     synonyms: {
       B1: ["die Prognose"],
     },
@@ -8437,6 +8228,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     synonyms: {
       B1: ["das Ergebnis", "das Fazit"],
     },
@@ -8453,6 +8245,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     family: "sprechen",
     synonyms: {
       B1: ["der Kontaktperson"],
@@ -8471,6 +8264,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.09,
     synonyms: {
       B1: ["überholt werden"],
     },
@@ -8489,6 +8283,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.57,
     synonyms: {
       B1: ["die Geduld", "die Beharrlichkeit"],
     },
@@ -8507,6 +8302,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.01,
     family: "arbeiten",
     synonyms: {
       B1: ["die Arbeitsverhältnisse"],
@@ -8526,6 +8322,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     family: "das Protokoll",
     synonyms: {
       B1: ["das Zustandsprotokoll"],
@@ -8543,6 +8340,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.65,
     synonyms: {
       B1: ["der Erste-Hilfe-Leistende"],
     },
@@ -8559,6 +8357,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.8,
     synonyms: {
       B1: ["vorhanden sein"],
     },
@@ -8575,6 +8374,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     synonyms: {
       B1: ["logisch", "überzeugend"],
       C1: ["stringent"],
@@ -8592,6 +8392,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     synonyms: {
       B1: ["das Praktikum"],
     },
@@ -8608,6 +8409,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     synonyms: {
       B1: ["jdn. anerkennen"],
       C1: ["jdn. würdigen"],
@@ -8626,6 +8428,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.8,
     synonyms: {
       B1: ["die Loyalität"],
     },
@@ -8642,24 +8445,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
     synonyms: {
       B1: ["Mitglied werden"],
-    },
-  },
-  {
-    id: 7012,
-    word: "ein Angebot einholen für",
-    translation: "to obtain a quote / an offer",
-    definition: "Nachfragen und Kostenvoranschläge von Firmen anfordern.",
-    example: "Für die Renovierung sollten wir verschiedene Angebote einholen.",
-    exampleTranslation: "We should obtain various quotes for the renovation.",
-    thema: "Wirtschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["einen Kostenvoranschlag holen"],
     },
   },
   {
@@ -8674,6 +8462,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.01,
     synonyms: {
       B1: ["anordnen", "in die Wege leiten"],
       C1: ["bewirken"],
@@ -8691,6 +8480,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     synonyms: {
       B1: ["wichtig", "bevorzugt"],
       C1: ["prioritär"],
@@ -8708,6 +8498,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
     synonyms: {
       B1: ["Stück für Stück", "nach und nach"],
     },
@@ -8724,6 +8515,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.76,
     synonyms: {
       B1: ["die Handwerksprüfung"],
     },
@@ -8740,26 +8532,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
     synonyms: {
       B1: ["die Räumung"],
-    },
-  },
-  {
-    id: 7018,
-    word: "einen Gegenpol bilden zu",
-    translation: "to form a counterpart (to)",
-    definition: "Einen Kontrast oder ein Gegengewicht zu etwas darstellen.",
-    example:
-      "Die ruhige Natur bildet einen perfekten Gegenpol zum stressigen Stadtleben.",
-    exampleTranslation:
-      "The quiet nature forms a perfect counterpart to the stressful city life.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["einen Gegensatz bilden"],
     },
   },
   {
@@ -8776,23 +8551,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.55,
     synonyms: {
       B1: ["der Bastler", "die Bastlerin"],
     },
-  },
-  {
-    id: 7020,
-    word: "noch etwas Spielraum haben (bei + D.)",
-    translation: "to have some leeway (for negotiation)",
-    definition: "Noch Handlungsspielraum oder Verhandlungsspielraum besitzen.",
-    example: "Beim Preis haben wir zum Glück noch etwas Spielraum.",
-    exampleTranslation: "Fortunately, we still have some leeway regarding the price.",
-    thema: "Finanzen",
-    level: "B2",
-    type: "Phrase",
-    priority: "Medium",
-    favorite: false,
-    synonyms: {"B1":["noch Spielraum haben"]},
   },
   {
     id: 7021,
@@ -8809,6 +8571,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.45,
     synonyms: {
       B1: ["etwas verheimlichen"],
       C1: ["etwas verschleiern"],
@@ -8826,6 +8589,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     family: "werfen",
     synonyms: {
       B1: ["beschuldigen"],
@@ -8844,6 +8608,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.74,
     family: "stellen",
     synonyms: {
       B1: ["der Schwachpunkt"],
@@ -8861,6 +8626,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.07,
     synonyms: {
       B1: ["der Traumberuf"],
     },
@@ -8877,26 +8643,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.29,
     synonyms: {
       B1: ["erklären", "zeigen"],
       C1: ["verbildlichen"],
-    },
-  },
-  {
-    id: 7026,
-    word: "etwas in die Tat umsetzen",
-    translation: "to put something into practice",
-    definition: "Einen Plan oder eine Idee verwirklichen.",
-    example: "Jetzt müssen wir unsere Pläne in die Tat umsetzen.",
-    exampleTranslation: "Now we have to put our plans into practice.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "umsetzen",
-    synonyms: {
-      B1: ["etwas verwirklichen"],
     },
   },
   {
@@ -8913,6 +8663,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.38,
     synonyms: {
       B1: ["der Bereitschaftsdienst"],
     },
@@ -8930,6 +8681,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.04,
     synonyms: {
       B1: ["der Krankenwagen"],
     },
@@ -8946,6 +8698,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.1,
     synonyms: {
       B1: ["hauptsächlich", "überwiegend"],
     },
@@ -8962,6 +8715,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.93,
     synonyms: {
       B1: ["ernst"],
       C1: ["gravierend"],
@@ -8979,6 +8733,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.07,
     family: "voraussetzen",
     synonyms: {
       B1: ["die Zulassungsbedingung"],
@@ -8998,6 +8753,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     synonyms: {
       B1: ["überlastet"],
       C1: ["überbeansprucht"],
@@ -9015,6 +8771,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
     synonyms: {
       B1: ["planmäßig", "geordnet"],
       C1: ["methodisch"],
@@ -9033,6 +8790,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     synonyms: {
       B1: ["der Aufbau", "der Einbau"],
     },
@@ -9050,6 +8808,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     family: "kommen",
     synonyms: {
       B1: ["jdm. entgegenkommen"],
@@ -9067,6 +8826,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.83,
     synonyms: {
       B1: ["gewissenhaft"],
       C1: ["pflichtbewusst"],
@@ -9084,6 +8844,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     synonyms: {
       B1: ["bevorzugen"],
       C1: ["präferieren"],
@@ -9101,6 +8862,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     family: "vertrauen",
     synonyms: {
       B1: ["das Selbstbewusstsein"],
@@ -9118,6 +8880,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     synonyms: {
       B1: ["lernwillig"],
     },
@@ -9134,6 +8897,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     synonyms: {
       B1: ["die Verwarnung"],
     },
@@ -9150,6 +8914,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     family: "die Fakten",
     synonyms: {
       B1: ["das Sachwissen"],
@@ -9169,6 +8934,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.01,
     family: "anleiten",
     synonyms: {
       B1: ["die Aufbauanleitung"],
@@ -9186,6 +8952,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.09,
     synonyms: {
       B1: ["der Festpreis"],
     },
@@ -9202,6 +8969,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     synonyms: {
       B1: ["das Gerede", "der Klatsch"],
     },
@@ -9218,6 +8986,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     synonyms: {
       B1: ["zeitweilig"],
       C1: ["temporär"],
@@ -9235,6 +9004,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     synonyms: {
       B1: ["empfindlich", "feinfühlig"],
       C1: ["zartfühlend"],
@@ -9252,6 +9022,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     synonyms: {
       A2: ["hilfreich"],
       B1: ["zuvorkommend"],
@@ -9269,6 +9040,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.59,
     family: "arbeiten",
     synonyms: {
       B1: ["bearbeiten", "verdauen"],
@@ -9287,6 +9059,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     synonyms: {
       B1: ["ausführlich", "genau"],
       C1: ["eingehend"],
@@ -9304,24 +9077,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     synonyms: {
       B1: ["die Geldbörse", "das Portemonnaie"],
-    },
-  },
-  {
-    id: 7052,
-    word: "mutig sein",
-    translation: "to be courageous",
-    definition: "Keine Angst vor schwierigen Situationen oder Risiken haben.",
-    example: "Man muss mutig sein, um ein eigenes Unternehmen zu gründen.",
-    exampleTranslation: "You have to be courageous to start your own business.",
-    thema: "Charakter",
-    priority: "High",
-    favorite: true,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["keine Angst haben"],
     },
   },
   {
@@ -9336,6 +9094,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.24,
     synonyms: {
       B1: ["die Aufstiegsmöglichkeit"],
       C1: ["die Versetzung"],
@@ -9353,6 +9112,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.91,
     family: "wahrnehmen",
     synonyms: {
       B1: ["bemerken"],
@@ -9369,6 +9129,7 @@ export const B2_Vocabulary = [
     thema: "Arbeit",
     level: "B2",
     type: "Word",
+    frequency: 6.03,
     family: "sich",
     priority: "Medium",
     favorite: false,
@@ -9386,6 +9147,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     family: "selbstbewusst",
     synonyms: {
       B1: ["sicher"],
@@ -9407,6 +9169,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.75,
     synonyms: {
       B1: ["der Informatikbeauftragte"],
     },
@@ -9424,25 +9187,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.24,
     synonyms: {
       B1: ["begeistert (von)"],
-    },
-  },
-  {
-    id: 7059,
-    word: "allgemein klarkommen",
-    translation: "to get along generally",
-    definition:
-      "Im Großen und Ganzen gut zurechtkommen (Hinweis auf Kursbuchschreibweise).",
-    example: "Mit der neuen Software komme ich mittlerweile gut klar.",
-    exampleTranslation: "I am getting along well with the new software by now.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["im Großen und Ganzen zurechtkommen"],
     },
   },
   {
@@ -9457,6 +9204,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.4,
     synonyms: {
       B1: ["ungeplant"],
       C1: ["impulsiv"],
@@ -9474,6 +9222,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     synonyms: {
       B1: ["verpflichtend", "fest"],
       C1: ["bindend"],
@@ -9491,6 +9240,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.8,
     family: "wahrnehmen",
     synonyms: {
       B1: ["die Beobachtung", "die Erkenntnis"],
@@ -9508,6 +9258,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     synonyms: {
       B1: ["bedeutend", "wesentlich"],
       C1: ["erheblich"],
@@ -9525,6 +9276,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     synonyms: {
       B1: ["die Erlaubnis", "die Befugnis"],
     },
@@ -9541,26 +9293,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
     synonyms: {
       B1: ["die geringfügige Beschäftigung"],
-    },
-  },
-  {
-    id: 7066,
-    word: "die Realität aus den Augen verlieren",
-    translation: "to lose touch with reality",
-    definition: "Den Bezug zur tatsächlichen Wirklichkeit verlieren.",
-    example:
-      "Man darf bei großen Träumen die Realität nicht aus den Augen verlieren.",
-    exampleTranslation:
-      "One must not lose touch with reality when having big dreams.",
-    thema: "Charakter",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["den Bezug zur Wirklichkeit verlieren"],
     },
   },
   {
@@ -9577,6 +9312,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     synonyms: {
       B1: ["der Haupthahn"],
     },
@@ -9593,6 +9329,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.6,
     synonyms: {
       B1: ["mäßig groß"],
     },
@@ -9610,6 +9347,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 38.0,
     family: "gelassen",
     synonyms: {
       B1: ["ruhig", "entspannt"],
@@ -9628,6 +9366,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     synonyms: {
       B1: ["das Zusammenwirken"],
     },
@@ -9644,6 +9383,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     synonyms: {
       B1: ["ungläubig", "zweifelnd"],
       C1: ["argwöhnisch"],
@@ -9661,6 +9401,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     synonyms: {
       B1: ["der Kurs", "die Schulung"],
     },
@@ -9677,6 +9418,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.9,
     synonyms: {
       B1: ["die Ausbreitung"],
       C1: ["die Diffusion"],
@@ -9694,6 +9436,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     synonyms: {
       B1: ["offiziell", "förmlich"],
     },
@@ -9710,6 +9453,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.41,
     synonyms: {
       B1: ["abdrehen", "schließen"],
     },
@@ -9728,6 +9472,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.24,
     family: "Menschen",
     synonyms: {
       B1: ["behinderte Menschen"],
@@ -9745,6 +9490,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     family: "arbeiten",
     synonyms: {
       B1: ["die Leiharbeit"],
@@ -9762,6 +9508,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.8,
     synonyms: {
       B1: ["sich verteidigen", "sich zur Wehr setzen"],
     },
@@ -9778,6 +9525,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.83,
     synonyms: {
       B1: ["entwerfen", "zeichnen"],
       C1: ["umreißen"],
@@ -9795,6 +9543,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.2,
     synonyms: {
       B1: ["das Vorwissen"],
     },
@@ -9814,6 +9563,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     synonyms: {
       B1: ["das Klischee"],
       C1: ["die Voreingenommenheit"],
@@ -9831,6 +9581,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     synonyms: {
       B1: ["die Anweisung", "die Richtlinie"],
     },
@@ -9848,6 +9599,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.78,
     synonyms: {
       B1: ["Wasser auslaufen lassen"],
     },
@@ -9864,6 +9616,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 54.5,
     synonyms: {
       B1: ["für etwas zuständig sein"],
     },
@@ -9880,6 +9633,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.98,
     synonyms: {
       B1: ["erklären", "klarstellen"],
     },
@@ -9898,6 +9652,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     synonyms: {
       B1: ["ausbauen", "fortentwickeln"],
     },
@@ -9914,6 +9669,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 30.9,
     synonyms: {
       B1: ["wenn", "falls"],
       C1: ["vorausgesetzt"],
@@ -9931,6 +9687,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.27,
     family: "vermitteln",
     synonyms: {
       B1: ["der Mittelsmann"],
@@ -9949,6 +9706,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     synonyms: {
       B1: ["die Steuerstufe"],
     },
@@ -9965,6 +9723,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.8,
     synonyms: {
       B1: ["übersehen"],
       C1: ["missachten"],
@@ -9983,44 +9742,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
     synonyms: {
       B1: ["zudecken", "bedecken"],
-    },
-  },
-  {
-    id: 7092,
-    word: "selbstständig arbeiten",
-    translation: "to work independently",
-    definition: "Ohne ständige Anleitung und eigenverantwortlich arbeiten.",
-    example:
-      "In dieser Position wird erwartet, dass man selbstständig arbeitet.",
-    exampleTranslation:
-      "In this position, you are expected to work independently.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "arbeiten",
-    synonyms: {
-      B1: ["allein arbeiten"],
-    },
-  },
-  {
-    id: 7093,
-    word: "eine Entscheidung treffen",
-    translation: "to make a decision",
-    definition: "Sich nach Überlegung für eine Option festlegen.",
-    example: "Wir müssen bis morgen eine wichtige Entscheidung treffen.",
-    exampleTranslation: "We have to make an important decision by tomorrow.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "treffen",
-    synonyms: {
-      B1: ["sich entscheiden"],
     },
   },
   {
@@ -10035,6 +9759,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 112,
     synonyms: {
       B1: ["weiter", "immer noch"],
     },
@@ -10051,6 +9776,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 110,
     synonyms: {
       B1: ["deshalb", "folglich"],
     },
@@ -10067,6 +9793,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     synonyms: {
       B1: ["die Luke", "die Öffnung"],
     },
@@ -10083,27 +9810,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.0,
     synonyms: {
       B1: ["gewissermaßen", "quasi"],
-    },
-  },
-  {
-    id: 7098,
-    word: "die Grundlage legen für",
-    translation: "to lay the foundation (for)",
-    definition: "Die Basis für etwas schaffen.",
-    example:
-      "Eine gute Ausbildung legt die Grundlage für den beruflichen Erfolg.",
-    exampleTranslation:
-      "A good education lays the foundation for professional success.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Grundlage",
-    synonyms: {
-      B1: ["die Voraussetzung schaffen"],
     },
   },
   {
@@ -10118,6 +9827,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     synonyms: {
       B1: ["die Freiheit", "die Möglichkeit"],
     },
@@ -10136,6 +9846,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     synonyms: {
       B1: ["innen - außen"],
     },
@@ -10152,6 +9863,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     synonyms: {
       B1: ["besonders", "genau"],
     },
@@ -10168,6 +9880,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.98,
     family: "arbeiten",
     synonyms: {
       B1: ["das Aufgabengebiet"],
@@ -10185,6 +9898,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     synonyms: {
       B1: ["merklich"],
       C1: ["fühlbar"],
@@ -10204,6 +9918,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.5,
     synonyms: {
       B1: ["das Schikanieren"],
     },
@@ -10220,26 +9935,11 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.1,
     family: "stabil",
     synonyms: {
       B1: ["fest", "sicher"],
       C1: ["beständig"],
-    },
-  },
-  {
-    id: 7106,
-    word: "ausgerechnet dann, wenn ...",
-    translation: "just when ..., of all times when ...",
-    definition: "Ausgerechnet zu dem Zeitpunkt, an dem...",
-    example: "Ausgerechnet dann, wenn man es eilig hat, streikt das Auto.",
-    exampleTranslation: "Just when you're in a hurry, the car breaks down.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["ausgerechnet dann"],
     },
   },
   {
@@ -10254,6 +9954,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.0,
     family: "stabil",
     synonyms: {
       B1: ["die Festigkeit", "die Sicherheit"],
@@ -10273,6 +9974,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
     synonyms: {
       B1: ["leichter machen", "erleichtern"],
     },
@@ -10289,6 +9991,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     synonyms: {
       B1: ["gleichmäßig", "kontinuierlich"],
     },
@@ -10309,6 +10012,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.11,
     synonyms: {
       B1: ["günstiger machen", "senken"],
     },
@@ -10325,6 +10029,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 64.6,
     synonyms: {
       B1: ["immer", "ständig"],
       C1: ["allezeit"],
@@ -10343,6 +10048,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.24,
     family: "die Haltung",
     synonyms: {
       B1: ["die Pflege", "die Wartung"],
@@ -10360,6 +10066,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.41,
     synonyms: {
       B1: ["umstritten"],
       C1: ["kontrovers"],
@@ -10377,6 +10084,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     synonyms: {
       B1: ["die Instandhaltung", "der Service"],
     },
@@ -10393,6 +10101,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.05,
     synonyms: {
       B1: ["ordnen", "gliedern"],
     },
@@ -10409,6 +10118,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.6,
     family: "senken",
     synonyms: {
       B1: ["verringern", "reduzieren"],
@@ -10426,6 +10136,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.98,
     synonyms: {
       B1: ["persönlich", "voreingenommen"],
     },
@@ -10445,6 +10156,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.12,
     synonyms: {
       B1: ["die Bestätigung des Eingangs"],
     },
@@ -10461,6 +10173,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
     synonyms: {
       B1: ["der Stoff", "das Material"],
       C1: ["das Wesen"],
@@ -10478,6 +10191,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.0,
     synonyms: {
       B1: ["gründlich", "genau"],
       C1: ["akribisch"],
@@ -10495,6 +10209,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     synonyms: {
       B1: ["das Anzeichen", "das Zeichen"],
     },
@@ -10511,6 +10226,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     family: "setzen",
     synonyms: {
       B1: ["verwirklichen", "durchführen"],
@@ -10528,6 +10244,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.4,
     synonyms: {
       B1: ["die Behauptung", "die Annahme"],
     },
@@ -10546,6 +10263,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     family: "kommen",
     synonyms: {
       B1: ["unterbringen", "wohnen"],
@@ -10563,6 +10281,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     synonyms: {
       B1: ["dulden", "hinnehmen"],
       C1: ["ertragen"],
@@ -10582,6 +10301,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 21.4,
     family: "machen",
     synonyms: {
       B1: ["sich vorbereiten auf"],
@@ -10599,6 +10319,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     synonyms: {
       B1: ["durchsichtig", "klar"],
       C1: ["nachvollziehbar"],
@@ -10616,6 +10337,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.96,
     synonyms: {
       B1: ["die betriebliche Ausbildung"],
     },
@@ -10632,6 +10354,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     synonyms: {
       B1: ["die Klarheit", "die Offenheit"],
     },
@@ -10648,6 +10371,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     synonyms: {
       B1: ["absolvieren", "passieren"],
     },
@@ -10664,25 +10388,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     synonyms: {
       B1: ["betrauern", "klagen"],
-    },
-  },
-  {
-    id: 7132,
-    word: "einen guten Ruf haben",
-    translation: "to have a good reputation",
-    definition: "Bei anderen hoch geschätzt und bekannt für Qualität sein.",
-    example: "Die Universität hat international einen sehr guten Ruf.",
-    exampleTranslation:
-      "The university has a very good reputation internationally.",
-    thema: "Freizeit & Kultur",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["angesehen sein"],
     },
   },
   {
@@ -10697,6 +10405,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     family: "treffen",
     synonyms: {
       B1: ["passend", "genau"],
@@ -10717,6 +10426,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.72,
     synonyms: {
       B1: ["der Lehrbetrieb"],
     },
@@ -10735,6 +10445,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.41,
     synonyms: {
       B1: ["der Absolvent", "die Absolventin"],
     },
@@ -10751,6 +10462,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     family: "führen",
     synonyms: {
       B1: ["ausführen", "machen"],
@@ -10769,6 +10481,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.13,
     family: "überdenken",
     synonyms: {
       B1: ["etwas neu bedenken"],
@@ -10786,6 +10499,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     synonyms: {
       B1: ["der Flüchtling"],
     },
@@ -10803,6 +10517,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 27.9,
     family: "ermöglichen",
     synonyms: {
       B1: ["jdm. etwas möglich machen"],
@@ -10820,6 +10535,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     family: "nachhaltig",
     synonyms: {
       B1: ["dauerhaft"],
@@ -10840,6 +10556,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.5,
     synonyms: {
       B1: ["begrenzt", "beschränkt"],
     },
@@ -10857,6 +10574,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     synonyms: {
       B1: ["überfließen", "überschwemmt werden"],
     },
@@ -10873,6 +10591,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
     synonyms: {
       B1: ["unhandlich", "umständlich"],
     },
@@ -10890,6 +10609,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.96,
     family: "gehen",
     synonyms: {
       B1: ["etwas vermeiden"],
@@ -10907,6 +10627,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.7,
     synonyms: {
       B1: ["die Ermittlung", "die Prüfung"],
     },
@@ -10924,44 +10645,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.01,
     family: "auswirken",
     synonyms: {
       B1: ["die Folge", "die Wirkung"],
-    },
-  },
-  {
-    id: 7147,
-    word: "Auswirkungen haben auf",
-    translation: "to have an impact (on)",
-    definition: "Konsequenzen für etwas mit sich bringen.",
-    example: "Das neue Gesetz hat direkte Auswirkungen auf unsere Arbeit.",
-    exampleTranslation: "The new law has direct impacts on our work.",
-    thema: "Gesellschaft",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "auswirken",
-    synonyms: {
-      B1: ["Folgen haben für"],
-    },
-  },
-  {
-    id: 7148,
-    word: "jdn. unter Druck setzen",
-    translation: "to put someone under pressure",
-    definition:
-      "Jemanden drängen oder psychisch belasten, um etwas zu erreichen.",
-    example: "Lass dich von den Fristen nicht unter Druck setzen.",
-    exampleTranslation: "Don't let the deadlines put you under pressure.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "setzen",
-    synonyms: {
-      B1: ["jdn. bedrängen"],
     },
   },
   {
@@ -10976,25 +10663,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 38.0,
     synonyms: {
       B1: ["der Entwurf", "die Gestaltung"],
-    },
-  },
-  {
-    id: 7150,
-    word: "die Kosten überschlagen für",
-    translation: "to estimate the costs",
-    definition: "Die anfallenden Kosten grob überschlagen oder berechnen.",
-    example: "Der Handwerker wird die Kosten für die Reparatur überschlagen.",
-    exampleTranslation: "The craftsman will estimate the costs for the repair.",
-    thema: "Finanzen",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "Kosten",
-    synonyms: {
-      B1: ["die Kosten schätzen"],
     },
   },
   {
@@ -11011,6 +10682,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.05,
     synonyms: {
       B1: ["ergänzende Zeugnisse"],
     },
@@ -11029,6 +10701,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.0,
     synonyms: {
       B1: ["der Fokus", "der Hauptpunkt"],
     },
@@ -11046,6 +10719,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.32,
     synonyms: {
       B1: ["die vorlesungsfreie Zeit"],
     },
@@ -11064,6 +10738,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     family: "bergen",
   },
   {
@@ -11079,6 +10754,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.41,
     synonyms: {
       B1: ["beruflich/freiwillig arbeiten"],
     },
@@ -11095,6 +10771,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     synonyms: {
       B1: ["besser als der Durchschnitt - schlechter als der Durchschnitt"],
     },
@@ -11113,6 +10790,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.96,
     synonyms: {
       B1: ["der ÖPNV"],
     },
@@ -11130,6 +10808,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.6,
     synonyms: {
       B1: ["ökonomisch", "sparsam"],
     },
@@ -11147,6 +10826,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.07,
     synonyms: {
       B1: ["der Industriebetrieb"],
     },
@@ -11163,6 +10843,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.1,
     synonyms: {
       B1: ["der Gesichtspunkt", "die Sichtweise"],
     },
@@ -11180,24 +10861,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.37,
     synonyms: {
       B1: ["der Gewinn im Lotto"],
-    },
-  },
-  {
-    id: 7162,
-    word: "sich Gedanken machen über",
-    translation: "to think about, to worry about",
-    definition: "Über etwas nachdenken oder sich Sorgen machen.",
-    example: "Mach dir keine Gedanken, wir finden eine Lösung.",
-    exampleTranslation: "Don't worry, we will find a solution.",
-    thema: "Gefühle",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["sich Gedanken machen"],
     },
   },
   {
@@ -11214,6 +10880,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.11,
     synonyms: {
       B1: ["bevölkerungsbezogen"],
     },
@@ -11231,6 +10898,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.39,
     synonyms: {
       B1: ["ortsansässig", "heimisch"],
     },
@@ -11249,6 +10917,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     synonyms: {
       B1: ["die Einwanderung"],
     },
@@ -11266,6 +10935,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.87,
     synonyms: {
       B1: ["die Berufsakademie"],
     },
@@ -11283,27 +10953,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     synonyms: {
       B1: ["die Reisedauer"],
-    },
-  },
-  {
-    id: 7168,
-    word: "in Kauf nehmen",
-    translation: "to accept, to put up with",
-    definition: "Nachteile oder negative Folgen tolerieren.",
-    example:
-      "Für den besseren Job muss er einen längeren Arbeitsweg in Kauf nehmen.",
-    exampleTranslation:
-      "For the better job, he has to accept a longer commute.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "nehmen",
-    synonyms: {
-      B1: ["hinnehmen"],
     },
   },
   {
@@ -11319,6 +10971,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     synonyms: {
       B1: ["das Schwimmbad im Freien"],
     },
@@ -11336,6 +10989,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     synonyms: {
       B1: ["abwechslungsreich", "verschieden"],
       C1: ["facettenreich"],
@@ -11353,95 +11007,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.37,
     synonyms: {
       B1: ["das Freizeitprogramm"],
-    },
-  },
-  {
-    id: 7172,
-    word: "knapp sein/werden",
-    translation: "to be / become scarce",
-    definition: "Nicht mehr in ausreichendem Maße vorhanden sein.",
-    example: "Vor den Prüfungen wird die Zeit oft knapp.",
-    exampleTranslation: "Before the exams, time often becomes scarce.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "werden",
-    synonyms: {
-      B1: ["selten werden"],
-    },
-  },
-  {
-    id: 7173,
-    word: "die Kosten tragen für",
-    translation: "to bear the costs (for)",
-    definition: "Für die Bezahlung von Kosten aufkommen.",
-    example: "Der Arbeitgeber trägt die Kosten für die Weiterbildung.",
-    exampleTranslation:
-      "The employer bears the costs for the further training.",
-    thema: "Finanzen",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "Kosten",
-    synonyms: {
-      B1: ["die Kosten übernehmen"],
-    },
-  },
-  {
-    id: 7174,
-    word: "Einfluss nehmen auf",
-    translation: "to influence, to exert influence (on)",
-    definition: "Einen Effekt oder Einfluss auf etwas ausüben.",
-    example: "Das Wetter kann unsere Pläne negativ beeinflussen.",
-    exampleTranslation: "The weather can influence our plans negatively.",
-    thema: "Gesellschaft",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "nehmen",
-    synonyms: {
-      B1: ["beeinflussen"],
-    },
-  },
-  {
-    id: 7175,
-    word: "jmd. Hilfe leisten",
-    translation: "to render assistance to someone, to help someone",
-    definition: "Jemandem in einer Notlage helfen.",
-    example: "Ersthelfer müssen am Unfallort sofort Hilfe leisten.",
-    exampleTranslation:
-      "First responders must immediately render assistance at the accident scene.",
-    thema: "Sicherheit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "leisten",
-    synonyms: {
-      B1: ["jdm. helfen"],
-    },
-  },
-  {
-    id: 7176,
-    word: "etwas kostet Zeit und Kraft",
-    translation: "something takes time and effort",
-    definition: "Etwas erfordert viel Aufwand und Energie.",
-    example: "Das Renovieren der Wohnung kostet viel Zeit und Kraft.",
-    exampleTranslation:
-      "Renovating the apartment takes a lot of time and effort.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["etwas dauert und strengt an"],
     },
   },
   {
@@ -11457,26 +11025,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.3,
     synonyms: {
       B1: ["jdm. helfen", "jdn. fördern"],
-    },
-  },
-  {
-    id: 7178,
-    word: "ein Gespräch führen",
-    translation: "to conduct a conversation, to have a talk",
-    definition: "Sich mit jemandem unterhalten.",
-    example: "Ich muss heute noch ein wichtiges Gespräch mit dem Chef führen.",
-    exampleTranslation:
-      "I still have to conduct an important conversation with the boss today.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "führen",
-    synonyms: {
-      B1: ["sich unterhalten"],
     },
   },
   {
@@ -11494,6 +11045,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     synonyms: {
       B1: ["die Hochschulgebühren"],
     },
@@ -11512,6 +11064,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     family: "arbeiten",
     synonyms: {
       B1: ["der Stellenmarkt"],
@@ -11531,6 +11084,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.94,
     synonyms: {
       B1: ["das Studium mit Praxisphasen"],
     },
@@ -11549,6 +11103,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.17,
     synonyms: {
       B1: ["die Lehrzeit"],
     },
@@ -11566,6 +11121,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.5,
     synonyms: {
       B1: ["mit Hilfe von", "durch"],
     },
@@ -11582,6 +11138,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 47.9,
     synonyms: {
       B1: ["sicher (von)"],
     },
@@ -11598,6 +11155,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.59,
     synonyms: {
       B1: ["die Dauer", "die Frist"],
     },
@@ -11616,6 +11174,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.97,
     family: "ertragen",
     synonyms: {
       B1: ["die Dauer des Vertrags"],
@@ -11633,6 +11192,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.07,
     family: "ertragen",
     synonyms: {
       B1: ["der Start des Vertrags"],
@@ -11650,6 +11210,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 145,
     synonyms: {
       B1: ["in - außerhalb"],
     },
@@ -11666,6 +11227,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.13,
     family: "vergüten",
     synonyms: {
       B1: ["die Bezahlung", "die Entlohnung"],
@@ -11673,7 +11235,7 @@ export const B2_Vocabulary = [
   },
   {
     id: 7190,
-    word: "betrüglich",
+    word: "betrügerisch",
     translation: "fraudulent",
     definition: "Auf Betrug beruhend oder betrügerisch.",
     example: "Die Transaktion wurde als betrügerisch eingestuft.",
@@ -11683,6 +11245,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     synonyms: {
       B1: ["täuschend"],
       C1: ["arglistig"],
@@ -11702,6 +11265,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     family: "verpflichten",
     synonyms: {
       B1: ["sich binden"],
@@ -11721,6 +11285,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     synonyms: {
       B1: ["der Austritt", "der Abschied"],
     },
@@ -11737,6 +11302,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
     synonyms: {
       B1: ["die Hygiene", "die Körperhygiene"],
     },
@@ -11754,6 +11320,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.29,
     synonyms: {
       B1: ["wasserdicht", "regenfest"],
     },
@@ -11770,6 +11337,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.66,
     synonyms: {
       B1: ["rätselhaft"],
       C1: ["mysteriös"],
@@ -11789,6 +11357,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     synonyms: {
       B1: ["sehr bekannt"],
     },
@@ -11805,6 +11374,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
     synonyms: {
       B1: ["die Überreste"],
     },
@@ -11821,6 +11391,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.19,
     synonyms: {
       B1: ["dem Alter nach"],
     },
@@ -11838,6 +11409,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.5,
     synonyms: {
       B1: ["die Beschränkung", "die Grenze"],
     },
@@ -11855,6 +11427,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.1,
     family: "richten",
     synonyms: {
       B1: ["sich wenden an"],
@@ -11873,6 +11446,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.76,
     synonyms: {
       B1: ["die Übergangslösung"],
     },
@@ -11889,6 +11463,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.5,
     family: "das Motiv",
     synonyms: {
       B1: ["der Anlass", "das Thema"],
@@ -11906,6 +11481,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     synonyms: {
       B1: ["kostbar - nutzlos"],
     },
@@ -11924,6 +11500,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     synonyms: {
       B1: ["die Magen-Darm-Erkrankung"],
     },
@@ -11943,6 +11520,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
     synonyms: {
       B1: ["die Krebserkrankung"],
     },
@@ -11960,6 +11538,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.29,
     synonyms: {
       B1: ["das Medikament", "das Heilmittel"],
     },
@@ -11978,6 +11557,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     synonyms: {
       B1: ["die Tablette", "die Hülle"],
     },
@@ -11995,6 +11575,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.78,
     synonyms: {
       B1: ["das Medikament gegen Bakterien"],
     },
@@ -12011,6 +11592,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
     synonyms: {
       B1: ["der Heilpraktiker", "die Heilpraktikerin"],
     },
@@ -12027,6 +11609,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.07,
     synonyms: {
       B1: ["der Sprachtherapeut", "die Sprachtherapeutin"],
     },
@@ -12043,6 +11626,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.55,
     synonyms: {
       B1: ["der Knochenarzt", "die Knochenärztin"],
     },
@@ -12060,6 +11644,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.1,
     synonyms: {
       B1: ["die Befundung", "die Feststellung"],
     },
@@ -12078,6 +11663,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.72,
     synonyms: {
       B1: ["jdm. helfen"],
     },
@@ -12095,6 +11681,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.42,
     family: "anleiten",
     synonyms: {
       B1: ["anweisen", "unterrichten"],
@@ -12112,6 +11699,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     synonyms: {
       B1: ["jdm. etwas verordnen"],
     },
@@ -12128,6 +11716,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.41,
     synonyms: {
       B1: ["die Krankengymnastik"],
     },
@@ -12144,6 +11733,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.45,
     synonyms: {
       B1: ["übertragbar"],
       C1: ["infektiös"],
@@ -12164,6 +11754,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
     family: "erkennen",
     synonyms: {
       B1: ["die Vorsorgeuntersuchung"],
@@ -12184,6 +11775,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.12,
     synonyms: {
       B1: ["die Vorsorgeuntersuchung"],
     },
@@ -12201,6 +11793,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.28,
     synonyms: {
       B1: ["der Impfausweis"],
     },
@@ -12218,6 +11811,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.37,
     synonyms: {
       B1: ["die Prävention"],
     },
@@ -12235,6 +11829,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.78,
     synonyms: {
       B1: ["die Überzeichnung"],
     },
@@ -12252,6 +11847,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.71,
     synonyms: {
       B1: ["die Balance"],
       C1: ["die Ausgewogenheit"],
@@ -12269,6 +11865,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 63.1,
     synonyms: {
       B1: ["die Grundlage"],
     },
@@ -12286,6 +11883,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     synonyms: {
       B1: ["dringend", "plötzlich"],
     },
@@ -12304,6 +11902,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.48,
     synonyms: {
       B1: ["ohne Übernachtung"],
     },
@@ -12322,6 +11921,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.0,
     synonyms: {
       B1: ["mit Übernachtung"],
     },
@@ -12339,6 +11939,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     synonyms: {
       B1: ["die Pneumonie"],
     },
@@ -12357,6 +11958,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.01,
     family: "richten",
     synonyms: {
       B1: ["der Betreuungsbericht"],
@@ -12376,6 +11978,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     synonyms: {
       B1: ["das Sterbehaus"],
     },
@@ -12393,6 +11996,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.8,
     synonyms: {
       B1: ["abhängig sein von"],
     },
@@ -12411,6 +12015,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.04,
     family: "verpflichten",
     synonyms: {
       B1: ["vorgeschrieben", "Pflicht"],
@@ -12428,6 +12033,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.05,
     synonyms: {
       B1: ["vorhaben", "planen"],
     },
@@ -12444,6 +12050,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     synonyms: {
       B1: ["fürchten", "Angst haben"],
     },
@@ -12460,6 +12067,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     synonyms: {
       B1: ["bereuen", "leidtun"],
     },
@@ -12477,26 +12085,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.94,
     synonyms: {
       B1: ["herzlich", "zärtlich"],
-    },
-  },
-  {
-    id: 7237,
-    word: "Wert legen auf",
-    translation: "to place value on, to attach importance to",
-    definition: "Wichtig finden, dass etwas Bestimmtes erfüllt wird.",
-    example: "Unser Hotel legt großen Wert auf Sauberkeit und Komfort.",
-    exampleTranslation:
-      "Our hotel places great value on cleanliness and comfort.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "legen",
-    synonyms: {
-      B1: ["wichtig finden"],
     },
   },
   {
@@ -12512,6 +12103,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.24,
     synonyms: {
       B1: ["der Blutkreislauf"],
     },
@@ -12529,6 +12121,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     synonyms: {
       B1: ["der Druck des Blutes"],
     },
@@ -12545,6 +12138,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.51,
     synonyms: {
       B1: ["der Herzschlag"],
     },
@@ -12561,6 +12155,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.37,
     synonyms: {
       B1: ["der Bestand", "das Lager"],
     },
@@ -12579,27 +12174,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.71,
     synonyms: {
       B1: ["der Pfleger", "die Pflegerin"],
-    },
-  },
-  {
-    id: 7243,
-    word: "etwas in den Griff bekommen",
-    translation: "to get a grip on something, to get under control",
-    definition: "Ein Problem erfolgreich lösen oder beherrschen.",
-    example:
-      "Wir hoffen, die technischen Probleme bald in den Griff zu bekommen.",
-    exampleTranslation:
-      "We hope to get the technical problems under control soon.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "kommen",
-    synonyms: {
-      B1: ["etwas bewältigen"],
     },
   },
   {
@@ -12616,6 +12193,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 30.9,
     family: "die Fakten",
     synonyms: {
       B1: ["die Tatsachen", "die Daten"],
@@ -12634,6 +12212,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.92,
     synonyms: {
       B1: ["persönlich + sachlich"],
     },
@@ -12651,6 +12230,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.6,
     family: "einschätzen",
     synonyms: {
       B1: ["die Bewertung", "die Beurteilung"],
@@ -12669,6 +12249,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     family: "jemanden",
     synonyms: {
       B1: ["jdn. zu Hause erreichen"],
@@ -12687,6 +12268,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     synonyms: {
       B1: ["das Schwindelgefühl"],
     },
@@ -12704,6 +12286,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.37,
     family: "jemanden",
     synonyms: {
       B1: ["jdn. informieren"],
@@ -12721,6 +12304,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.75,
     family: "treffen",
     synonyms: {
       B1: ["ankommen"],
@@ -12738,6 +12322,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.13,
     family: "jemanden",
     synonyms: {
       B1: ["jdn. anspornen"],
@@ -12757,6 +12342,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.6,
     synonyms: {
       B1: ["durcheinander", "verunsichert"],
     },
@@ -12773,6 +12359,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.94,
     synonyms: {
       B1: ["die Deutlichkeit"],
     },
@@ -12790,6 +12377,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.15,
     synonyms: {
       B1: ["das Guthaben"],
     },
@@ -12808,6 +12396,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     synonyms: {
       B1: ["der Kredit"],
     },
@@ -12825,6 +12414,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.2,
     synonyms: {
       B1: ["auf lange Sicht"],
     },
@@ -12841,6 +12431,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.71,
     family: "stellen",
     synonyms: {
       B1: ["die Erkenntnis", "die Aussage"],
@@ -12858,6 +12449,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.37,
     synonyms: {
       B1: ["unterdrücken"],
     },
@@ -12875,6 +12467,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     synonyms: {
       B1: ["die Missgunst", "die Eifersucht"],
     },
@@ -12892,6 +12485,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.5,
     family: "begegnen",
     synonyms: {
       B1: ["jdn. treffen"],
@@ -12909,6 +12503,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.51,
     synonyms: {
       B1: ["notwendigerweise", "unvermeidlich"],
     },
@@ -12927,6 +12522,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.8,
     family: "die Belastung",
     synonyms: {
       B1: ["die Last", "der Druck"],
@@ -12944,6 +12540,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 42.7,
     synonyms: {
       B1: ["der Grundsatz"],
     },
@@ -12960,6 +12557,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     family: "beschleunigen",
     synonyms: {
       B1: ["die Beschleunigung", "die Zunahme"],
@@ -12978,6 +12576,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.52,
     synonyms: {
       B1: ["die Verlangsamung"],
     },
@@ -12996,6 +12595,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 34.7,
     family: "stellen",
     synonyms: {
       B1: ["die Haltung", "die Meinung"],
@@ -13013,6 +12613,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.8,
     synonyms: {
       B1: ["überflüssig"],
     },
@@ -13032,6 +12633,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     synonyms: {
       B1: ["die Diskussionsrunde"],
     },
@@ -13050,6 +12652,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.6,
     synonyms: {
       B1: ["das Gleichgewicht zwischen Arbeit und Freizeit"],
     },
@@ -13067,6 +12670,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
     synonyms: {
       B1: ["grundsätzlich", "wesentlich"],
     },
@@ -13085,24 +12689,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 35.5,
     synonyms: {
       B1: ["der Umsturz", "die Umwälzung"],
-    },
-  },
-  {
-    id: 7272,
-    word: "zum Ausgleich",
-    translation: "to compensate, as a balance",
-    definition: "Als Ausgleich für eine Belastung oder Anstrengung.",
-    example: "Als Ausgleich zum Bürojob mache ich viel Sport.",
-    exampleTranslation: "As a balance to the office job, I do a lot of sports.",
-    thema: "Gesundheit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["als Ausgleich"],
     },
   },
   {
@@ -13118,6 +12707,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.6,
     synonyms: {
       B1: ["etwas ansehen als"],
     },
@@ -13134,26 +12724,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
     synonyms: {
       B1: ["dauerhaft", "ständig"],
-    },
-  },
-  {
-    id: 7275,
-    word: "sich eine Existenz aufbauen",
-    translation: "to build a livelihood",
-    definition: "Sich eine eigene wirtschaftliche Lebensgrundlage schaffen.",
-    example:
-      "Nach dem Studium wollte er sich in der Großstadt eine Existenz aufbauen.",
-    exampleTranslation:
-      "After graduation he wanted to build a livelihood in the big city.",
-    thema: "Wirtschaft",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["sich ein Leben aufbauen"],
     },
   },
   {
@@ -13168,6 +12741,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.66,
     synonyms: {
       B1: ["mild + pikant"],
     },
@@ -13185,6 +12759,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.45,
     synonyms: {
       B1: ["der 25. Hochzeitstag"],
     },
@@ -13201,6 +12776,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.26,
     synonyms: {
       B1: ["würzig"],
     },
@@ -13217,6 +12793,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.79,
     synonyms: {
       B1: ["die Gründlichkeit", "die Genauigkeit"],
     },
@@ -13235,6 +12812,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.98,
     synonyms: {
       B1: ["der Allergiker", "die Allergikerin"],
     },
@@ -13252,6 +12830,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.0,
     synonyms: {
       B1: ["der Fan", "der Genießer"],
     },
@@ -13268,6 +12847,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.66,
     synonyms: {
       B1: ["erstrangig", "hervorragend"],
     },
@@ -13284,6 +12864,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.41,
     synonyms: {
       B1: ["der Bestandteil"],
     },
@@ -13301,6 +12882,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     family: "der Umfang",
     synonyms: {
       B1: ["ausführlich", "reichhaltig"],
@@ -13319,6 +12901,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.8,
     synonyms: {
       B1: ["das Vergnügen", "der Konsum"],
     },
@@ -13336,6 +12919,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     synonyms: {
       B1: ["modern", "aktuell"],
     },
@@ -13352,6 +12936,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.45,
     synonyms: {
       B1: ["kross"],
     },
@@ -13368,6 +12953,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.46,
     synonyms: {
       B1: ["sahnig"],
     },
@@ -13384,6 +12970,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.66,
     synonyms: {
       B1: ["ausgiebig", "umfangreich"],
     },
@@ -13400,6 +12987,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     synonyms: {
       B1: ["erprobt", "erfolgreich"],
     },
@@ -13416,6 +13004,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     synonyms: {
       B1: ["aromatisch", "pikant"],
     },
@@ -13432,6 +13021,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     synonyms: {
       B1: ["die Atmosphäre", "die Stimmung"],
     },
@@ -13448,6 +13038,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     synonyms: {
       B1: ["der Essraum"],
     },
@@ -13464,6 +13055,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.5,
     family: "bewerten",
     synonyms: {
       B1: ["beurteilen", "einschätzen"],
@@ -13483,6 +13075,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
     family: "bewerten",
     synonyms: {
       B1: ["die Beurteilung", "die Einschätzung"],
@@ -13501,6 +13094,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.26,
     synonyms: {
       B1: ["der Vorteil"],
     },
@@ -13517,6 +13111,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.41,
     synonyms: {
       B1: ["duftend", "würzig"],
     },
@@ -13535,6 +13130,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     synonyms: {
       B1: ["sich etwas leisten"],
     },
@@ -13553,6 +13149,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     synonyms: {
       B1: ["vertrauen auf"],
     },
@@ -13569,6 +13166,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     synonyms: {
       B1: ["die Bratpfanne"],
     },
@@ -13586,6 +13184,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.52,
     synonyms: {
       B1: ["das Blech"],
     },
@@ -13603,6 +13202,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     synonyms: {
       B1: ["der Durchschlag", "das Seiher"],
     },
@@ -13621,6 +13221,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     synonyms: {
       B1: ["der Pfefferstreuer"],
     },
@@ -13637,6 +13238,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     synonyms: {
       B1: ["der Salzspender"],
     },
@@ -13655,6 +13257,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.04,
     synonyms: {
       B1: ["die Knoblauchquetsche"],
     },
@@ -13672,6 +13275,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     synonyms: {
       B1: ["der Rührer", "der Küchenmixer"],
     },
@@ -13689,6 +13293,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.22,
     synonyms: {
       B1: ["wiegen", "abmessen"],
     },
@@ -13706,6 +13311,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.37,
     synonyms: {
       B1: ["reiben"],
     },
@@ -13724,6 +13330,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     synonyms: {
       B1: ["umrühren", "mixen"],
     },
@@ -13740,6 +13347,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.66,
     synonyms: {
       B1: ["die Kochschürze"],
     },
@@ -13757,6 +13365,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.5,
     family: "vermitteln",
     synonyms: {
       B1: ["weitergeben", "übermitteln"],
@@ -13776,6 +13385,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.11,
     family: "ausdenken",
     synonyms: {
       B1: ["planen", "vorplanen"],
@@ -13793,6 +13403,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.48,
     synonyms: {
       B1: ["pflichtbewusst", "gewissenhaft"],
     },
@@ -13810,6 +13421,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.85,
     synonyms: {
       B1: ["selbstständig", "unabhängig"],
     },
@@ -13828,6 +13440,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.02,
     synonyms: {
       B1: ["kundenfreundlich"],
     },
@@ -13845,6 +13458,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.1,
     synonyms: {
       B1: ["eifrig"],
     },
@@ -13863,6 +13477,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.0,
     synonyms: {
       B1: ["widerstandsfähig", "robust"],
     },
@@ -13881,6 +13496,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
     synonyms: {
       B1: ["das Geschick", "die Fingerfertigkeit"],
     },
@@ -13897,6 +13513,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.47,
     family: "durchsetzen",
     synonyms: {
       B1: ["die Durchsetzungskraft"],
@@ -13914,6 +13531,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.57,
     synonyms: {
       B1: ["die Komplettheit"],
     },
@@ -13930,6 +13548,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     family: "der Verbrauch",
     synonyms: {
       B1: ["der Verzehr", "der Verschleiß"],
@@ -13947,47 +13566,14 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 27.2,
     synonyms: {
       B1: ["verantwortlich sein für"],
     },
   },
   {
-    id: 7323,
-    word: "Ruhe bewahren",
-    translation: "to keep calm",
-    definition: "Auch in stressigen Situationen ruhig bleiben.",
-    example: "Auch bei einem Notfall ist es wichtig, Ruhe zu bewahren.",
-    exampleTranslation: "Even in an emergency, it is important to keep calm.",
-    thema: "Sicherheit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "bewahren",
-    synonyms: {
-      B1: ["ruhig bleiben", "gelassen bleiben"],
-    },
-  },
-  {
-    id: 7324,
-    word: "einen Beruf ausüben",
-    translation: "to practice a profession, to work as",
-    definition: "Beruflich tätig sein in einem bestimmten Beruf.",
-    example: "Sie übt ihren Beruf als Ärztin mit großer Leidenschaft aus.",
-    exampleTranslation:
-      "She practices her profession as a doctor with great passion.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["einen Beruf haben", "arbeiten"],
-    },
-  },
-  {
     id: 7325,
-    word: "aussigekräftig",
+    word: "aussagekräftig",
     translation: "expressive, persuasive",
     definition:
       "Überzeugend und aussagekräftig (Hinweis auf Kursbuchschreibweise: aussagekräftig).",
@@ -13998,6 +13584,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     synonyms: {
       B1: ["aussagekräftig"],
     },
@@ -14016,6 +13603,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.6,
     synonyms: {
       B1: ["seitdem"],
     },
@@ -14034,6 +13622,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.24,
     synonyms: {
       B1: ["offen", "interessiert"],
     },
@@ -14051,25 +13640,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     synonyms: {
       B1: ["schlecht werden", "verfaulen"],
-    },
-  },
-  {
-    id: 7329,
-    word: "vorrätig sein",
-    translation: "to be in stock, to be available",
-    definition: "Als Vorrat vorhanden und lieferbar sein.",
-    example: "Das Ersatzteil ist im Moment leider nicht vorrätig.",
-    exampleTranslation:
-      "The spare part is unfortunately not in stock at the moment.",
-    thema: "Wirtschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["auf Lager sein", "verfügbar sein"],
     },
   },
   {
@@ -14084,6 +13657,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     synonyms: {
       B1: ["annehmbar", "vertretbar"],
     },
@@ -14102,6 +13676,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     family: "erscheinen",
     synonyms: {
       B1: ["der Lieferbeleg"],
@@ -14119,6 +13694,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.02,
     synonyms: {
       B1: ["notieren", "aufschreiben"],
     },
@@ -14136,26 +13712,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 39.8,
     synonyms: {
       B1: ["anstelle", "dafür"],
-    },
-  },
-  {
-    id: 7334,
-    word: "auf den Markt kommen",
-    translation: "to come onto the market, to be launched",
-    definition: "Erstmals zum Verkauf angeboten werden.",
-    example: "Das neue Smartphone wird im Herbst auf den Markt kommen.",
-    exampleTranslation:
-      "The new smartphone will come onto the market in autumn.",
-    thema: "Wirtschaft",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "kommen",
-    synonyms: {
-      B1: ["neu erscheinen"],
     },
   },
   {
@@ -14172,6 +13731,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.69,
     synonyms: {
       B1: ["die Lieferfrist"],
     },
@@ -14188,6 +13748,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.59,
     synonyms: {
       B1: ["der Verkaufsleiter", "die Verkaufsleiterin"],
     },
@@ -14204,6 +13765,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.5,
     synonyms: {
       B1: ["der Verhandler", "die Verhandlerin"],
     },
@@ -14220,6 +13782,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     synonyms: {
       B1: ["entgehen", "umgehen"],
     },
@@ -14238,6 +13801,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
     family: "selbstbewusst",
     synonyms: {
       B1: ["das Selbstvertrauen"],
@@ -14257,6 +13821,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     family: "leisten",
     synonyms: {
       B1: ["der Service", "die Leistung"],
@@ -14276,6 +13841,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.2,
     synonyms: {
       B1: ["wachsen", "ausdehnen"],
     },
@@ -14293,6 +13859,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.65,
     synonyms: {
       B1: ["weltweit + vor Ort"],
     },
@@ -14311,6 +13878,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.44,
     family: "orientieren",
     synonyms: {
       B1: ["die Kundenfreundlichkeit"],
@@ -14331,6 +13899,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     synonyms: {
       B1: ["die Marktchance"],
     },
@@ -14348,6 +13917,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     family: "nachhaltig",
     synonyms: {
       B1: ["die Zukunftsfähigkeit"],
@@ -14366,6 +13936,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.43,
     synonyms: {
       B1: ["im Netz + nicht im Netz"],
     },
@@ -14383,6 +13954,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     synonyms: {
       B1: ["die Umweltnorm"],
     },
@@ -14400,6 +13972,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
     synonyms: {
       B1: ["das Zahlungsmittel"],
     },
@@ -14419,26 +13992,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.7,
     synonyms: {
       B1: ["die Kundschaft"],
-    },
-  },
-  {
-    id: 7350,
-    word: "gut ankommen",
-    translation: "to go down well, to be well received",
-    definition: "Positive Resonanz bei anderen finden.",
-    example: "Die Präsentation ist beim Publikum sehr gut angekommen.",
-    exampleTranslation:
-      "The presentation was very well received by the audience.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "ankommen",
-    synonyms: {
-      B1: ["Erfolg haben"],
     },
   },
   {
@@ -14454,6 +14010,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     synonyms: {
       B1: ["der Devisenkurs"],
     },
@@ -14472,6 +14029,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
     synonyms: {
       B1: ["der Internetauftritt"],
     },
@@ -14488,6 +14046,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.5,
     family: "jemanden",
     synonyms: {
       B1: ["würdigen", "achten"],
@@ -14505,25 +14064,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     synonyms: {
       B1: ["allgemein", "weltweit"],
-    },
-  },
-  {
-    id: 7355,
-    word: "ohne ... dass",
-    translation: "without ... that",
-    definition:
-      "Konjunktion zur Beschreibung einer Begleiterschaft ohne ein Ereignis.",
-    example: "Er ging, ohne dass sich jemand verabschiedete.",
-    exampleTranslation: "He left without anyone saying goodbye.",
-    thema: "Grammatik",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["ohne dass"],
     },
   },
   {
@@ -14540,6 +14083,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.34,
     synonyms: {
       B1: ["möglich", "denkbar"],
     },
@@ -14557,6 +14101,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.37,
     family: "ausgleichen",
     synonyms: {
       B1: ["etwas wettmachen"],
@@ -14575,6 +14120,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     synonyms: {
       B1: ["optisch", "sichtbar"],
     },
@@ -14593,6 +14139,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 26.3,
     synonyms: {
       B1: ["die Wirkung", "die Folge"],
     },
@@ -14611,6 +14158,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.55,
     synonyms: {
       B1: ["offen"],
     },
@@ -14629,6 +14177,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.13,
     synonyms: {
       B1: ["reizen", "herausfordern"],
     },
@@ -14645,6 +14194,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.94,
     synonyms: {
       B1: ["die Bewegung", "das Zeichen"],
     },
@@ -14661,24 +14211,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
     synonyms: {
       B1: ["die Kränkung", "die Beschimpfung"],
-    },
-  },
-  {
-    id: 7364,
-    word: "ohne zu ...",
-    translation: "without ...ing",
-    definition: "Präpositionale Angabe zur Unterlassung einer Handlung.",
-    example: "Er ging aus dem Raum, ohne ein Wort zu sagen.",
-    exampleTranslation: "He left the room without saying a word.",
-    thema: "Grammatik",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["ohne zu"],
     },
   },
   {
@@ -14695,6 +14230,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.34,
     synonyms: {
       B1: ["senkrecht + waagerecht"],
     },
@@ -14711,6 +14247,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.76,
     synonyms: {
       B1: ["sich orientieren"],
     },
@@ -14728,6 +14265,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.93,
     synonyms: {
       B1: ["aktivieren", "öffnen"],
     },
@@ -14745,28 +14283,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     family: "finden",
     synonyms: {
       B1: ["etwas herausbekommen", "etwas ermitteln"],
-    },
-  },
-  {
-    id: 7369,
-    word: "Stellung beziehen",
-    translation: "to take a stand, to take a position",
-    definition: "Seine Meinung zu einem Thema öffentlich äußern.",
-    example:
-      "In dieser wichtigen Frage muss jeder Mitarbeiter Stellung beziehen.",
-    exampleTranslation:
-      "In this important matter every employee must take a stand.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "beziehen",
-    synonyms: {
-      B1: ["Position beziehen"],
     },
   },
   {
@@ -14782,6 +14302,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.38,
     family: "jemanden",
     synonyms: {
       B1: ["jdn. in eine Rolle zwingen"],
@@ -14799,6 +14320,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
     synonyms: {
       B1: ["einlenken", "weichen"],
     },
@@ -14815,6 +14337,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 60.3,
     family: "bewusst",
     synonyms: {
       B1: ["absichtlich", "gezielt"],
@@ -14833,6 +14356,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     family: "berücksichtigen",
     synonyms: {
       B1: ["beachten", "einbeziehen"],
@@ -14852,6 +14376,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.39,
     family: "die Anpassung",
     synonyms: {
       B1: ["flexibel", "wandelbar"],
@@ -14870,6 +14395,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     family: "setzen",
     synonyms: {
       B1: ["etwas verwirklichen"],
@@ -14889,6 +14415,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.48,
     synonyms: {
       B1: ["der Verbraucher", "die Verbraucherin"],
     },
@@ -14907,6 +14434,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.12,
     synonyms: {
       B1: ["die Wachstumsrate"],
     },
@@ -14923,6 +14451,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     synonyms: {
       B1: ["das Teil", "das Element"],
     },
@@ -14940,6 +14469,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     synonyms: {
       B1: ["die Liste der Wünsche"],
     },
@@ -14957,6 +14487,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.76,
     synonyms: {
       B1: ["verkaufen", "vermarkten"],
     },
@@ -14973,27 +14504,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.8,
     synonyms: {
       B1: ["der Finanzplan"],
-    },
-  },
-  {
-    id: 7382,
-    word: "einen Ablauf darstellen",
-    translation: "to depict a process, to illustrate a procedure",
-    definition:
-      "Den genauen Verlauf eines Prozesses grafisch oder sprachlich zeigen.",
-    example:
-      "In der Grafik wird der Produktionsablauf Schritt für Schritt dargestellt.",
-    exampleTranslation:
-      "The production process is illustrated step by step in the graphic.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["einen Ablauf zeigen"],
     },
   },
   {
@@ -15010,6 +14523,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 50.1,
     family: "die Grundlage",
     synonyms: {
       B1: ["die Basis", "das Fundament"],
@@ -15028,6 +14542,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     family: "legen",
     synonyms: {
       B1: ["etwas bestimmen", "etwas vereinbaren"],
@@ -15046,6 +14561,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     family: "kommen",
     synonyms: {
       B1: ["bemerken", "erläutern"],
@@ -15066,6 +14582,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     family: "arbeiten",
     synonyms: {
       B1: ["verbessern", "umarbeiten"],
@@ -15086,6 +14603,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     family: "arbeiten",
     synonyms: {
       B1: ["die Umarbeitung", "die Neufassung"],
@@ -15107,6 +14625,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.21,
     synonyms: {
       B1: ["die Bedienbarkeit"],
       C1: ["die Usability"],
@@ -15125,6 +14644,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.07,
     synonyms: {
       B1: ["die Verständlichkeit"],
     },
@@ -15142,6 +14662,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
     synonyms: {
       B1: ["einen Fehler beheben", "einen Fehler korrigieren"],
     },
@@ -15158,26 +14679,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.11,
     family: "die Phase",
     synonyms: {
       B1: ["die Testphase"],
-    },
-  },
-  {
-    id: 7392,
-    word: "einen Termin halten",
-    translation: "to keep an appointment, to meet a deadline",
-    definition: "Pünktlich zu einem vereinbarten Termin fertig sein.",
-    example: "Dank guter Organisation konnten wir den Termin exakt halten.",
-    exampleTranslation:
-      "Thanks to good organization we were able to meet the deadline exactly.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["einen Termin einhalten"],
     },
   },
   {
@@ -15192,28 +14697,11 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     family: "jemanden",
     synonyms: {
       B1: ["jdn. bitten", "jdn. anhalten"],
       C1: ["jdn. ermahnen"],
-    },
-  },
-  {
-    id: 7394,
-    word: "online gehen",
-    translation: "to go online",
-    definition:
-      "Eine Verbindung zum Internet herstellen oder veröffentlicht werden.",
-    example: "Unsere neue Website wird am Freitag online gehen.",
-    exampleTranslation: "Our new website will go online on Friday.",
-    thema: "Medien",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "gehen",
-    synonyms: {
-      B1: ["ins Internet gehen"],
     },
   },
   {
@@ -15229,6 +14717,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     synonyms: {
       B1: ["die Folge", "die Auswirkung"],
     },
@@ -15246,6 +14735,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 30.9,
     synonyms: {
       B1: ["das Ausmaß", "die Größe"],
     },
@@ -15264,6 +14754,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.5,
     synonyms: {
       B1: ["der volle Betrag"],
     },
@@ -15281,25 +14772,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.5,
     synonyms: {
       B1: ["der Abschlag", "die Verminderung"],
-    },
-  },
-  {
-    id: 7399,
-    word: "im Laufe des Tages",
-    translation: "during the course of the day",
-    definition: "Im Verlaufe des heutigen Tages.",
-    example: "Das Paket wird voraussichtlich im Laufe des Tages zugestellt.",
-    exampleTranslation:
-      "The package is expected to be delivered during the course of the day.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["im Verlauf des Tages"],
     },
   },
   {
@@ -15314,6 +14789,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     synonyms: {
       B1: ["beruhen auf", "sich stützen auf"],
       C1: ["fußen auf"],
@@ -15332,6 +14808,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.32,
     synonyms: {
       B1: ["die Gemeinsamkeit"],
     },
@@ -15350,6 +14827,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
     synonyms: {
       B1: ["der Wunsch", "der Bedarf"],
       C1: ["das Verlangen"],
@@ -15368,6 +14846,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.01,
     family: "greifen",
     synonyms: {
       B1: ["zusammenspielen", "ineinanderpassen"],
@@ -15387,6 +14866,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     family: "der Verbrauch",
     synonyms: {
       B1: ["der Stromverbrauch"],
@@ -15404,6 +14884,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     synonyms: {
       B1: ["die Lebensdauer", "die Dauerhaftigkeit"],
     },
@@ -15422,6 +14903,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
     synonyms: {
       B1: ["die Regelung", "die Lenkung"],
     },
@@ -15440,6 +14922,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     synonyms: {
       B1: ["der Schutz persönlicher Daten"],
     },
@@ -15458,6 +14941,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.5,
     family: "stellen",
     synonyms: {
       B1: ["die Chancengleichheit"],
@@ -15478,6 +14962,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
     family: "arbeiten",
     synonyms: {
       B1: ["die Arbeitssicherheit"],
@@ -15497,6 +14982,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.45,
     family: "ertragen",
     synonyms: {
       B1: ["der Lohnvertrag"],
@@ -15516,6 +15002,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.39,
     family: "vereinbaren",
     synonyms: {
       B1: ["die Betriebsabsprache"],
@@ -15534,6 +15021,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 70.8,
     synonyms: {
       B1: ["etwas bestimmen", "etwas festlegen"],
     },
@@ -15552,6 +15040,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.1,
     family: "vereinbaren",
     synonyms: {
       B1: ["die Absprache", "die Abmachung"],
@@ -15570,6 +15059,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.46,
     synonyms: {
       B1: ["der Nebenjob"],
     },
@@ -15588,6 +15078,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 21.4,
     family: "jemanden",
     synonyms: {
       B1: ["jdn. anstellen"],
@@ -15606,6 +15097,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     synonyms: {
       B1: ["normal", "gewöhnlich"],
       C1: ["ordnungsgemäß"],
@@ -15624,6 +15116,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     synonyms: {
       B1: ["etwas ordnen"],
     },
@@ -15642,6 +15135,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 38.2,
     synonyms: {
       B1: ["gebunden sein"],
     },
@@ -15658,45 +15152,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.16,
     family: "ertragen",
     synonyms: {
       B1: ["die Vertragslaufzeit"],
-    },
-  },
-  {
-    id: 7420,
-    word: "pünktlich erscheinen",
-    translation: "to appear on time, to arrive punctually",
-    definition: "Zur vereinbarten Zeit am Ort sein.",
-    example:
-      "Es wird erwartet, dass alle Mitarbeiter morgens pünktlich erscheinen.",
-    exampleTranslation:
-      "All employees are expected to arrive punctually in the morning.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "erscheinen",
-    synonyms: {
-      B1: ["rechtzeitig kommen"],
-    },
-  },
-  {
-    id: 7421,
-    word: "eine Lösung finden",
-    translation: "to find a solution",
-    definition: "Einen Weg zur Behebung eines Problems entdecken.",
-    example: "Wir müssen gemeinsam an einer Lösung für das Problem arbeiten.",
-    exampleTranslation: "We must work together on a solution to the problem.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "finden",
-    synonyms: {
-      B1: ["einen Ausweg finden"],
     },
   },
   {
@@ -15712,6 +15171,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.41,
     synonyms: {
       B1: ["die Mitarbeiterakte"],
     },
@@ -15731,6 +15191,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.12,
     synonyms: {
       B1: ["der innere Konflikt"],
     },
@@ -15750,27 +15211,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.59,
     synonyms: {
       B1: ["die Auftragssituation"],
-    },
-  },
-  {
-    id: 7425,
-    word: "etwas selbst bestimmen",
-    translation: "to determine something oneself, to decide for oneself",
-    definition: "Eigenständig über etwas entscheiden.",
-    example:
-      "Im Gleitzeitmodell kann man seine Arbeitszeiten zum Teil selbst bestimmen.",
-    exampleTranslation:
-      "In the flexitime model, you can partly determine your working hours yourself.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "bestimmen",
-    synonyms: {
-      B1: ["selbst entscheiden"],
     },
   },
   {
@@ -15785,6 +15228,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     synonyms: {
       B1: ["die Arbeitskleidung"],
     },
@@ -15801,6 +15245,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     synonyms: {
       B1: ["statt", "anstatt"],
     },
@@ -15818,6 +15263,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.9,
     synonyms: {
       B1: ["aus Anlass von", "wegen"],
     },
@@ -15835,6 +15281,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     synonyms: {
       B1: ["das Jungunternehmen"],
     },
@@ -15851,6 +15298,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.34,
     synonyms: {
       B1: ["vermieten", "überlassen"],
     },
@@ -15870,6 +15318,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.28,
     family: "versammeln",
     synonyms: {
       B1: ["die Mitarbeiterversammlung"],
@@ -15889,24 +15338,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.01,
     synonyms: {
       B1: ["sich ausruhen", "sich erholen"],
-    },
-  },
-  {
-    id: 7433,
-    word: "schwanger sein",
-    translation: "to be pregnant",
-    definition: "Ein Kind im Körper erwarten.",
-    example: "Sie ist im sechsten Monat schwanger.",
-    exampleTranslation: "She is six months pregnant.",
-    thema: "Gesundheit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["ein Baby erwarten"],
     },
   },
   {
@@ -15923,25 +15357,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     synonyms: {
       B1: ["das Geld während des Mutterschutzes"],
-    },
-  },
-  {
-    id: 7435,
-    word: "Zeitungen austragen",
-    translation: "to deliver newspapers",
-    definition: "Zeitungen an Haushalte verteilen.",
-    example: "Frühmorgens geht er los, um Zeitungen auszutragen.",
-    exampleTranslation:
-      "Early in the morning he sets off to deliver newspapers.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Zeitungen verteilen"],
     },
   },
   {
@@ -15958,6 +15376,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     family: "arbeiten",
     synonyms: {
       B1: ["die Arbeit von Kindern"],
@@ -15975,6 +15394,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.09,
     family: "arbeiten",
     synonyms: {
       B1: ["die schwere körperliche Arbeit"],
@@ -15995,6 +15415,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.66,
     synonyms: {
       B1: ["der Gesundheitsschutz am Arbeitsplatz"],
     },
@@ -16011,6 +15432,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     synonyms: {
       B1: ["zu viel", "übertrieben"],
       C1: ["exzessiv"],
@@ -16028,6 +15450,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     synonyms: {
       B1: ["scharf", "nervig"],
       C1: ["beißend"],
@@ -16047,6 +15470,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.35,
     synonyms: {
       B1: ["die Augenschutzbrille"],
     },
@@ -16066,6 +15490,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.1,
     synonyms: {
       B1: ["die Wegwerfhandschuhe"],
     },
@@ -16084,6 +15509,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.83,
     synonyms: {
       B1: ["keimfrei machen", "reinigen"],
     },
@@ -16100,6 +15526,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.43,
     synonyms: {
       B1: ["nicht leicht sein", "schwierig sein"],
     },
@@ -16116,6 +15543,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     synonyms: {
       B1: ["zeigen", "erklären"],
       C1: ["auslegen"],
@@ -16135,6 +15563,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     synonyms: {
       B1: ["starten"],
     },
@@ -16153,6 +15582,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
     family: "kommen",
     synonyms: {
       B1: ["sich verständigen", "sich austauschen"],
@@ -16170,6 +15600,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     synonyms: {
       B1: ["zurückkommen", "heimkehren"],
     },
@@ -16188,6 +15619,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.26,
     synonyms: {
       B1: ["sich lächerlich machen"],
     },
@@ -16204,6 +15636,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     synonyms: {
       B1: ["zuhören", "horchen"],
     },
@@ -16222,26 +15655,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     synonyms: {
       B1: ["zittern", "beben"],
-    },
-  },
-  {
-    id: 7452,
-    word: "auf sich selbst gestellt sein",
-    translation: "to be left to one's own devices",
-    definition: "Ohne fremde Hilfe auskommen müssen.",
-    example:
-      "Während der Reise war er auf sich selbst gestellt und musste alles allein regeln.",
-    exampleTranslation:
-      "During the trip he was left to his own devices and had to manage everything alone.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["allein klarkommen müssen"],
     },
   },
   {
@@ -16258,6 +15674,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.5,
     synonyms: {
       B1: ["rasch"],
     },
@@ -16274,6 +15691,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     family: "legen",
     synonyms: {
       B1: ["sich etwas anschaffen"],
@@ -16292,28 +15710,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.6,
     synonyms: {
       B1: ["misslingen"],
       C1: ["fehlschlagen"],
-    },
-  },
-  {
-    id: 7456,
-    word: "in Betrieb nehmen",
-    translation: "to put into operation, to start up",
-    definition: "Eine Anlage oder Maschine starten.",
-    example:
-      "Die neue Produktionsanlage wird nächste Woche offiziell in Betrieb genommen.",
-    exampleTranslation:
-      "The new production plant will be officially put into operation next week.",
-    thema: "Technik",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "nehmen",
-    synonyms: {
-      B1: ["starten", "in Gang setzen"],
     },
   },
   {
@@ -16329,6 +15729,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.0,
     synonyms: {
       B1: ["sich verteidigen"],
     },
@@ -16347,6 +15748,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     synonyms: {
       B1: ["verbunden"],
     },
@@ -16363,6 +15765,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.9,
     synonyms: {
       B1: ["sich auskennen mit"],
     },
@@ -16380,6 +15783,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 27.5,
     synonyms: {
       B1: ["herkommen aus", "kommen aus"],
     },
@@ -16398,25 +15802,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     synonyms: {
       B1: ["der Teilnehmer der Umfrage"],
-    },
-  },
-  {
-    id: 7462,
-    word: "an erster/letzter Stelle stehen",
-    translation: "to come first / last",
-    definition: "Die höchste oder niedrigste Priorität haben.",
-    example: "Die Sicherheit der Kunden steht bei uns an erster Stelle.",
-    exampleTranslation: "Customer safety comes first for us.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "stehen",
-    synonyms: {
-      B1: ["der Erste/Letzte sein"],
     },
   },
   {
@@ -16431,6 +15819,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     family: "nehmen",
     synonyms: {
       B1: ["sich etwas vornehmen"],
@@ -16450,6 +15839,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "durchhalten",
     synonyms: {
       B1: ["durchstehen", "aushalten"],
@@ -16468,6 +15858,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
     synonyms: {
       B1: ["sich beschweren", "beanstanden"],
     },
@@ -16485,134 +15876,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     synonyms: {
       B1: ["das Abholen"],
-    },
-  },
-  {
-    id: 7467,
-    word: "Bezug nehmen auf",
-    translation: "to refer to",
-    definition: "Sich in einer Mitteilung auf etwas Vorheriges beziehen.",
-    example: "Ich nehme Bezug auf unser Telefongespräch von gestern.",
-    exampleTranslation:
-      "I am referring to our telephone conversation of yesterday.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "nehmen",
-    synonyms: {
-      B1: ["sich beziehen auf"],
-    },
-  },
-  {
-    id: 7468,
-    word: "in Erfahrung bringen",
-    translation: "to find out, to ascertain",
-    definition: "Durch Nachfragen oder Recherche herausfinden.",
-    example:
-      "Könnten Sie bitte in Erfahrung bringen, wann die Lieferung eintrifft?",
-    exampleTranslation: "Could you please find out when the delivery arrives?",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "bringen",
-    synonyms: {
-      B1: ["herausfinden"],
-    },
-  },
-  {
-    id: 7469,
-    word: "in Anspruch nehmen",
-    translation: "to make use of, to claim",
-    definition: "Etwas nutzen oder beanspruchen.",
-    example: "Viele Pendler nehmen den öffentlichen Nahverkehr in Anspruch.",
-    exampleTranslation: "Many commuters make use of public transport.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "nehmen",
-    synonyms: {
-      B1: ["nutzen", "verwenden"],
-    },
-  },
-  {
-    id: 7470,
-    word: "einen Auftrag erteilen",
-    translation: "to place an order",
-    definition: "Jemanden offiziell beauftragen.",
-    example:
-      "Wir haben der Handwerksfirma den Auftrag für die Renovierung erteilt.",
-    exampleTranslation:
-      "We placed the order for the renovation with the craft enterprise.",
-    thema: "Wirtschaft",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["eine Bestellung aufgeben"],
-    },
-  },
-  {
-    id: 7471,
-    word: "einen Fehler beheben",
-    translation: "to fix an error, to rectify a mistake",
-    definition: "Einen Fehler korrigieren oder beseitigen.",
-    example:
-      "Unsere IT-Abteilung arbeitet daran, den Fehler umgehend zu beheben.",
-    exampleTranslation:
-      "Our IT department is working on fixing the error immediately.",
-    thema: "Technik",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["einen Fehler korrigieren"],
-    },
-  },
-  {
-    id: 7472,
-    word: "sich in Verbindung setzen mit",
-    translation: "to get in touch with, to contact",
-    definition: "Kontakt zu jemandem aufnehmen.",
-    example:
-      "Bei Fragen können Sie sich gerne mit unserem Service in Verbindung setzen.",
-    exampleTranslation:
-      "If you have any questions, feel free to get in touch with our service.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "setzen",
-    synonyms: {
-      B1: ["Kontakt aufnehmen mit"],
-    },
-  },
-  {
-    id: 7473,
-    word: "in Betracht kommen",
-    translation: "to be considered, to come into question",
-    definition: "Als Option oder Möglichkeit infrage kommen.",
-    example: "Für diese Position kommen mehrere Bewerber in Betracht.",
-    exampleTranslation:
-      "Several applicants come into question for this position.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "kommen",
-    synonyms: {
-      B1: ["infrage kommen"],
     },
   },
   {
@@ -16627,6 +15893,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
     synonyms: {
       B1: ["fehlerfrei", "tadellos"],
     },
@@ -16646,6 +15913,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.59,
     family: "Kosten",
     synonyms: {
       B1: ["der Preisvoranschlag"],
@@ -16663,6 +15931,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.75,
     synonyms: {
       B1: ["sonst", "ansonsten"],
     },
@@ -16681,6 +15950,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.93,
     family: "der Versand",
     synonyms: {
       B1: ["der Online-Handel"],
@@ -16699,44 +15969,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.41,
     synonyms: {
       B1: ["schaumig sein", "sprudeln"],
-    },
-  },
-  {
-    id: 7479,
-    word: "zur Verfügung stellen",
-    translation: "to provide, to make available",
-    definition: "Etwas bereitstellen.",
-    example: "Die Unterlagen werden online zur Verfügung gestellt.",
-    exampleTranslation: "The documents will be made available online.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "stellen",
-    synonyms: {
-      B1: ["bereitstellen"],
-    },
-  },
-  {
-    id: 7480,
-    word: "in Rechnung stellen",
-    translation: "to charge for, to invoice",
-    definition: "Die Kosten für eine Leistung in Rechnung stellen.",
-    example:
-      "Für den Expressversand müssen wir zusätzliche Gebühren in Rechnung stellen.",
-    exampleTranslation:
-      "We have to charge additional fees for express shipping.",
-    thema: "Finanzen",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "stellen",
-    synonyms: {
-      B1: ["berechnen"],
     },
   },
   {
@@ -16752,25 +15987,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.5,
     synonyms: {
       B1: ["mit Hilfe"],
-    },
-  },
-  {
-    id: 7482,
-    word: "fest angestellt",
-    translation: "permanently employed",
-    definition: "In einem festen, unbefristeten Arbeitsverhältnis stehen.",
-    example: "Nach einem Jahr Probezeit wurde sie fest angestellt.",
-    exampleTranslation:
-      "After a one-year probation period, she was permanently employed.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["unbefristet beschäftigt"],
     },
   },
   {
@@ -16787,6 +16006,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     synonyms: {
       B1: ["die Kommunikation"],
     },
@@ -16803,6 +16023,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 26.3,
     synonyms: {
       B1: ["die Persönlichkeit"],
     },
@@ -16822,6 +16043,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     family: "die Armut",
     synonyms: {
       B1: ["die Not + der Wohlstand"],
@@ -16841,6 +16063,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.29,
     synonyms: {
       B1: ["das Sprachhindernis"],
     },
@@ -16859,6 +16082,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     family: "Menschen",
     synonyms: {
       B1: ["das Grundrecht"],
@@ -16876,6 +16100,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.0,
     synonyms: {
       B1: ["der Wechsel", "der Tausch"],
     },
@@ -16892,6 +16117,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     synonyms: {
       B1: ["der Teint"],
     },
@@ -16910,6 +16136,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.7,
     synonyms: {
       B1: ["die Rassendiskriminierung"],
     },
@@ -16927,6 +16154,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.2,
     synonyms: {
       B1: ["die Vernichtung"],
     },
@@ -16945,6 +16173,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.13,
     synonyms: {
       B1: ["die Verknüpfung"],
     },
@@ -16961,6 +16190,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.71,
     synonyms: {
       B1: ["das Fassungsvermögen", "die Leistungsfähigkeit"],
     },
@@ -16977,6 +16207,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.24,
     synonyms: {
       B1: ["die Wirksamkeit"],
       C1: ["die Wirtschaftlichkeit"],
@@ -16994,6 +16225,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     synonyms: {
       B1: ["ein kleiner Teil"],
     },
@@ -17010,24 +16242,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.8,
     synonyms: {
       B1: ["die Erscheinung"],
-    },
-  },
-  {
-    id: 7497,
-    word: "Interesse an ... haben",
-    translation: "to have an interest in",
-    definition: "Neugier oder Beteiligung an etwas zeigen.",
-    example: "Er hat großes Interesse an einer Mitarbeit in unserem Team.",
-    exampleTranslation: "He has a great interest in joining our team.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["interessiert sein an"],
     },
   },
   {
@@ -17044,6 +16261,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.27,
     family: "anstrengen",
     synonyms: {
       B1: ["die Mühe", "die Belastung"],
@@ -17061,6 +16279,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     family: "arbeiten",
     synonyms: {
       B1: ["ausarbeiten", "entwickeln"],
@@ -17080,6 +16299,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     synonyms: {
       B1: ["die Unfallverhütung"],
     },
@@ -17097,6 +16317,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     synonyms: {
       B1: ["der Betreuer", "die Betreuerin"],
     },
@@ -17113,6 +16334,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     synonyms: {
       B1: ["keine Angst haben vor"],
     },
@@ -17131,6 +16353,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.82,
     family: "kommen",
     synonyms: {
       B1: ["vorankommen"],
@@ -17150,6 +16373,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.34,
     family: "bewerben",
     synonyms: {
       B1: ["die Blindbewerbung"],
@@ -17169,6 +16393,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.8,
     synonyms: {
       B1: ["bewusst", "zielgerichtet"],
     },
@@ -17185,6 +16410,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.0,
     synonyms: {
       B1: ["die Mühe", "der Einsatz"],
     },
@@ -17201,25 +16427,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.98,
     synonyms: {
       B1: ["verbessern"],
       C1: ["perfektionieren"],
-    },
-  },
-  {
-    id: 7508,
-    word: "in Kontakt bleiben mit",
-    translation: "to stay in touch with",
-    definition: "Die Verbindung zu jemandem aufrechterhalten.",
-    example: "Lass uns nach dem Kurs unbedingt in Kontakt bleiben.",
-    exampleTranslation: "Let's definitely stay in touch after the course.",
-    thema: "Gesellschaft",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["in Verbindung bleiben"],
     },
   },
   {
@@ -17236,6 +16447,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     synonyms: {
       B1: ["die Übereinstimmung"],
     },
@@ -17254,6 +16466,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     family: "überwinden",
     synonyms: {
       B1: ["das Überwinden"],
@@ -17272,6 +16485,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 28.2,
     family: "umsetzen",
     synonyms: {
       B1: ["die Durchführung", "die Verwirklichung"],
@@ -17292,6 +16506,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
     synonyms: {
       B1: ["vermengen", "mischen"],
     },
@@ -17308,6 +16523,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.73,
     family: "jemanden",
     synonyms: {
       B1: ["jdn. umstimmen"],
@@ -17327,6 +16543,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     family: "arbeiten",
     synonyms: {
       B1: ["die Arbeitsverhältnisse"],
@@ -17346,26 +16563,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     synonyms: {
       B1: ["die Ferienplanung"],
     },
-  },
-  {
-    id: 7516,
-    word: "einen Termin verschieben/vereinbaren/freihalten/notieren",
-    translation: "to postpone / arrange / keep free / note an appointment",
-    definition:
-      "Verschiedene organisatorische Handlungen im Umgang mit Terminen.",
-    example:
-      "Bitte notieren Sie sich den Termin und halten Sie sich den Tag frei.",
-    exampleTranslation:
-      "Please note the appointment and keep the day free for yourself.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "vereinbaren",
   },
   {
     id: 7517,
@@ -17380,6 +16581,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 63.1,
     synonyms: {
       B1: ["die Unterhaltung", "die Besprechung"],
     },
@@ -17396,6 +16598,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
     synonyms: {
       B1: ["überrascht", "verblüfft"],
     },
@@ -17412,6 +16615,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.13,
     family: "ausdenken",
     synonyms: {
       B1: ["sich etwas einfallen lassen"],
@@ -17431,6 +16635,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.2,
     family: "stellen",
     synonyms: {
       B1: ["die Äußerung", "die Meinung"],
@@ -17450,6 +16655,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.45,
     family: "vergüten",
     synonyms: {
       B1: ["bezahlen", "entlohnen"],
@@ -17467,6 +16673,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     family: "ankündigen",
     synonyms: {
       B1: ["etwas bekannt geben"],
@@ -17484,6 +16691,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     synonyms: {
       B1: ["die Möglichkeiten", "die Fähigkeiten"],
     },
@@ -17502,6 +16710,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.8,
     synonyms: {
       B1: ["sich bei jdm. bedanken"],
     },
@@ -17520,6 +16729,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 38.0,
     synonyms: {
       B1: ["unterrichtet", "aufgeklärt"],
     },
@@ -17536,6 +16746,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.85,
     synonyms: {
       B1: ["der Abteilungsleiter", "die Abteilungsleiterin"],
     },
@@ -17552,6 +16763,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.35,
     family: "jemanden",
     synonyms: {
       B1: ["jdn. schlecht behandeln"],
@@ -17569,6 +16781,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.5,
     family: "sprechen",
     synonyms: {
       B1: ["etwas erörtern", "etwas klären"],
@@ -17586,6 +16799,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
     family: "genehmigen",
     synonyms: {
       B1: ["etwas erlauben", "etwas billigen"],
@@ -17603,6 +16817,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 173,
     family: "nehmen",
     synonyms: {
       B1: ["etwas ernst nehmen"],
@@ -17622,6 +16837,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.99,
     synonyms: {
       B1: ["fachmännisch + unfachmännisch"],
     },
@@ -17640,6 +16856,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.45,
     synonyms: {
       B1: ["etwas verbieten"],
     },
@@ -17656,44 +16873,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 26.9,
     synonyms: {
       B1: ["deutlich", "eindeutig"],
-    },
-  },
-  {
-    id: 7534,
-    word: "ganz zu schweigen von",
-    translation: "not to mention, let alone",
-    definition:
-      "Ausdruck, um etwas noch Wichtigeres oder Schlimmeres zu betonen.",
-    example: "Er kann kaum Deutsch, ganz zu schweigen von Englisch.",
-    exampleTranslation: "He can hardly speak German, let alone English.",
-    thema: "Grammatik",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["geschweige denn"],
-    },
-  },
-  {
-    id: 7535,
-    word: "in Schicht arbeiten",
-    translation: "to work in shifts",
-    definition: "Nach einem Wechselschichtplan arbeiten.",
-    example:
-      "Wegen seiner Arbeit im Krankenhaus muss er oft in Schichten arbeiten.",
-    exampleTranslation:
-      "Because of his work in the hospital, he often has to work in shifts.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "arbeiten",
-    synonyms: {
-      B1: ["im Schichtdienst arbeiten"],
     },
   },
   {
@@ -17710,6 +16892,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.2,
     synonyms: {
       B1: ["die Ära", "die Zeit"],
     },
@@ -17726,6 +16909,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.12,
     synonyms: {
       B1: ["zerreißen", "trennen"],
     },
@@ -17744,6 +16928,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
     synonyms: {
       B1: ["die Annahme", "die Beurteilung"],
     },
@@ -17761,6 +16946,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     family: "beschweren",
     synonyms: {
       B1: ["die Reklamation"],
@@ -17779,6 +16965,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.2,
     synonyms: {
       B1: ["die Auszeit mit Baby"],
     },
@@ -17797,6 +16984,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     synonyms: {
       B1: ["die Erziehungszeit"],
     },
@@ -17814,25 +17002,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.17,
     synonyms: {
       B1: ["der Fortbildungskurs"],
-    },
-  },
-  {
-    id: 7543,
-    word: "Teilzeit arbeiten",
-    translation: "to work part-time",
-    definition: "Mit reduzierter Stundenzahl arbeiten.",
-    example: "Viele Eltern entscheiden sich dafür, in Teilzeit zu arbeiten.",
-    exampleTranslation: "Many parents choose to work part-time.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "arbeiten",
-    synonyms: {
-      B1: ["halbtags arbeiten"],
     },
   },
   {
@@ -17848,26 +17020,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.8,
     family: "sich",
     synonyms: {
       B1: ["sich beruhigen", "jdn. besänftigen"],
-    },
-  },
-  {
-    id: 7545,
-    word: "Respekt voreinander haben",
-    translation: "to have respect for each other",
-    definition: "Anderen mit Achtung begegnen.",
-    example: "In einer guten Partnerschaft muss man Respekt voreinander haben.",
-    exampleTranslation:
-      "In a good partnership you must have respect for each other.",
-    thema: "Gesellschaft",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["einander achten"],
     },
   },
   {
@@ -17883,6 +17039,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     synonyms: {
       B1: ["zu Ende reden"],
     },
@@ -17901,61 +17058,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     family: "jemanden",
     synonyms: {
       B1: ["jdn. hinzuziehen"],
-    },
-  },
-  {
-    id: 7548,
-    word: "Meinungsunterschiede offen austragen",
-    translation: "to openly resolve differences of opinion",
-    definition: "Konflikte ehrlich und direkt ansprechen.",
-    example:
-      "Es ist besser, Meinungsunterschiede offen auszutragen, anstatt sie zu verschweigen.",
-    exampleTranslation:
-      "It is better to openly resolve differences of opinion instead of keeping silent about them.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Streitpunkte offen klären"],
-    },
-  },
-  {
-    id: 7549,
-    word: "sich etwas bewusst machen",
-    translation: "to make oneself aware of something",
-    definition: "Etwas klar erkennen und verinnerlichen.",
-    example: "Man muss sich die Folgen des Handelns vorher bewusst machen.",
-    exampleTranslation:
-      "One must make oneself aware of the consequences of actions beforehand.",
-    thema: "Gefühle",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "machen",
-    synonyms: {
-      B1: ["sich etwas klarmachen"],
-    },
-  },
-  {
-    id: 7550,
-    word: "nachtragend sein",
-    translation: "to be vengeful, to hold a grudge",
-    definition: "Sich lange über Kränkungen ärgern und nicht verzeihen.",
-    example: "Er ist überhaupt nicht nachtragend und verzeiht schnell.",
-    exampleTranslation: "He is not at all vindictive and forgives quickly.",
-    thema: "Charakter",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["nicht verzeihen können"],
     },
   },
   {
@@ -17971,6 +17077,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.1,
     family: "jemanden",
     synonyms: {
       B1: ["jdn. anstellen", "jdn. beschäftigen"],
@@ -17989,6 +17096,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.42,
     synonyms: {
       B1: ["das Büro für viele Mitarbeiter"],
     },
@@ -18006,6 +17114,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.05,
     synonyms: {
       B1: ["der Dienstplan"],
     },
@@ -18023,77 +17132,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 37.2,
     synonyms: {
       B1: ["der Grund", "die Ursache"],
-    },
-  },
-  {
-    id: 7555,
-    word: "jemandem etwas in die Schuhe schieben",
-    translation: "to pin something on someone, to blame someone",
-    definition: "Jemandem unrechtmäßig die Schuld an etwas geben.",
-    example:
-      "Er wollte seinen eigenen Fehler nicht zugeben und schob ihn stattdessen dem Kollegen in die Schuhe.",
-    exampleTranslation:
-      "He didn't want to admit his own mistake and blamed the colleague instead.",
-    thema: "Charakter",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["jdm. die Schuld geben"],
-    },
-  },
-  {
-    id: 7556,
-    word: "Notizen durchlesen/vervollständigen",
-    translation: "to read through / complete notes",
-    definition: "Aufgeschriebene Notizen kontrollieren und ergänzen.",
-    example: "Nach dem Meeting sollte man seine Notizen vervollständigen.",
-    exampleTranslation: "After the meeting you should complete your notes.",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Notizen kontrollieren"],
-    },
-  },
-  {
-    id: 7557,
-    word: "gelassen bleiben",
-    translation: "to stay calm",
-    definition: "Ruhig und entspannt bleiben in schwierigen Lagen.",
-    example: "Auch bei Kritik sollte man stets gelassen bleiben.",
-    exampleTranslation:
-      "Even when facing criticism, one should always stay calm.",
-    thema: "Charakter",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "gelassen",
-    synonyms: {
-      B1: ["ruhig bleiben"],
-    },
-  },
-  {
-    id: 7558,
-    word: "bei Bedarf",
-    translation: "if necessary, upon request",
-    definition: "Wenn es gebraucht wird.",
-    example: "Sie können bei Bedarf jederzeit zusätzliche Hilfe anfordern.",
-    exampleTranslation:
-      "You can request additional help at any time if necessary.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["falls nötig"],
     },
   },
   {
@@ -18109,6 +17150,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     synonyms: {
       B1: ["anstrengend", "schwer"],
     },
@@ -18127,6 +17169,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.0,
     family: "investieren",
     synonyms: {
       B1: ["etwas einsetzen"],
@@ -18144,6 +17187,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     synonyms: {
       B1: ["der Spielraum", "die Freiheit"],
     },
@@ -18161,6 +17205,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.94,
     family: "anregen",
     synonyms: {
       B1: ["sich gegenseitig inspirieren"],
@@ -18180,6 +17225,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     synonyms: {
       B1: ["etwas schwerer machen"],
     },
@@ -18199,6 +17245,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.6,
     synonyms: {
       B1: ["die Sehnsucht", "das Verlangen"],
     },
@@ -18215,6 +17262,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     synonyms: {
       B1: ["im Allgemeinen", "eher"],
     },
@@ -18231,6 +17279,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     synonyms: {
       B1: ["vorherrschend"],
       C1: ["bestimmend"],
@@ -18249,6 +17298,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.85,
     family: "unabhängig",
     synonyms: {
       B1: ["wirtschaftlich abhängig/unabhängig"],
@@ -18268,6 +17318,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.91,
     synonyms: {
       B1: ["deshalb", "deswegen"],
     },
@@ -18286,6 +17337,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
     synonyms: {
       B1: ["deswegen", "daher"],
     },
@@ -18304,25 +17356,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     synonyms: {
       B1: ["die Ära", "die Zeit"],
-    },
-  },
-  {
-    id: 7571,
-    word: "unter Druck sein",
-    translation: "to be under pressure",
-    definition: "Sich in einer stressigen Situation befinden.",
-    example: "Vor großen Projekten sind alle Teammitglieder oft unter Druck.",
-    exampleTranslation:
-      "Before major projects, all team members are often under pressure.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["gestresst sein"],
     },
   },
   {
@@ -18337,6 +17373,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.66,
     family: "anhängen",
     synonyms: {
       B1: ["etwas beifügen"],
@@ -18356,28 +17393,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.4,
     family: "nachvollziehen",
     synonyms: {
       B1: ["etwas verstehen können"],
-    },
-  },
-  {
-    id: 7574,
-    word: "in einer Krise stecken",
-    translation: "to be in a crisis",
-    definition:
-      "Sich in einer schwierigen wirtschaftlichen oder persönlichen Phase befinden.",
-    example:
-      "Das Unternehmen steckt derzeit in einer schweren wirtschaftlichen Krise.",
-    exampleTranslation: "The company is currently in a severe economic crisis.",
-    thema: "Wirtschaft",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "stecken",
-    synonyms: {
-      B1: ["in Schwierigkeiten sein"],
     },
   },
   {
@@ -18393,6 +17412,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.16,
     synonyms: {
       B1: ["die Endnote"],
     },
@@ -18410,6 +17430,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
     synonyms: {
       B1: ["unbeteiligt", "teilnahmslos"],
       C1: ["apathisch"],
@@ -18429,43 +17450,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.62,
     synonyms: {
       B1: ["jdm. Möglichkeiten eröffnen"],
-    },
-  },
-  {
-    id: 7578,
-    word: "Wirkung zeigen",
-    translation: "to take effect, to show results",
-    definition: "Den gewünschten Erfolg oder Effekt erzielen.",
-    example: "Die neue Marketingstrategie hat endlich Wirkung gezeigt.",
-    exampleTranslation: "The new marketing strategy finally showed results.",
-    thema: "Wirtschaft",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "zeigen",
-    synonyms: {
-      B1: ["wirken"],
-    },
-  },
-  {
-    id: 7579,
-    word: "Führungsaufgabe übernehmen",
-    translation: "to take on a management task",
-    definition:
-      "Die Verantwortung für die Führung von Mitarbeitern übernehmen.",
-    example: "Sie hat im letzten Jahr ihre erste Führungsaufgabe übernommen.",
-    exampleTranslation: "Last year she took on her first management task.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "nehmen",
-    synonyms: {
-      B1: ["Leitungsaufgaben übernehmen"],
     },
   },
   {
@@ -18481,6 +17468,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.21,
     family: "die Belastung",
     synonyms: {
       B1: ["der Härtetest"],
@@ -18501,6 +17489,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     family: "herausfordern",
     synonyms: {
       B1: ["jdn. fordern"],
@@ -18518,6 +17507,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.32,
     synonyms: {
       B1: ["etwas vereinbaren"],
     },
@@ -18535,6 +17525,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.95,
     synonyms: {
       B1: ["der Umschwung"],
     },
@@ -18551,6 +17542,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.79,
     synonyms: {
       B1: ["sich eignen für"],
     },
@@ -18569,6 +17561,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.02,
     synonyms: {
       B1: ["der Berufseinsteiger", "die Berufseinsteigerin"],
     },
@@ -18587,6 +17580,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
     synonyms: {
       B1: ["schützen", "rechtfertigen"],
     },
@@ -18605,6 +17599,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.1,
     family: "vertrauen",
     synonyms: {
       B1: ["jdm. völlig vertrauen"],
@@ -18624,6 +17619,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     family: "verwirklichen",
     synonyms: {
       B1: ["sich entfalten"],
@@ -18645,6 +17641,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.2,
     synonyms: {
       B1: ["bedrohen", "gefährden"],
     },
@@ -18661,6 +17658,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     family: "nachweisen",
     synonyms: {
       B1: ["etwas beweisen"],
@@ -18680,6 +17678,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.3,
     family: "bergen",
     synonyms: {
       B1: ["gerettet werden können"],
@@ -18698,6 +17697,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     family: "nehmen",
     synonyms: {
       B1: ["größer werden + kleiner werden"],
@@ -18717,26 +17717,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.42,
     synonyms: {
       B1: ["sich stark verändern"],
-    },
-  },
-  {
-    id: 7594,
-    word: "Grundkenntnisse erwerben",
-    translation: "to acquire basic knowledge",
-    definition: "Die Grundlagen in einem Bereich lernen.",
-    example: "Vor Beginn des Kurses sollte man erste Grundkenntnisse erwerben.",
-    exampleTranslation:
-      "Before starting the course, one should acquire initial basic knowledge.",
-    thema: "Schule und Lernen",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "erwerben",
-    synonyms: {
-      B1: ["Grundwissen erlernen"],
     },
   },
   {
@@ -18752,6 +17735,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     family: "arbeiten",
     synonyms: {
       B1: ["der Arbeitsbereich"],
@@ -18769,6 +17753,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     synonyms: {
       B1: ["der Facharbeiter", "der Spezialist"],
     },
@@ -18786,27 +17771,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.5,
     family: "stellen",
     synonyms: {
       B1: ["die verantwortlichen Behörden"],
-    },
-  },
-  {
-    id: 7598,
-    word: "offene Fragen klären",
-    translation: "to clarify open questions",
-    definition: "Unklare Punkte besprechen und lösen.",
-    example:
-      "Vor der Vertragsunterzeichnung müssen wir noch offene Fragen klären.",
-    exampleTranslation:
-      "Before signing the contract we still need to clarify open questions.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Unklarheiten beseitigen"],
     },
   },
   {
@@ -18821,6 +17789,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     synonyms: {
       B1: ["die Anfahrt"],
     },
@@ -18838,6 +17807,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     synonyms: {
       B1: ["die Anmeldefrist"],
     },
@@ -18855,27 +17825,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.14,
     synonyms: {
       B1: ["das erste/zweite Halbjahr"],
-    },
-  },
-  {
-    id: 7602,
-    word: "aufmerksam machen auf",
-    translation: "to draw attention to",
-    definition: "Jemanden auf etwas hinweisen.",
-    example:
-      "Ich möchte Sie auf diesen wichtigen Punkt im Vertrag aufmerksam machen.",
-    exampleTranslation:
-      "I would like to draw your attention to this important point in the contract.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "machen",
-    synonyms: {
-      B1: ["hinweisen auf"],
     },
   },
   {
@@ -18892,28 +17844,11 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.37,
     family: "ausgleichen",
     synonyms: {
       B1: ["kompensieren", "angleichen"],
       C1: ["ausbalancieren"],
-    },
-  },
-  {
-    id: 7604,
-    word: "die Ergebnisse belegen/zeigen ...",
-    translation: "the results prove / show ...",
-    definition: "Ergebnisse dokumentieren oder beweisen einen Sachverhalt.",
-    example: "Die Testergebnisse belegen die hohe Qualität des Produkts.",
-    exampleTranslation:
-      "The test results prove the high quality of the product.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "zeigen",
-    synonyms: {
-      B1: ["die Ergebnisse bestätigen/zeigen"],
     },
   },
   {
@@ -18928,6 +17863,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     family: "knüpfen",
     synonyms: {
       B1: ["verbinden mit"],
@@ -18946,6 +17882,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.98,
     family: "einschränken",
     synonyms: {
       B1: ["begrenzen", "beschränken"],
@@ -18965,6 +17902,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     family: "die Differenz",
     synonyms: {
       B1: ["unterscheiden zwischen"],
@@ -18983,6 +17921,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     synonyms: {
       B1: ["anzeigen", "hinweisen"],
     },
@@ -18999,6 +17938,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.58,
     family: "senken",
     synonyms: {
       B1: ["etwas verringern/erhöhen"],
@@ -19016,6 +17956,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     synonyms: {
       B1: ["messbar machen"],
       C1: ["quantifizierbar"],
@@ -19033,74 +17974,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.7,
     synonyms: {
       B1: ["etwas auslösen", "etwas hervorrufen"],
-    },
-  },
-  {
-    id: 7612,
-    word: "einen Abschluss nachholen",
-    translation: "to catch up on a degree / qualification",
-    definition: "Einen Schul- oder Berufsabschluss nachträglich machen.",
-    example: "Er hat nach der Arbeit seinen Schulabschluss nachgeholt.",
-    exampleTranslation:
-      "He caught up on his school leaving qualification after work.",
-    thema: "Schule und Lernen",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["einen Abschluss später machen"],
-    },
-  },
-  {
-    id: 7613,
-    word: "innerhalb kürzester Zeit",
-    translation: "within a very short time",
-    definition: "Sehr schnell, in kurzer Frist.",
-    example: "Das Problem konnte innerhalb kürzester Zeit gelöst werden.",
-    exampleTranslation: "The problem could be solved within a very short time.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["in sehr kurzer Zeit"],
-    },
-  },
-  {
-    id: 7614,
-    word: "enorm viel",
-    translation: "enormously much, a tremendous amount",
-    definition: "Sehr viel, in großem Maße.",
-    example: "In diesem Kurs habe ich enorm viel gelernt.",
-    exampleTranslation: "I learned an enormous amount in this course.",
-    thema: "Schule und Lernen",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["sehr viel"],
-    },
-  },
-  {
-    id: 7615,
-    word: "Nutzen ziehen aus",
-    translation: "to draw benefits from",
-    definition: "Vorteile aus etwas gewinnen.",
-    example: "Aus jeder Krise kann man auch wichtige Lehren und Nutzen ziehen.",
-    exampleTranslation:
-      "One can also draw important lessons and benefits from every crisis.",
-    thema: "Wirtschaft",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["profitieren von"],
     },
   },
   {
@@ -19115,6 +17991,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.45,
     family: "durchhalten",
     synonyms: {
       B1: ["die Ausdauer", "die Beharrlichkeit"],
@@ -19133,28 +18010,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     synonyms: {
       B1: ["die Anteilnahme", "das Verständnis"],
-    },
-  },
-  {
-    id: 7618,
-    word: "depressiv sein/werden",
-    translation: "to be / become depressed",
-    definition:
-      "An einer Depression leiden oder psychisch niedergeschlagen sein.",
-    example:
-      "Anhaltender Stress im Beruf kann dazu führen, dass Menschen depressiv werden.",
-    exampleTranslation:
-      "Persistent stress at work can lead to people becoming depressed.",
-    thema: "Gesundheit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "werden",
-    synonyms: {
-      B1: ["niedergeschlagen sein/werden"],
     },
   },
   {
@@ -19170,6 +18028,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.17,
     synonyms: {
       B1: ["die Weiterbildung zu einem neuen Beruf"],
     },
@@ -19188,6 +18047,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     synonyms: {
       B1: ["die Jugendphase"],
     },
@@ -19205,6 +18065,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.43,
     synonyms: {
       B1: ["die Abschlussprüfung im Handwerk"],
     },
@@ -19222,25 +18083,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.33,
     family: "vergüten",
     synonyms: {
       B1: ["das Lehrlingsgehalt"],
-    },
-  },
-  {
-    id: 7623,
-    word: "mehr als genug",
-    translation: "more than enough",
-    definition: "Reichlich vorhanden.",
-    example: "Wir haben für die Feier mehr als genug Essen eingekauft.",
-    exampleTranslation: "We bought more than enough food for the celebration.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["mehr als ausreichend"],
     },
   },
   {
@@ -19257,6 +18103,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.06,
     synonyms: {
       B1: ["das Fortbildungsangebot"],
     },
@@ -19274,6 +18121,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 81.3,
     family: "erkennen",
     synonyms: {
       B1: ["etwas erfassen", "etwas bemerken"],
@@ -19293,28 +18141,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 53.7,
     synonyms: {
       B1: ["erkennbar", "klar"],
-    },
-  },
-  {
-    id: 7627,
-    word: "Kontakte knüpfen",
-    translation: "to make contacts, to network",
-    definition: "Neue Bekanntschaften oder Geschäftsverbindungen herstellen.",
-    example:
-      "Auf der Messe hatte er Gelegenheit, viele neue Kontakte zu knüpfen.",
-    exampleTranslation:
-      "At the trade fair he had the opportunity to make many new contacts.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "knüpfen",
-    synonyms: {
-      B1: ["Beziehungen aufbauen"],
-      C1: ["netzwerken"],
     },
   },
   {
@@ -19330,26 +18159,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.4,
     synonyms: {
       B1: ["sich geistig gut fühlen"],
-    },
-  },
-  {
-    id: 7629,
-    word: "erhalten bleiben",
-    translation: "to remain intact, to be preserved",
-    definition: "Nicht verloren gehen, bestehen bleiben.",
-    example: "Diese alten Traditionen sollen für die Zukunft erhalten bleiben.",
-    exampleTranslation:
-      "These old traditions should be preserved for the future.",
-    thema: "Freizeit & Kultur",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "erhalten",
-    synonyms: {
-      B1: ["bestehen bleiben"],
     },
   },
   {
@@ -19365,6 +18177,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     family: "betonen",
     synonyms: {
       B1: ["etwas hervorheben"],
@@ -19382,6 +18195,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.02,
     synonyms: {
       B1: ["diszipliniert - undiszipliniert"],
     },
@@ -19401,6 +18215,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     synonyms: {
       B1: ["aufgeschlossen - voreingenommen"],
     },
@@ -19417,6 +18232,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     synonyms: {
       B1: ["streitlustig", "kampfbereit"],
     },
@@ -19434,6 +18250,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.02,
     synonyms: {
       B1: ["kollegial - unkollegial"],
     },
@@ -19452,6 +18269,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.13,
     synonyms: {
       B1: ["eigenständig - abhängig"],
     },
@@ -19470,6 +18288,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.62,
     synonyms: {
       B1: ["lebhaft", "feurig"],
     },
@@ -19488,6 +18307,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.52,
     synonyms: {
       B1: ["pflichtbewusst - pflichtvergessen"],
     },
@@ -19506,6 +18326,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
     synonyms: {
       B1: ["widerstandsfähig", "zäh"],
     },
@@ -19524,6 +18345,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     synonyms: {
       B1: ["zielgerichtet - planlos"],
     },
@@ -19542,6 +18364,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     family: "stellen",
     synonyms: {
       B1: ["stellvertretend für"],
@@ -19560,6 +18383,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.29,
     synonyms: {
       B1: ["etwas verpassen", "etwas vernachlässigen"],
     },
@@ -19576,6 +18400,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.8,
     synonyms: {
       B1: ["der Haftraum"],
     },
@@ -19594,6 +18419,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     family: "erwerben",
     synonyms: {
       B1: ["berufstätig"],
@@ -19612,6 +18438,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
     synonyms: {
       B1: ["das Einkommen pro Jahr"],
     },
@@ -19628,6 +18455,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     synonyms: {
       B1: ["Steuern zahlen auf"],
     },
@@ -19644,6 +18472,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     synonyms: {
       B1: ["überschreiten", "übertreffen"],
     },
@@ -19662,6 +18491,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     family: "erkennen",
     synonyms: {
       B1: ["das Anerkennungsprozedere"],
@@ -19680,28 +18510,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.2,
     family: "entsprechen",
     synonyms: {
       B1: ["übereinstimmen mit", "genügen"],
-    },
-  },
-  {
-    id: 7649,
-    word: "Unterstützung erhalten",
-    translation: "to receive support",
-    definition: "Hilfe oder Förderung bekommen.",
-    example:
-      "Bei der Jobsuche kann man durch die Agentur für Arbeit Unterstützung erhalten.",
-    exampleTranslation:
-      "You can receive support from the employment agency when searching for a job.",
-    thema: "Arbeit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "erhalten",
-    synonyms: {
-      B1: ["gefördert werden"],
     },
   },
   {
@@ -19718,6 +18530,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.4,
     synonyms: {
       B1: ["den Doktortitel machen"],
     },
@@ -19738,6 +18551,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     synonyms: {
       B1: ["untersuchen"],
     },
@@ -19756,6 +18570,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.5,
     family: "beschweren",
     synonyms: {
       B1: ["reklamieren", "Beschwerde einlegen"],
@@ -19774,6 +18589,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 30.9,
     synonyms: {
       B1: ["das Persönlichkeitsbild"],
     },
@@ -19791,6 +18607,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.05,
     family: "stecken",
     synonyms: {
       B1: ["die Kurzbeschreibung"],
@@ -19809,6 +18626,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     synonyms: {
       B1: ["interessant", "lohnend"],
     },
@@ -19826,6 +18644,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.18,
     synonyms: {
       B1: ["abenteuerlustig"],
     },
@@ -19844,6 +18663,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.1,
     family: "bewerben",
     synonyms: {
       B1: ["sich bewerben"],
@@ -19862,6 +18682,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     synonyms: {
       B1: ["abgelenkt", "zerstreut"],
     },
@@ -19878,6 +18699,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.37,
     synonyms: {
       B1: ["verhalten", "reserviert"],
     },
@@ -19894,6 +18716,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.19,
     synonyms: {
       B1: ["die Charakterstärke", "das Merkmal"],
     },
@@ -19911,6 +18734,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 26.3,
     synonyms: {
       B1: ["wechselseitig", "beidseitig"],
     },
@@ -19928,6 +18752,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 26.3,
     synonyms: {
       B1: ["geordnet", "strukturiert"],
     },
@@ -19945,6 +18770,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.9,
     synonyms: {
       B1: ["der Wandel", "die Änderung"],
     },
@@ -19962,6 +18788,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.2,
     synonyms: {
       B1: ["die Vermittlung", "die Firma"],
     },
@@ -19981,6 +18808,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.81,
     family: "arbeiten",
     synonyms: {
       B1: ["die Einführung in den Job"],
@@ -20000,25 +18828,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.85,
     synonyms: {
       B1: ["der Aufgabenbereich"],
-    },
-  },
-  {
-    id: 7667,
-    word: "erledigt sein",
-    translation: "to be finished, to be exhausted",
-    definition: "Abgeschlossen sein oder erschöpft sein.",
-    example: "Nach dem langen Arbeitstag war er völlig erledigt.",
-    exampleTranslation:
-      "After the long working day, he was completely exhausted.",
-    thema: "Gesundheit",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["fertig sein", "erschöpft sein"],
     },
   },
   {
@@ -20035,6 +18847,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 46.8,
     synonyms: {
       B1: ["seither"],
     },
@@ -20053,6 +18866,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.17,
     synonyms: {
       B1: ["dauerhaft"],
     },
@@ -20069,6 +18883,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 26.9,
     synonyms: {
       B1: ["die Bitte", "die Nachfrage"],
     },
@@ -20087,6 +18902,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
     synonyms: {
       B1: ["die Erholung"],
     },
@@ -20103,6 +18919,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
     family: "die Leidenschaft",
     synonyms: {
       B1: ["die Begeisterung"],
@@ -20120,6 +18937,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.07,
     synonyms: {
       B1: ["etwas mithaben"],
     },
@@ -20138,6 +18956,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.3,
     family: "nehmen",
     synonyms: {
       B1: ["etwas von jdm. annehmen"],
@@ -20156,6 +18975,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.51,
     family: "begeistern",
     synonyms: {
       B1: ["sich interessieren für"],
@@ -20174,6 +18994,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 310,
     family: "kommen",
     synonyms: {
       B1: ["auf eine Idee kommen"],
@@ -20193,6 +19014,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     synonyms: {
       B1: ["das Schutzgebiet"],
     },
@@ -20211,6 +19033,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.81,
     family: "die Geschäftsbedingungen",
     synonyms: {
       B1: ["die AGB"],
@@ -20229,6 +19052,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     synonyms: {
       B1: ["sich auskennen"],
     },
@@ -20246,6 +19070,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.07,
     synonyms: {
       B1: ["die Sprachfähigkeit"],
     },
@@ -20263,6 +19088,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 30.2,
     synonyms: {
       B1: ["sich erkundigen"],
     },
@@ -20280,26 +19106,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.2,
     synonyms: {
       B1: ["geeignet", "angemessen"],
-    },
-  },
-  {
-    id: 7683,
-    word: "geschickt sein",
-    translation: "to be skillful",
-    definition: "Garant für gewandtes und kluges Handeln.",
-    example:
-      "In Verhandlungen ist sie sehr geschickt und erzielt gute Ergebnisse.",
-    exampleTranslation:
-      "In negotiations, she is very skillful and achieves good results.",
-    thema: "Charakter",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["geschickt", "gewandt"],
     },
   },
   {
@@ -20315,6 +19124,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.2,
     synonyms: {
       B1: ["das Lehnwort"],
     },
@@ -20332,6 +19142,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.06,
     synonyms: {
       B1: ["die Aufstiegschance"],
     },
@@ -20350,6 +19161,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.26,
     family: "fortbilden",
     synonyms: {
       B1: ["sich weiterbilden"],
@@ -20367,6 +19179,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     synonyms: {
       B1: ["gefährlich", "wagemutig"],
     },
@@ -20383,6 +19196,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.5,
     synonyms: {
       B1: ["der Hergang"],
     },
@@ -20399,6 +19213,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.07,
     synonyms: {
       B1: ["die Auftragsliste"],
     },
@@ -20415,6 +19230,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     synonyms: {
       B1: ["kleiner machen", "verkürzen"],
     },
@@ -20432,6 +19248,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     family: "kommen",
     synonyms: {
       B1: ["besuchen", "vorbeigehen"],
@@ -20450,6 +19267,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     synonyms: {
       B1: ["die Vorrangigkeit", "die Dringlichkeit"],
     },
@@ -20468,6 +19286,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.11,
     synonyms: {
       B1: ["erneut bestellen"],
     },
@@ -20486,6 +19305,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
     synonyms: {
       B1: ["die Verwechslung"],
     },
@@ -20504,6 +19324,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.2,
     family: "beschweren",
     synonyms: {
       B1: ["die Reklamation"],
@@ -20521,6 +19342,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
     family: "ausführen",
     synonyms: {
       B1: ["erledigen", "durchführen"],
@@ -20538,6 +19360,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     synonyms: {
       B1: ["neuartig", "fortschrittlich"],
     },
@@ -20556,6 +19379,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 38.2,
     synonyms: {
       B1: ["gebunden sein an"],
     },
@@ -20572,6 +19396,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     synonyms: {
       B1: ["beenden", "unterbrechen"],
     },
@@ -20588,6 +19413,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
     synonyms: {
       B1: ["sich unterscheiden"],
       C1: ["sich distanzieren"],
@@ -20605,6 +19431,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.0,
     synonyms: {
       B1: ["die Bindung", "die Angewiesenheit"],
     },
@@ -20621,6 +19448,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.2,
     synonyms: {
       B1: ["die Vereinbarung", "der Vertrag"],
     },
@@ -20637,6 +19465,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     synonyms: {
       B1: ["folgern", "herleiten"],
     },
@@ -20655,6 +19484,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.13,
     synonyms: {
       B1: ["stören", "irritieren"],
     },
@@ -20671,6 +19501,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     synonyms: {
       B1: ["ersetzen", "vertreten"],
     },
@@ -20687,6 +19518,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     synonyms: {
       B1: ["einschätzen", "beurteilen"],
     },
@@ -20703,6 +19535,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     synonyms: {
       B1: ["der Schutz", "die Sicherheit"],
     },
@@ -20719,6 +19552,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.6,
     synonyms: {
       B1: ["die Wahl", "die Koordination"],
     },
@@ -20737,6 +19571,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.27,
     family: "abweichen",
     synonyms: {
       B1: ["abweichend sein", "sich unterscheiden"],
@@ -20754,6 +19589,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     family: "abweichen",
     synonyms: {
       B1: ["die Differenz", "der Unterschied"],
@@ -20771,6 +19607,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.91,
     synonyms: {
       B1: ["das Fehlen", "das Nichtanwesendsein"],
     },
@@ -20787,6 +19624,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     synonyms: {
       B1: ["wissenschaftlich", "universitär"],
     },
@@ -20803,6 +19641,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     synonyms: {
       B1: ["einschalten", "anstoßen"],
     },
@@ -20819,6 +19658,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.91,
     synonyms: {
       B1: ["die Zustimmung", "die Billigung"],
     },
@@ -20835,6 +19675,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.0,
     synonyms: {
       B1: ["nach und nach", "langsam"],
     },
@@ -20851,6 +19692,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.5,
     synonyms: {
       B1: ["zu sehr", "übermäßig"],
     },
@@ -20867,6 +19709,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 40.7,
     synonyms: {
       B1: ["die Untersuchung", "die Auswertung"],
     },
@@ -20883,6 +19726,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 41.7,
     synonyms: {
       B1: ["vermeintlich", "scheinbar"],
     },
@@ -20899,6 +19743,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     synonyms: {
       B1: ["witzig", "unterhaltsam"],
       C1: ["kurzweilig"],
@@ -20916,6 +19761,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.0,
     synonyms: {
       B1: ["logisch", "systematisch"],
     },
@@ -20932,6 +19778,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     family: "anfordern",
     synonyms: {
       B1: ["bestellen", "verlangen"],
@@ -20949,6 +19796,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.5,
     synonyms: {
       B1: ["passend", "angebracht"],
     },
@@ -20965,6 +19813,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 33.9,
     synonyms: {
       B1: ["in Anbetracht", "wegen"],
     },
@@ -20981,6 +19830,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.26,
     synonyms: {
       B1: ["die Gewohnheit"],
     },
@@ -20997,6 +19847,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.66,
     synonyms: {
       B1: ["andauernd", "ständig"],
       C1: ["beharrlich"],
@@ -21014,6 +19865,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 30.2,
     synonyms: {
       B1: ["mithilfe", "auf Basis"],
     },
@@ -21030,6 +19882,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     family: "anhängen",
     synonyms: {
       B1: ["beifügen", "dazugeben"],
@@ -21047,6 +19900,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.6,
     synonyms: {
       B1: ["die Bitte", "der Wunsch"],
     },
@@ -21063,6 +19917,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.98,
     family: "annähern",
     synonyms: {
       B1: ["näher kommen"],
@@ -21080,6 +19935,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.7,
     family: "annähern",
     synonyms: {
       B1: ["ungefähr", "circa"],
@@ -21097,6 +19953,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     synonyms: {
       B1: ["ordnen", "bestimmen"],
     },
@@ -21113,6 +19970,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.7,
     family: "die Anpassung",
     synonyms: {
       B1: ["die Angleichung"],
@@ -21130,6 +19988,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.02,
     family: "anregen",
     synonyms: {
       B1: ["belebend", "inspirierend"],
@@ -21147,6 +20006,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     synonyms: {
       B1: ["der Ansporn", "die Motivation"],
     },
@@ -21163,6 +20023,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.7,
     synonyms: {
       B1: ["die Herangehensweise", "der Anfang"],
     },
@@ -21179,6 +20040,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.37,
     synonyms: {
       B1: ["klar", "deutlich"],
     },
@@ -21195,6 +20057,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 38.0,
     synonyms: {
       B1: ["die Meinung", "die Sicht"],
     },
@@ -21211,6 +20074,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 41.7,
     synonyms: {
       B1: ["sonst", "im Übrigen"],
     },
@@ -21227,6 +20091,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     synonyms: {
       B1: ["die Rede", "der Vortrag"],
     },
@@ -21243,6 +20108,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     synonyms: {
       B1: ["statt", "anstatt"],
     },
@@ -21259,6 +20125,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     synonyms: {
       B1: ["erstreben", "anpeilen"],
     },
@@ -21275,6 +20142,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.41,
     family: "anweisen",
     synonyms: {
       B1: ["anordnen", "beauftragen"],
@@ -21292,6 +20160,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
     synonyms: {
       B1: ["der Beifall"],
     },
@@ -21308,6 +20177,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.6,
     family: "die Armut",
     synonyms: {
       B1: ["die Not", "die Dürftigkeit"],
@@ -21325,6 +20195,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     synonyms: {
       B1: ["die Überheblichkeit", "der Hochmut"],
     },
@@ -21341,6 +20212,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     synonyms: {
       B1: ["das Atmen"],
     },
@@ -21357,6 +20229,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.7,
     synonyms: {
       B1: ["auffallend", "markant"],
     },
@@ -21373,6 +20246,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     family: "greifen",
     synonyms: {
       B1: ["aufnehmen", "übernehmen"],
@@ -21390,6 +20264,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.5,
     synonyms: {
       B1: ["die Unruhe", "die Nervosität"],
     },
@@ -21406,6 +20281,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     synonyms: {
       B1: ["ehrlich", "offen"],
     },
@@ -21422,6 +20298,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     synonyms: {
       B1: ["die Aufmerksamkeit", "die Sensation"],
     },
@@ -21438,6 +20315,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     synonyms: {
       B1: ["der Kunde", "der Auftraggeber"],
     },
@@ -21454,6 +20332,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.2,
     synonyms: {
       B1: ["zeigen", "haben"],
     },
@@ -21470,6 +20349,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     synonyms: {
       B1: ["kostspielig", "aufwändig"],
     },
@@ -21486,6 +20366,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.01,
     family: "zeigen",
     synonyms: {
       B1: ["hinweisen auf", "darstellen"],
@@ -21504,6 +20385,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 21.4,
     synonyms: {
       B1: ["die Diskussion", "der Streit"],
     },
@@ -21520,6 +20402,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.1,
     family: "ausführen",
     synonyms: {
       B1: ["genau", "detailliert"],
@@ -21537,6 +20420,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.2,
     family: "ausführen",
     synonyms: {
       B1: ["die Durchführung", "die Variante"],
@@ -21554,6 +20438,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     synonyms: {
       B1: ["der Anfang", "die Grundlage"],
     },
@@ -21570,6 +20455,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.75,
     synonyms: {
       B1: ["deutlich", "stark"],
     },
@@ -21586,6 +20472,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.78,
     synonyms: {
       B1: ["ausbalanciert", "harmonisch"],
     },
@@ -21602,6 +20489,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.2,
     family: "ausgleichen",
     synonyms: {
       B1: ["die Kompensation", "die Balance"],
@@ -21619,6 +20507,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     synonyms: {
       B1: ["ertragen", "durchstehen"],
     },
@@ -21635,6 +20524,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     synonyms: {
       B1: ["weglassen", "überspringen"],
     },
@@ -21651,6 +20541,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     synonyms: {
       B1: ["liefern", "übergeben"],
     },
@@ -21667,6 +20558,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.71,
     family: "auslösen",
     synonyms: {
       B1: ["hervorrufen", "bewirken"],
@@ -21684,6 +20576,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     family: "auslösen",
     synonyms: {
       B1: ["der Anlass", "der Grund"],
@@ -21701,6 +20594,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     synonyms: {
       B1: ["die Größe", "das Maß"],
     },
@@ -21717,6 +20611,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     synonyms: {
       B1: ["diesmal", "zur Not"],
     },
@@ -21733,6 +20628,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.6,
     family: "richten",
     synonyms: {
       B1: ["die Orientierung", "die Ausrichtung"],
@@ -21750,6 +20646,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.5,
     synonyms: {
       B1: ["das Gremium", "die Kommission"],
     },
@@ -21766,6 +20663,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.26,
     synonyms: {
       B1: ["ausnutzen", "voll nutzen"],
     },
@@ -21782,6 +20680,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     synonyms: {
       B1: ["erweitern", "vergrößern"],
     },
@@ -21798,6 +20697,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.78,
     synonyms: {
       B1: ["analysieren", "bewerten"],
     },
@@ -21814,6 +20714,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     family: "auswirken",
     synonyms: {
       B1: ["Folgen haben für", "einwirken"],
@@ -21833,6 +20734,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
     synonyms: {
       B1: ["ehren", "prämieren"],
     },
@@ -21849,6 +20751,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     synonyms: {
       B1: ["betreiben", "ausführen"],
     },
@@ -21865,6 +20768,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.5,
     synonyms: {
       B1: ["echt", "glaubwürdig"],
     },
@@ -21881,6 +20785,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.79,
     synonyms: {
       B1: ["die Selbstbestimmung"],
     },
@@ -21897,6 +20802,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     synonyms: {
       B1: ["die Befugnis", "der Einfluss"],
     },
@@ -21913,6 +20819,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     synonyms: {
       B1: ["ungewöhnlich", "besonders"],
     },
@@ -21929,6 +20836,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     synonyms: {
       B1: ["erheblich", "bemerkenswert"],
     },
@@ -21945,6 +20853,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 28.2,
     synonyms: {
       B1: ["berücksichtigen", "überlegen"],
     },
@@ -21961,6 +20870,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     synonyms: {
       B1: ["wichtig", "erheblich"],
     },
@@ -21977,6 +20887,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
     synonyms: {
       B1: ["wichtig", "erheblich"],
     },
@@ -21993,6 +20904,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.0,
     synonyms: {
       B1: ["eingeschränkt", "abhängig"],
     },
@@ -22009,6 +20921,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.5,
     synonyms: {
       B1: ["die Gefahr", "die Drohung"],
     },
@@ -22025,6 +20938,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "beeinträchtigen",
     synonyms: {
       B1: ["stören", "behindern"],
@@ -22042,6 +20956,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     family: "beeinträchtigen",
     synonyms: {
       B1: ["die Einschränkung", "die Störung"],
@@ -22059,6 +20974,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
     synonyms: {
       B1: ["sich beschäftigen mit"],
     },
@@ -22075,6 +20991,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
     synonyms: {
       B1: ["unterstützen", "gutheißen"],
     },
@@ -22091,6 +21008,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.6,
     family: "begegnen",
     synonyms: {
       B1: ["das Treffen", "die Begegnung"],
@@ -22108,6 +21026,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 21.4,
     synonyms: {
       B1: ["berechtigt", "gerechtfertigt"],
     },
@@ -22124,6 +21043,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.0,
     synonyms: {
       B1: ["fördern", "bevorzugen"],
     },
@@ -22140,6 +21060,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     synonyms: {
       B1: ["bestehen auf"],
     },
@@ -22156,6 +21077,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     synonyms: {
       B1: ["umfassen", "enthalten"],
     },
@@ -22172,6 +21094,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 97.7,
     synonyms: {
       B1: ["zum Beispiel"],
     },
@@ -22188,6 +21111,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.7,
     synonyms: {
       B1: ["wie man weiß"],
     },
@@ -22204,6 +21128,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
     synonyms: {
       B1: ["bestärken", "bestätigen"],
     },
@@ -22220,6 +21145,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.8,
     synonyms: {
       B1: ["angehen"],
     },
@@ -22236,6 +21162,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.1,
     family: "legen",
     synonyms: {
       B1: ["beweisen", "reservieren"],
@@ -22253,6 +21180,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.24,
     synonyms: {
       B1: ["erhellen", "betrachten"],
     },
@@ -22269,6 +21197,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     synonyms: {
       B1: ["auffällig", "beachtlich"],
     },
@@ -22285,6 +21214,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.68,
     synonyms: {
       B1: ["die Anstrengung", "die Mühe"],
     },
@@ -22301,6 +21231,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
     synonyms: {
       B1: ["der Zuschauer", "die Zuschauerin"],
       C1: ["der Betrachter", "die Betrachterin"],
@@ -22318,6 +21249,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.4,
     synonyms: {
       B1: ["befugt", "zu Recht"],
       C1: ["legitimiert"],
@@ -22335,6 +21267,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.24,
     synonyms: {
       B1: ["zur Verfügung stellen", "liefern"],
     },
@@ -22351,6 +21284,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.2,
     family: "berücksichtigen",
     synonyms: {
       B1: ["die Beachtung"],
@@ -22368,6 +21302,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     family: "beschleunigen",
     synonyms: {
       B1: ["schneller machen", "vorantreiben"],
@@ -22386,6 +21321,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.98,
     synonyms: {
       B1: ["die Begrenzung", "die Einschränkung"],
     },
@@ -22402,6 +21338,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.55,
     synonyms: {
       B1: ["anklagen", "bezichtigen"],
     },
@@ -22418,6 +21355,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.5,
     family: "beschweren",
     synonyms: {
       B1: ["die Probleme", "die Schmerzen"],
@@ -22436,6 +21374,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.4,
     synonyms: {
       B1: ["das Teil", "das Element"],
       C1: ["die Komponente"],
@@ -22453,6 +21392,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.1,
     family: "bestimmen",
     synonyms: {
       B1: ["die Vorschrift", "der Zweck"],
@@ -22470,6 +21410,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.94,
     synonyms: {
       B1: ["leugnen", "abstreiten"],
       C1: ["anzweifeln"],
@@ -22487,6 +21428,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     synonyms: {
       B1: ["stabil", "dauerhaft"],
       C1: ["unveränderlich"],
@@ -22504,6 +21446,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     family: "betonen",
     synonyms: {
       B1: ["hervorheben", "unterstreichen"],
@@ -22521,6 +21464,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 31.6,
     synonyms: {
       B1: ["betrübt", "beeinträchtigt"],
     },
@@ -22537,6 +21481,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.9,
     synonyms: {
       B1: ["die Teilnahme", "die Mitwirkung"],
     },
@@ -22553,6 +21498,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.0,
     synonyms: {
       B1: ["ausmachen", "sich belaufen auf"],
     },
@@ -22569,6 +21515,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     family: "treffen",
     synonyms: {
       B1: ["angehen", "berühren"],
@@ -22586,6 +21533,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     synonyms: {
       B1: ["erheblich", "bedeutend"],
       C1: ["ansehnlich"],
@@ -22603,6 +21551,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.41,
     synonyms: {
       B1: ["Sorgen machen", "verunsichern"],
       C1: ["alarmieren"],
@@ -22620,6 +21569,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.1,
     family: "beurteilen",
     synonyms: {
       B1: ["bewerten", "einschätzen"],
@@ -22637,6 +21587,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.71,
     family: "beurteilen",
     synonyms: {
       B1: ["die Bewertung", "das Urteil"],
@@ -22654,6 +21605,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     synonyms: {
       B1: ["vorziehen", "begünstigen"],
     },
@@ -22672,6 +21624,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.5,
     family: "bewahren",
     synonyms: {
       B1: ["schützen", "erhalten"],
@@ -22689,6 +21642,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.91,
     synonyms: {
       B1: ["verursachen", "auslösen"],
     },
@@ -22705,6 +21659,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.5,
     family: "bewusst",
     synonyms: {
       B1: ["die Wahrnehmung", "das Wissen"],
@@ -22722,6 +21677,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     family: "bewältigen",
     synonyms: {
       B1: ["meistern", "schaffen"],
@@ -22739,6 +21695,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     family: "bewältigen",
     synonyms: {
       B1: ["das Meistern", "die Verarbeitung"],
@@ -22756,6 +21713,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     synonyms: {
       B1: ["typisch", "kennzeichnend"],
     },
@@ -22770,6 +21728,7 @@ export const B2_Vocabulary = [
     thema: "Wirtschaft",
     level: "B2",
     type: "Word",
+    frequency: 25.7,
     family: "beziehen",
     priority: "Medium",
     favorite: false,
@@ -22787,6 +21746,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 28.8,
     synonyms: {
       B1: ["in Bezug auf", "wegen"],
     },
@@ -22803,6 +21763,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.8,
     family: "die Bilanz",
     synonyms: {
       B1: ["das Fazit", "die Gesamtsumme"],
@@ -22820,6 +21781,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     synonyms: {
       B1: ["verbindlich", "verpflichtend"],
     },
@@ -22836,6 +21798,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 41.7,
     synonyms: {
       B1: ["bisher", "bis jetzt"],
     },
@@ -22852,6 +21815,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     synonyms: {
       B1: ["die Sichtweise", "der Standpunkt"],
     },
@@ -22868,6 +21832,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     synonyms: {
       B1: ["gewalttätig", "grausam"],
       C1: ["rücksichtslos"],
@@ -22885,6 +21850,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.51,
     synonyms: {
       B1: ["amtlich", "formalistisch"],
     },
@@ -22901,6 +21867,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     synonyms: {
       B1: ["beschreiben", "kennzeichnen"],
     },
@@ -22917,6 +21884,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     synonyms: {
       B1: ["typisch", "kennzeichnend"],
     },
@@ -22933,6 +21901,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.28,
     synonyms: {
       B1: ["die Eigenschaft", "das Merkmal"],
     },
@@ -22949,6 +21918,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.98,
     synonyms: {
       B1: ["dauerhaft", "langwierig"],
     },
@@ -22965,6 +21935,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 148,
     synonyms: {
       B1: ["deshalb", "infolgedessen"],
     },
@@ -22981,6 +21952,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     family: "legen",
     synonyms: {
       B1: ["erklären", "erläutern"],
@@ -22999,6 +21971,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.2,
     synonyms: {
       B1: ["bleibend", "beständig"],
     },
@@ -23015,6 +21988,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 33.9,
     synonyms: {
       B1: ["die Diskussion"],
     },
@@ -23031,6 +22005,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.5,
     synonyms: {
       B1: ["die Erklärung", "die Bestimmung"],
     },
@@ -23047,6 +22022,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 33.9,
     synonyms: {
       B1: ["bestimmt", "sicher"],
     },
@@ -23063,6 +22039,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 21.9,
     synonyms: {
       B1: ["bald", "in Kürze"],
     },
@@ -23081,6 +22058,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.0,
     synonyms: {
       B1: ["zeigen", "vorführen"],
       C1: ["veranschaulichen"],
@@ -23098,6 +22076,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
     synonyms: {
       B1: ["die Mentalität", "die Einstellung"],
     },
@@ -23114,6 +22093,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 110,
     synonyms: {
       B1: ["trotzdem", "doch"],
       C1: ["nichtsdestoweniger"],
@@ -23131,6 +22111,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     family: "die Differenz",
     synonyms: {
       B1: ["der Unterschied"],
@@ -23148,6 +22129,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     synonyms: {
       B1: ["die Zwickmühle", "die Zwangslage"],
     },
@@ -23164,6 +22146,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     synonyms: {
       B1: ["der Bereich", "die Ebene"],
     },
@@ -23180,6 +22163,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     synonyms: {
       B1: ["die Zucht", "die Selbstbeherrschung"],
     },
@@ -23196,6 +22180,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     synonyms: {
       B1: ["vorherrschen", "beherrschen"],
     },
@@ -23212,6 +22197,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.76,
     synonyms: {
       B1: ["spektakulär", "eindrucksvoll"],
     },
@@ -23228,6 +22214,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     synonyms: {
       B1: ["radikal", "drakonisch"],
       C1: ["einschneidend"],
@@ -23247,6 +22234,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.91,
     synonyms: {
       B1: ["antreiben", "bedrängen"],
     },
@@ -23263,6 +22251,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 89.1,
     synonyms: {
       B1: ["ohne weiteres", "absolut"],
     },
@@ -23279,6 +22268,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "durchhalten",
     synonyms: {
       B1: ["aushalten", "standhalten"],
@@ -23298,6 +22288,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.8,
     family: "durchsetzen",
     synonyms: {
       B1: ["verwirklichen", "erzwingen"],
@@ -23315,6 +22306,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.91,
     synonyms: {
       B1: ["die Entwicklung", "die Kraft"],
     },
@@ -23331,6 +22323,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     synonyms: {
       B1: ["wirkungsvoll", "leistungsfähig"],
     },
@@ -23347,6 +22340,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     family: "der Ehrgeiz",
     synonyms: {
       B1: ["der Eifer", "das Streben"],
@@ -23364,6 +22358,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.82,
     family: "der Ehrgeiz",
     synonyms: {
       B1: ["strebsam", "zielstrebig"],
@@ -23381,6 +22376,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     synonyms: {
       B1: ["neidisch", "besitzergreifend"],
     },
@@ -23397,6 +22393,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     synonyms: {
       B1: ["merkwürdig", "seltsam"],
       C1: ["kauzig"],
@@ -23414,6 +22411,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     family: "beziehen",
     synonyms: {
       B1: ["einschließen", "mitberücksichtigen"],
@@ -23431,6 +22429,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.8,
     synonyms: {
       B1: ["der Überblick", "die Einsicht"],
     },
@@ -23449,6 +22448,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.94,
     family: "bringen",
     synonyms: {
       B1: ["beitragen", "beisteuern"],
@@ -23466,6 +22466,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     synonyms: {
       B1: ["zuordnen", "sortieren"],
     },
@@ -23482,6 +22483,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     synonyms: {
       B1: ["sich verschärfen"],
     },
@@ -23498,6 +22500,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     family: "einschränken",
     synonyms: {
       B1: ["die Begrenzung", "der Vorbehalt"],
@@ -23515,6 +22518,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.6,
     synonyms: {
       B1: ["genau", "präzise"],
     },
@@ -23531,6 +22535,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     family: "einschätzen",
     synonyms: {
       B1: ["beurteilen", "abschätzen"],
@@ -23548,6 +22553,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.71,
     synonyms: {
       B1: ["parteiisch", "subjektiv"],
       C1: ["voreingenommen"],
@@ -23565,6 +22571,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     family: "empfinden",
     synonyms: {
       B1: ["sensibel", "reizbar"],
@@ -23582,6 +22589,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     synonyms: {
       B1: ["mangelhaft", "falsch"],
     },
@@ -23598,6 +22606,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     synonyms: {
       B1: ["in der Lage", "tauglich"],
     },
@@ -23614,6 +22623,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     synonyms: {
       B1: ["der Einspruch", "der Vorbehalt"],
     },
@@ -23630,6 +22640,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     family: "empfinden",
     synonyms: {
       B1: ["spüren", "fühlen"],
@@ -23648,6 +22659,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.62,
     synonyms: {
       B1: ["erwidern", "antworten"],
     },
@@ -23664,6 +22676,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     synonyms: {
       B1: ["die Gerechtigkeit", "die Redlichkeit"],
     },
@@ -23680,6 +22693,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.5,
     synonyms: {
       B1: ["die Ausdrucksweise", "der Wortlaut"],
     },
@@ -23696,6 +22710,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     synonyms: {
       B1: ["gründlich", "sachkundig"],
       C1: ["stichhaltig"],
@@ -23713,6 +22728,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     synonyms: {
       B1: ["bedrohen", "gefährlich werden"],
     },
@@ -23729,6 +22745,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 70.8,
     family: "entsprechen",
     synonyms: {
       B1: ["passend", "gemäß"],
@@ -23746,6 +22763,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.9,
     synonyms: {
       B1: ["manchmal", "hin und wieder"],
     },
@@ -23762,6 +22780,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.27,
     family: "werfen",
     synonyms: {
       B1: ["entwickeln", "skizzieren"],
@@ -23779,6 +22798,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 38.9,
     synonyms: {
       B1: ["entsprechend", "laut"],
     },
@@ -23795,6 +22815,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
     synonyms: {
       B1: ["nachdrücklich", "beschwörend"],
     },
@@ -23811,6 +22832,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     family: "arbeiten",
     synonyms: {
       B1: ["ausarbeiten", "entwickeln"],
@@ -23828,6 +22850,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.33,
     family: "erschöpfen",
     synonyms: {
       B1: ["ermüden", "aufbrauchen"],
@@ -23845,6 +22868,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.4,
     family: "genehmigen",
     synonyms: {
       B1: ["die Erlaubnis", "die Zulassung"],
@@ -23862,6 +22886,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     synonyms: {
       B1: ["gründlich", "ausführlich"],
       C1: ["intensiv"],
@@ -23879,6 +22904,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.7,
     synonyms: {
       B1: ["übernehmen", "zufallen"],
     },
@@ -23895,6 +22921,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     family: "erschöpfen",
     synonyms: {
       B1: ["die Müdigkeit"],
@@ -23912,6 +22939,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 30.2,
     synonyms: {
       B1: ["allgemein", "im Allgemeinen"],
     },
@@ -23928,6 +22956,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
     synonyms: {
       B1: ["zugeben", "gestehen"],
     },
@@ -23944,6 +22973,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.8,
     synonyms: {
       B1: ["glücklich", "zufrieden"],
     },
@@ -23958,6 +22988,7 @@ export const B2_Vocabulary = [
     thema: "Verwaltung",
     level: "B2",
     type: "Word",
+    frequency: 6.61,
     priority: "Medium",
     favorite: true,
     synonyms: {"B1":["geben","gewähren"]},
@@ -23974,6 +23005,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.5,
     synonyms: {
       B1: ["die Fairness", "die Gleichbehandlung"],
     },
@@ -23990,6 +23022,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.07,
     synonyms: {
       B1: ["begrenzen", "beschränken"],
     },
@@ -24006,6 +23039,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.2,
     synonyms: {
       B1: ["die Verwirklichung"],
     },
@@ -24022,6 +23056,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.5,
     family: "ertragen",
     synonyms: {
       B1: ["aushalten", "erdulden"],
@@ -24039,6 +23074,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     synonyms: {
       B1: ["unbedeutend", "gering"],
     },
@@ -24055,6 +23091,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.75,
     family: "einhalten",
     synonyms: {
       B1: ["befolgen", "beachten"],
@@ -24072,6 +23109,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 23.4,
     synonyms: {
       B1: ["beträchtlich", "bedeutend"],
     },
@@ -24088,6 +23126,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     synonyms: {
       B1: ["sich herausstellen", "sich zeigen"],
     },
@@ -24104,6 +23143,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
     synonyms: {
       B1: ["sozial"],
     },
@@ -24120,6 +23160,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     synonyms: {
       B1: ["halbwegs", "ziemlich"],
       C1: ["leidlich"],
@@ -24137,6 +23178,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.8,
     family: "erkennen",
     synonyms: {
       B1: ["die Einsicht", "die Erfahrung"],
@@ -24154,6 +23196,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
     synonyms: {
       B1: ["die Vergrößerung", "die Ausweitung"],
     },
@@ -24170,6 +23213,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.5,
     synonyms: {
       B1: ["rechtlich", "vorgeschrieben"],
     },
@@ -24186,6 +23230,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     synonyms: {
       B1: ["die Übereinkunft", "die Vereinbarung"],
     },
@@ -24202,6 +23247,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.8,
     synonyms: {
       B1: ["die Krankheit", "das Leiden"],
     },
@@ -24218,6 +23264,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.0,
     synonyms: {
       B1: ["überlegen"],
     },
@@ -24234,6 +23281,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 36.3,
     family: "gestalten",
     synonyms: {
       B1: ["formen", "planen"],
@@ -24251,6 +23299,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     synonyms: {
       B1: ["beginnen", "eröffnen"],
       C1: ["initiieren"],
@@ -24268,6 +23317,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     synonyms: {
       B1: ["die Entlastung", "die Beruhigung"],
     },
@@ -24284,6 +23334,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.2,
     synonyms: {
       B1: ["ansprechen", "nennen"],
     },
@@ -24300,6 +23351,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 27.5,
     family: "gestalten",
     synonyms: {
       B1: ["das Design", "die Form"],
@@ -24317,6 +23369,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.26,
     synonyms: {
       B1: ["verständlich", "einsichtig"],
     },
@@ -24333,6 +23386,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     synonyms: {
       B1: ["erklären", "darlegen"],
     },
@@ -24349,6 +23403,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.0,
     synonyms: {
       B1: ["herstellen", "hervorbringen"],
     },
@@ -24365,6 +23420,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.5,
     synonyms: {
       B1: ["sozusagen", "quasi"],
     },
@@ -24381,6 +23437,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     synonyms: {
       B1: ["eingreifen", "dazwischenreden"],
     },
@@ -24397,6 +23454,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 28.8,
     family: "ermöglichen",
     synonyms: {
       B1: ["möglich machen", "erlauben"],
@@ -24414,6 +23472,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.6,
     family: "erzielen",
     synonyms: {
       B1: ["erreichen", "schaffen"],
@@ -24431,6 +23490,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     synonyms: {
       B1: ["garantieren", "sichern"],
     },
@@ -24447,6 +23507,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     synonyms: {
       B1: ["überzeugend", "vertrauenswürdig"],
     },
@@ -24463,6 +23524,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     synonyms: {
       B1: ["die Chancengleichheit", "die Gleichstellung"],
     },
@@ -24479,6 +23541,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.5,
     synonyms: {
       B1: ["ebenso", "genauso"],
     },
@@ -24495,6 +23558,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     synonyms: {
       B1: ["die Internationalisierung", "die Weltvernetzung"],
     },
@@ -24511,6 +23575,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     synonyms: {
       B1: ["zum Glück", "Gott sei Dank"],
     },
@@ -24527,6 +23592,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
     synonyms: {
       B1: ["schwerwiegend", "erheblich"],
     },
@@ -24543,6 +23609,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 58.9,
     synonyms: {
       B1: ["prinzipiell", "im Prinzip"],
     },
@@ -24559,6 +23626,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 32.4,
     family: "die Haltung",
     synonyms: {
       B1: ["die Einstellung", "die Körperhaltung"],
@@ -24576,6 +23644,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     synonyms: {
       B1: ["beharrlich", "unnachgiebig"],
       C1: ["verbissen"],
@@ -24593,6 +23662,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     family: "herausfordern",
     synonyms: {
       B1: ["fordern", "provozieren"],
@@ -24610,6 +23680,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     family: "stellen",
     synonyms: {
       B1: ["sich zeigen", "sich ergeben"],
@@ -24627,6 +23698,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     synonyms: {
       B1: ["betonen", "unterstreichen"],
     },
@@ -24643,6 +23715,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.24,
     synonyms: {
       B1: ["verursachen", "auslösen"],
       C1: ["heraufbeschwören"],
@@ -24660,6 +23733,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 40.7,
     synonyms: {
       B1: ["dabei", "in diesem Zusammenhang"],
     },
@@ -24676,6 +23750,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 21.4,
     synonyms: {
       B1: ["in Bezug auf", "bezüglich"],
     },
@@ -24692,6 +23767,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 57.5,
     synonyms: {
       B1: ["dagegen", "andererseits"],
     },
@@ -24708,6 +23784,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     synonyms: {
       B1: ["das Hindernis"],
     },
@@ -24724,6 +23801,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 70.8,
     synonyms: {
       B1: ["wenigstens", "schließlich"],
     },
@@ -24740,6 +23818,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     synonyms: {
       B1: ["der Anstoß", "der Antrieb"],
     },
@@ -24756,6 +23835,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 30.2,
     synonyms: {
       B1: ["die Eigeninitiative", "der erste Schritt"],
     },
@@ -24772,6 +23852,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 129,
     synonyms: {
       B1: ["vor allem", "besonders"],
     },
@@ -24788,6 +23869,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 23.4,
     synonyms: {
       B1: ["in dieser Hinsicht", "insoweit"],
     },
@@ -24804,6 +23886,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.17,
     synonyms: {
       B1: ["verstärken", "steigern"],
     },
@@ -24820,6 +23903,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.98,
     synonyms: {
       B1: ["die Absicht", "der Vorsatz"],
     },
@@ -24836,6 +23920,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.8,
     synonyms: {
       B1: ["die Auslegung", "die Deutung"],
     },
@@ -24852,6 +23937,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     synonyms: {
       B1: ["deuten", "auslegen"],
     },
@@ -24868,6 +23954,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.0,
     family: "investieren",
     synonyms: {
       B1: ["anlegen", "einsetzen"],
@@ -24885,6 +23972,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
     synonyms: {
       B1: ["die Geldanlage", "die Anschaffung"],
     },
@@ -24901,6 +23989,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.75,
     synonyms: {
       B1: ["spöttisch", "hintergründig"],
       C1: ["sarkastisch"],
@@ -24918,6 +24007,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     synonyms: {
       B1: ["täuschend", "verwirrend"],
     },
@@ -24934,6 +24024,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     synonyms: {
       B1: ["unwichtig", "belanglos"],
     },
@@ -24950,6 +24041,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 363,
     synonyms: {
       B1: ["aber", "allerdings"],
     },
@@ -24966,6 +24058,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     synonyms: {
       B1: ["charakterisieren", "markieren"],
     },
@@ -24982,6 +24075,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     synonyms: {
       B1: ["das Vorurteil", "das Stereotyp"],
     },
@@ -24998,6 +24092,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
     synonyms: {
       B1: ["die Aufklärung", "die Erklärung"],
     },
@@ -25014,6 +24109,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     synonyms: {
       B1: ["der Maßstab", "das Merkmal"],
     },
@@ -25030,6 +24126,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     synonyms: {
       B1: ["die Auseinandersetzung", "der Zusammenstoß"],
     },
@@ -25046,6 +24143,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.6,
     synonyms: {
       B1: ["genau", "eindeutig"],
       C1: ["handfest"],
@@ -25063,6 +24161,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     synonyms: {
       B1: ["die Übereinstimmung", "die Einigkeit"],
     },
@@ -25079,6 +24178,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.8,
     synonyms: {
       B1: ["folgerichtig", "beharrlich"],
     },
@@ -25095,6 +24195,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     synonyms: {
       B1: ["aufbauend", "hilfreich"],
     },
@@ -25111,6 +24212,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
     synonyms: {
       B1: ["der Zusammenhang", "der Rahmen"],
     },
@@ -25127,6 +24229,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.91,
     synonyms: {
       B1: ["fortlaufend", "ständig"],
     },
@@ -25143,6 +24246,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     synonyms: {
       B1: ["herkömmlich", "üblich"],
       C1: ["althergebracht"],
@@ -25160,6 +24264,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.1,
     synonyms: {
       B1: ["die Aufmerksamkeit"],
     },
@@ -25176,6 +24281,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     synonyms: {
       B1: ["abstimmen", "organisieren"],
     },
@@ -25192,6 +24298,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.5,
     synonyms: {
       B1: ["die Bestechlichkeit"],
     },
@@ -25208,6 +24315,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 23.4,
     synonyms: {
       B1: ["in Zukunft", "zukünftig"],
     },
@@ -25224,6 +24332,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 91.2,
     synonyms: {
       B1: ["nur", "bloß"],
     },
@@ -25240,6 +24349,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     synonyms: {
       B1: ["berechtigt", "rechtmäßig"],
     },
@@ -25256,6 +24366,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     synonyms: {
       B1: ["unterrichten", "beibringen"],
     },
@@ -25272,6 +24383,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.79,
     family: "die Leidenschaft",
     synonyms: {
       B1: ["begeistert", "glühend"],
@@ -25289,6 +24401,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.8,
     synonyms: {
       B1: ["schließlich", "am Ende"],
     },
@@ -25305,6 +24418,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 33.9,
     synonyms: {
       B1: ["schließlich", "am Ende"],
     },
@@ -25321,6 +24435,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     synonyms: {
       B1: ["mildern", "verringern"],
     },
@@ -25337,6 +24452,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     synonyms: {
       B1: ["vernünftig", "folgerichtig"],
     },
@@ -25353,6 +24469,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     synonyms: {
       B1: ["treu", "zuverlässig"],
     },
@@ -25369,1109 +24486,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     synonyms: {
       B1: ["entscheidend", "wichtig"],
     },
-  },
-  {
-    id: 7993,
-    word: "Da bin ich platt",
-    translation: "Well, I am gobsmacked",
-    definition: "Umgangssprachlich: Man ist sehr überrascht.",
-    example: "Du hast gewonnen? Da bin ich platt!",
-    exampleTranslation: "You won? Well, I'm gobsmacked!",
-    thema: "Gefühle",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 7994,
-    word: "Um Gottes willen!",
-    translation: "For heaven's sake!",
-    definition: "Ausruf des Schreckens.",
-    example: "Um Gottes willen, was ist passiert?",
-    exampleTranslation: "For heaven's sake, what happened?",
-    thema: "Gefühle",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Du lieber Himmel!"],
-    },
-  },
-  {
-    id: 7995,
-    word: "Ich lass dich mal in Ruhe",
-    translation: "I will let you get on",
-    definition: "Man beendet freundlich ein Gespräch.",
-    example: "Ich lass dich mal in Ruhe.",
-    exampleTranslation: "I'll let you get on.",
-    thema: "Soziales & Kontakt",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 7996,
-    word: "Halb so wild",
-    translation: "It is not a big deal",
-    definition: "Etwas ist nicht schlimm.",
-    example: "Der Fehler ist halb so wild.",
-    exampleTranslation: "The mistake isn't a big deal.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Nicht so schlimm"],
-    },
-  },
-  {
-    id: 7997,
-    word: "Ich behalte es im Hinterkopf",
-    translation: "I will keep it in mind",
-    definition: "Man merkt sich etwas.",
-    example: "Ich behalte es im Hinterkopf.",
-    exampleTranslation: "I'll keep it in mind.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Ich merke es mir"],
-    },
-  },
-  {
-    id: 7998,
-    word: "Zur Kenntnis genommen",
-    translation: "Noted / Duly noted",
-    definition: "Formelle Bestätigung.",
-    example: "Zur Kenntnis genommen.",
-    exampleTranslation: "Duly noted.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Verstanden"],
-    },
-  },
-  {
-    id: 7999,
-    word: "Ich setze mich gleich dran",
-    translation: "I will get on it right away",
-    definition: "Man beginnt sofort.",
-    example: "Ich setze mich gleich dran.",
-    exampleTranslation: "I'll get on it right away.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8000,
-    word: "Ich will mich nicht festlegen",
-    translation: "I do not want to commit either way",
-    definition: "Man will keine feste Entscheidung treffen.",
-    example: "Ich will mich nicht festlegen.",
-    exampleTranslation: "I don't want to commit either way.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8001,
-    word: "Ich bin da zwiegespalten",
-    translation: "I am torn about that",
-    definition: "Man ist innerlich uneins.",
-    example: "Ich bin da zwiegespalten.",
-    exampleTranslation: "I'm torn about that.",
-    thema: "Denken & Meinung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8002,
-    word: "Ich tendiere eher zu...",
-    translation: "I am leaning more towards...",
-    definition: "Man neigt zu einer Meinung.",
-    example: "Ich tendiere eher zu der ersten Lösung.",
-    exampleTranslation: "I'm leaning more towards the first solution.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8003,
-    word: "Ich sehe das kritisch",
-    translation: "I have my doubts about that",
-    definition: "Man ist skeptisch.",
-    example: "Ich sehe das kritisch.",
-    exampleTranslation: "I have my doubts about that.",
-    thema: "Denken & Meinung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8004,
-    word: "Das kann ich nicht beurteilen",
-    translation: "I am not in a position to judge that",
-    definition: "Man kann nicht urteilen.",
-    example: "Das kann ich nicht beurteilen.",
-    exampleTranslation: "I'm not in a position to judge that.",
-    thema: "Denken & Meinung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8005,
-    word: "Ich lasse mich gern überzeugen",
-    translation: "I am open to being persuaded",
-    definition: "Man ist offen für Argumente.",
-    example: "Ich lasse mich gern überzeugen.",
-    exampleTranslation: "I'm open to being persuaded.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8006,
-    word: "Ich sehe Vor- und Nachteile",
-    translation: "I can see pros and cons",
-    definition: "Man wägt ab.",
-    example: "Ich sehe Vor- und Nachteile.",
-    exampleTranslation: "I can see pros and cons.",
-    thema: "Denken & Meinung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8007,
-    word: "Das muss jeder selbst entscheiden",
-    translation: "That is for each person to decide",
-    definition: "Man überlässt die Entscheidung anderen.",
-    example: "Das muss jeder selbst entscheiden.",
-    exampleTranslation: "That's for each person to decide.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8008,
-    word: "Ich würde es anders machen",
-    translation: "I would do it differently",
-    definition: "Man hat eine andere Idee.",
-    example: "Ich würde es anders machen.",
-    exampleTranslation: "I would do it differently.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8009,
-    word: "Ich sehe das nicht so eng",
-    translation: "I do not take it that seriously",
-    definition: "Man nimmt etwas gelassen.",
-    example: "Ich sehe das nicht so eng.",
-    exampleTranslation: "I don't take it that seriously.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8010,
-    word: "Ich bin der Ansicht, dass...",
-    translation: "I take the view that...",
-    definition: "Formelle Meinungsäußerung.",
-    example: "Ich bin der Ansicht, dass wir handeln müssen.",
-    exampleTranslation: "I take the view that we must act.",
-    thema: "Denken & Meinung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8011,
-    word: "Ich neige dazu, zu glauben, dass...",
-    translation: "I am inclined to believe that...",
-    definition: "Vorsichtige Einschätzung.",
-    example: "Ich neige dazu, zu glauben, dass er unschuldig ist.",
-    exampleTranslation: "I'm inclined to believe he's innocent.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8012,
-    word: "Für mich sieht es so aus, als ob...",
-    translation: "To me it looks as though...",
-    definition: "Man beschreibt einen Eindruck.",
-    example: "Für mich sieht es so aus, als ob er lügt.",
-    exampleTranslation: "To me it looks as though he's lying.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8013,
-    word: "Da habe ich keine feste Meinung",
-    translation: "I do not have a firm opinion on that",
-    definition: "Man hat keine klare Meinung.",
-    example: "Da habe ich keine feste Meinung.",
-    exampleTranslation: "I don't have a firm opinion on that.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8014,
-    word: "Meines Erachtens...",
-    translation: "In my view...",
-    definition: "Formelle Meinungseinleitung.",
-    example: "Meines Erachtens ist das Gesetz unfair.",
-    exampleTranslation: "In my view the law is unfair.",
-    thema: "Denken & Meinung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8015,
-    word: "Tomaten auf den Augen haben",
-    translation: "To be oblivious / not see what's obvious",
-    definition: "Redewendung: Man übersieht etwas Offensichtliches.",
-    example: "Du hast Tomaten auf den Augen, der Schlüssel liegt da!",
-    exampleTranslation: "You're oblivious – the key is right there!",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8016,
-    word: "Ich verstehe nur Bahnhof",
-    translation: "It's all Greek to me",
-    definition: "Redewendung: Man versteht gar nichts.",
-    example: "Bei der Mathematik verstehe ich nur Bahnhof.",
-    exampleTranslation: "In maths I understand absolutely nothing.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Ich verstehe nichts"],
-    },
-  },
-  {
-    id: 8017,
-    word: "Schwein haben",
-    translation: "To be lucky",
-    definition: "Redewendung: Glück haben.",
-    example: "Heute hatte ich wirklich Schwein.",
-    exampleTranslation: "I was really lucky today.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Glück haben"],
-    },
-  },
-  {
-    id: 8018,
-    word: "Ins Fettnäpfchen treten",
-    translation: "To put your foot in it / make a faux pas",
-    definition: "Redewendung: Man macht einen peinlichen Fehler.",
-    example: "Mit dieser Frage bin ich ins Fettnäpfchen getreten.",
-    exampleTranslation: "With that question I put my foot in it.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["einen Fehler machen"],
-    },
-  },
-  {
-    id: 8019,
-    word: "Da liegt der Hund begraben",
-    translation: "That's the crux of it / That's the real problem",
-    definition: "Redewendung: Das ist der eigentliche Kern des Problems.",
-    example: "Da liegt der Hund begraben!",
-    exampleTranslation: "That's the crux of the problem!",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Hier liegt das Problem"],
-    },
-  },
-  {
-    id: 8020,
-    word: "Die Nase voll haben",
-    translation: "To be fed up",
-    definition: "Redewendung: Genug von etwas haben.",
-    example: "Ich habe die Nase voll von dem Lärm.",
-    exampleTranslation: "I'm fed up with the noise.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["genug haben"],
-    },
-  },
-  {
-    id: 8021,
-    word: "Auf dem Schlauch stehen",
-    translation: "To draw a blank / be confused",
-    definition: "Redewendung: Man versteht etwas nicht.",
-    example: "Tut mir leid, ich stehe gerade auf dem Schlauch.",
-    exampleTranslation: "Sorry, I'm drawing a blank right now.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["nicht verstehen"],
-    },
-  },
-  {
-    id: 8022,
-    word: "Um den heißen Brei reden",
-    translation: "To beat around the bush",
-    definition: "Redewendung: Man spricht nicht direkt über das Thema.",
-    example: "Red nicht um den heißen Brei herum!",
-    exampleTranslation: "Don't beat around the bush!",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["nicht zum Punkt kommen"],
-    },
-  },
-  {
-    id: 8023,
-    word: "Null Bock haben",
-    translation: "To not be in the mood / not feel like it",
-    definition: "Umgangssprachlich: Man hat keine Lust.",
-    example: "Ich habe heute null Bock auf Arbeit.",
-    exampleTranslation: "I really don't feel like working today.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["keine Lust haben"],
-    },
-  },
-  {
-    id: 8024,
-    word: "Das ist nicht mein Bier",
-    translation: "Not my problem / Not my business",
-    definition: "Redewendung: Es geht mich nichts an.",
-    example: "Das ist nicht mein Bier.",
-    exampleTranslation: "That's not my problem.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Das geht mich nichts an"],
-    },
-  },
-  {
-    id: 8025,
-    word: "Alles in Butter",
-    translation: "Everything is fine",
-    definition: "Umgangssprachlich: Alles ist gut.",
-    example: "Keine Sorge, bei uns ist alles in Butter.",
-    exampleTranslation: "Don't worry, everything's fine with us.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Alles in Ordnung"],
-    },
-  },
-  {
-    id: 8026,
-    word: "Die Kirche im Dorf lassen",
-    translation: "To not get carried away / keep it in proportion",
-    definition: "Redewendung: Man übertreibt nicht.",
-    example: "Lassen wir die Kirche im Dorf, es ist nur ein kleiner Fehler.",
-    exampleTranslation:
-      "Let's keep things in proportion; it's only a small mistake.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8027,
-    word: "Da steppt der Bär",
-    translation: "That is where the party is",
-    definition: "Redewendung: Dort ist viel los.",
-    example: "Am Samstag steppt hier der Bär.",
-    exampleTranslation: "On Saturday this place will be buzzing.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8028,
-    word: "Ich glaube, mein Schwein pfeift",
-    translation: "I cannot believe what I am seeing",
-    definition: "Redewendung der Überraschung.",
-    example: "Ich glaube, mein Schwein pfeift! Das ist ein Wunder.",
-    exampleTranslation: "I can't believe my eyes! It's a miracle.",
-    thema: "Gefühle",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8029,
-    word: "Das ist nur ein Katzensprung",
-    translation: "It is only a stone's throw away",
-    definition: "Redewendung: Etwas ist sehr nah.",
-    example: "Bis zum Bahnhof ist es nur ein Katzensprung.",
-    exampleTranslation: "It's only a stone's throw to the station.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8030,
-    word: "Aus einer Mücke einen Elefanten machen",
-    translation: "To make a mountain out of a molehill",
-    definition: "Redewendung: Man übertreibt ein kleines Problem.",
-    example: "Mach doch aus einer Mücke keinen Elefanten!",
-    exampleTranslation: "Don't make a mountain out of a molehill!",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8031,
-    word: "Den Nagel auf den Kopf treffen",
-    translation: "To hit the nail on the head",
-    definition: "Redewendung: Man trifft genau den Punkt.",
-    example: "Mit deiner Antwort hast du den Nagel auf den Kopf getroffen.",
-    exampleTranslation: "With your answer you hit the nail on the head.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8032,
-    word: "Das Blaue vom Himmel versprechen",
-    translation: "To promise the moon",
-    definition: "Redewendung: Man macht unrealistische Versprechen.",
-    example: "Der Politiker hat das Blaue vom Himmel versprochen.",
-    exampleTranslation: "The politician promised the moon.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8033,
-    word: "Sich zum Affen machen",
-    translation: "To make a fool of yourself",
-    definition: "Redewendung: Man blamiert sich.",
-    example: "Ich will mich nicht zum Affen machen.",
-    exampleTranslation: "I don't want to make a fool of myself.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8034,
-    word: "Da haben wir den Salat",
-    translation: "Now we are in a mess",
-    definition: "Redewendung: Es gibt Probleme.",
-    example: "Das Auto ist kaputt – da haben wir den Salat!",
-    exampleTranslation: "The car is broken – now we're in a mess!",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8035,
-    word: "Butter bei die Fische",
-    translation: "Get to the point / out with it",
-    definition: "Redewendung: Komm zur Sache.",
-    example: "Jetzt aber Butter bei die Fische!",
-    exampleTranslation: "Now come on, get to the point!",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8036,
-    word: "Auf dem Holzweg sein",
-    translation: "To be barking up the wrong tree",
-    definition: "Redewendung: Man irrt sich.",
-    example: "Da bist du auf dem Holzweg.",
-    exampleTranslation: "You're barking up the wrong tree there.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8037,
-    word: "Die Katze im Sack kaufen",
-    translation: "To buy something sight unseen",
-    definition: "Redewendung: Man kauft etwas ungeprüft.",
-    example: "Ich möchte nicht die Katze im Sack kaufen.",
-    exampleTranslation: "I don't want to buy a pig in a poke.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8038,
-    word: "Einen Zahn zulegen",
-    translation: "To get a move on / speed up",
-    definition: "Redewendung: Man soll schneller werden.",
-    example: "Leg einen Zahn zu, sonst verpassen wir den Zug!",
-    exampleTranslation: "Get a move on, or we'll miss the train!",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["sich beeilen"],
-    },
-  },
-  {
-    id: 8039,
-    word: "Das ist Jacke wie Hose",
-    translation: "It makes no difference either way",
-    definition: "Redewendung: Es ist egal.",
-    example: "Ob rot oder blau, das ist Jacke wie Hose.",
-    exampleTranslation: "Red or blue, it makes no difference.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Das ist egal"],
-    },
-  },
-  {
-    id: 8040,
-    word: "Eine lange Leitung haben",
-    translation: "To be slow on the uptake",
-    definition: "Redewendung: Man versteht langsam.",
-    example: "Er hat eine lange Leitung.",
-    exampleTranslation: "He's slow on the uptake.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8041,
-    word: "Es ist mir schnuppe",
-    translation: "I could not care less",
-    definition: "Umgangssprachlich: Es ist egal.",
-    example: "Das ist mir schnuppe.",
-    exampleTranslation: "I couldn't care less.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Es ist mir egal"],
-    },
-  },
-  {
-    id: 8042,
-    word: "Den Faden verlieren",
-    translation: "To lose your train of thought",
-    definition: "Redewendung: Man weiß nicht mehr, was man sagen wollte.",
-    example: "Ich habe den Faden verloren.",
-    exampleTranslation: "I've lost my train of thought.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8043,
-    word: "Auf Wolke sieben schweben",
-    translation: "To be on cloud nine",
-    definition: "Redewendung: Man ist sehr glücklich.",
-    example: "Seit der Hochzeit schwebt sie auf Wolke sieben.",
-    exampleTranslation: "Since the wedding she's been on cloud nine.",
-    thema: "Gefühle",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8044,
-    word: "Das kommt mir spanisch vor",
-    translation: "That seems fishy to me",
-    definition: "Redewendung: Etwas wirkt verdächtig.",
-    example: "Dieses Angebot kommt mir spanisch vor.",
-    exampleTranslation: "This offer seems fishy to me.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8045,
-    word: "Das ist ein Klacks",
-    translation: "That is a piece of cake",
-    definition: "Umgangssprachlich: Etwas ist ganz leicht.",
-    example: "Die Aufgabe ist ein Klacks.",
-    exampleTranslation: "The task is a piece of cake.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Das ist ganz einfach"],
-    },
-  },
-  {
-    id: 8046,
-    word: "Hals- und Beinbruch!",
-    translation: "Break a leg!",
-    definition: "Glückwunsch vor einer Prüfung oder Aufführung.",
-    example: "Hals- und Beinbruch für heute Abend!",
-    exampleTranslation: "Break a leg for tonight!",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Viel Glück!"],
-    },
-  },
-  {
-    id: 8047,
-    word: "Ich drücke ein Auge zu",
-    translation: "I will turn a blind eye",
-    definition: "Redewendung: Man übersieht einen kleinen Fehler.",
-    example: "Diesmal drücke ich ein Auge zu.",
-    exampleTranslation: "This time I'll turn a blind eye.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8048,
-    word: "Das steht in den Sternen",
-    translation: "That is anyone's guess",
-    definition: "Redewendung: Das ist ungewiss.",
-    example: "Ob wir umziehen, steht noch in den Sternen.",
-    exampleTranslation: "Whether we move is anyone's guess.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8049,
-    word: "Er ist auf Zack",
-    translation: "He is on the ball",
-    definition: "Umgangssprachlich: Er ist aufmerksam und fit.",
-    example: "Unser neuer Kollege ist wirklich auf Zack.",
-    exampleTranslation: "Our new colleague is really on the ball.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8050,
-    word: "Das ist mir über den Kopf gewachsen",
-    translation: "It has got on top of me",
-    definition: "Redewendung: Etwas ist zu viel geworden.",
-    example: "Die Arbeit ist mir über den Kopf gewachsen.",
-    exampleTranslation: "The work has got on top of me.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8051,
-    word: "Das ist kalter Kaffee",
-    translation: "That is old news",
-    definition: "Redewendung: Etwas ist längst bekannt.",
-    example: "Diese Nachricht ist kalter Kaffee.",
-    exampleTranslation: "That news is old hat.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Das ist überholt"],
-    },
-  },
-  {
-    id: 8052,
-    word: "Etwas auf die lange Bank schieben",
-    translation: "To keep putting something off",
-    definition: "Redewendung: Man verschiebt etwas immer wieder.",
-    example: "Schieb den Zahnarzt nicht auf die lange Bank!",
-    exampleTranslation: "Don't keep putting off the dentist!",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["etwas aufschieben"],
-    },
-  },
-  {
-    id: 8053,
-    word: "Das Handtuch werfen",
-    translation: "To throw in the towel",
-    definition: "Redewendung: Man gibt auf.",
-    example: "Nach drei Jahren warf er das Handtuch.",
-    exampleTranslation: "After three years he threw in the towel.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["aufgeben"],
-    },
-  },
-  {
-    id: 8054,
-    word: "Das ist nicht das Gelbe vom Ei",
-    translation: "It is not exactly ideal",
-    definition: "Redewendung: Etwas ist nicht ideal.",
-    example: "Die Lösung ist nicht das Gelbe vom Ei.",
-    exampleTranslation: "The solution isn't exactly ideal.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8055,
-    word: "Da ist der Wurm drin",
-    translation: "There is something wrong with it",
-    definition: "Redewendung: Etwas funktioniert nicht richtig.",
-    example: "Im Plan ist der Wurm drin.",
-    exampleTranslation: "There's something wrong with the plan.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8056,
-    word: "Zwei Fliegen mit einer Klappe schlagen",
-    translation: "To kill two birds with one stone",
-    definition: "Redewendung: Zwei Ziele mit einer Handlung erreichen.",
-    example: "Mit der Reise schlagen wir zwei Fliegen mit einer Klappe.",
-    exampleTranslation: "With the trip we kill two birds with one stone.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["zwei Dinge auf einmal erledigen"],
-    },
-  },
-  {
-    id: 8057,
-    word: "Den Kopf in den Sand stecken",
-    translation: "To bury your head in the sand",
-    definition: "Redewendung: Man ignoriert ein Problem.",
-    example: "Steck nicht den Kopf in den Sand!",
-    exampleTranslation: "Don't bury your head in the sand!",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8058,
-    word: "Jemandem auf den Keks gehen",
-    translation: "To get on someone's nerves",
-    definition: "Umgangssprachlich: Jemanden nerven.",
-    example: "Sein Lärm geht mir auf den Keks.",
-    exampleTranslation: "His noise gets on my nerves.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["jdn. nerven"],
-    },
-  },
-  {
-    id: 8059,
-    word: "Jemanden auf die Palme bringen",
-    translation: "To drive someone up the wall",
-    definition: "Redewendung: Jemanden wütend machen.",
-    example: "Das Warten bringt mich auf die Palme.",
-    exampleTranslation: "The waiting is driving me up the wall.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["jdn. wütend machen"],
-    },
-  },
-  {
-    id: 8060,
-    word: "Das Kind mit dem Bade ausschütten",
-    translation: "To throw the baby out with the bathwater",
-    definition: "Redewendung: Man übertreibt beim Aussortieren.",
-    example: "Wir sollten nicht das Kind mit dem Bade ausschütten.",
-    exampleTranslation: "We shouldn't throw the baby out with the bathwater.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8061,
-    word: "Jemandem reinen Wein einschenken",
-    translation: "To be straight with someone",
-    definition: "Redewendung: Jemandem die Wahrheit sagen.",
-    example: "Ich muss dir reinen Wein einschenken.",
-    exampleTranslation: "I have to be straight with you.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8062,
-    word: "Zwei linke Hände haben",
-    translation: "To be all thumbs",
-    definition: "Redewendung: Man ist handwerklich ungeschickt.",
-    example: "Beim Basteln habe ich zwei linke Hände.",
-    exampleTranslation: "When it comes to crafts I'm all thumbs.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8063,
-    word: "Jemanden um den kleinen Finger wickeln",
-    translation: "To wrap someone around your little finger",
-    definition: "Redewendung: Jemanden leicht beeinflussen.",
-    example: "Sie wickelt ihren Vater um den kleinen Finger.",
-    exampleTranslation: "She wraps her father around her little finger.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8064,
-    word: "Sich ins Zeug legen",
-    translation: "To really put your back into it",
-    definition: "Redewendung: Man strengt sich sehr an.",
-    example: "Wir müssen uns ins Zeug legen.",
-    exampleTranslation: "We have to put our backs into it.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8065,
-    word: "Im Endeffekt",
-    translation: "At the end of the day",
-    definition: "Zusammenfassende Wendung.",
-    example: "Im Endeffekt ist es egal.",
-    exampleTranslation: "At the end of the day it doesn't matter.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Letzten Endes"],
-    },
-  },
-  {
-    id: 8066,
-    word: "Wenn du so willst",
-    translation: "If you want to put it that way",
-    definition: "Man stimmt eingeschränkt zu.",
-    example: "Es ist Zufall, wenn du so willst.",
-    exampleTranslation: "It's chance, if you want to put it that way.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8067,
-    word: "So gesehen",
-    translation: "Looked at that way",
-    definition: "Man nennt eine Perspektive.",
-    example: "So gesehen hast du recht.",
-    exampleTranslation: "Looked at that way, you're right.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Aus dieser Sicht"],
-    },
-  },
-  {
-    id: 8068,
-    word: "Das Ding ist...",
-    translation: "The thing is...",
-    definition: "Einleitung einer Erklärung.",
-    example: "Das Ding ist: Wir haben kein Geld.",
-    exampleTranslation: "The thing is: we have no money.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8069,
-    word: "Wie dem auch sei",
-    translation: "Be that as it may",
-    definition: "Man beendet eine Diskussion.",
-    example: "Wie dem auch sei, wir müssen gehen.",
-    exampleTranslation: "Be that as it may, we have to go.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Wie auch immer"],
-    },
-  },
-  {
-    id: 8070,
-    word: "Zum einen... zum anderen...",
-    translation: "For one thing... for another...",
-    definition: "Aufzählung von Argumenten.",
-    example: "Zum einen ist es teuer, zum anderen weit weg.",
-    exampleTranslation:
-      "For one thing it's expensive, for another it's far away.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
   },
   {
     id: 8071,
@@ -26485,1927 +24503,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 23.4,
     synonyms: {
       B1: ["oder genauer"],
-    },
-  },
-  {
-    id: 8072,
-    word: "Im Großen und Ganzen",
-    translation: "On the whole / By and large",
-    definition: "Allgemein gesagt.",
-    example: "Im Großen und Ganzen bin ich zufrieden.",
-    exampleTranslation: "On the whole I'm satisfied.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Insgesamt"],
-    },
-  },
-  {
-    id: 8073,
-    word: "Kommen wir zurück zum Thema",
-    translation: "Let us get back to the topic",
-    definition: "Zurück zum Thema.",
-    example: "Kommen wir zurück zum Thema.",
-    exampleTranslation: "Let's get back to the topic.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8074,
-    word: "Ganz zu schweigen von...",
-    translation: "Not to mention...",
-    definition: "Man ergänzt etwas Stärkeres.",
-    example: "Er hat keine Zeit, ganz zu schweigen von Geld.",
-    exampleTranslation: "He has no time, not to mention money.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Geschweige denn..."],
-    },
-  },
-  {
-    id: 8075,
-    word: "Wo wir gerade davon sprechen",
-    translation: "While we are on the subject",
-    definition: "Zusatzbemerkung.",
-    example: "Wo wir gerade davon sprechen: Hast du Karten?",
-    exampleTranslation: "While we're on the subject: do you have tickets?",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8076,
-    word: "Anders gesagt",
-    translation: "Put another way",
-    definition: "Umformulierung.",
-    example: "Anders gesagt: Wir haben ein Problem.",
-    exampleTranslation: "Put another way: we have a problem.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Mit anderen Worten"],
-    },
-  },
-  {
-    id: 8077,
-    word: "Nebenbei bemerkt",
-    translation: "Incidentally",
-    definition: "Beiläufige Bemerkung.",
-    example: "Nebenbei bemerkt, ich ziehe um.",
-    exampleTranslation: "Incidentally, I'm moving.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Übrigens"],
-    },
-  },
-  {
-    id: 8078,
-    word: "Darüber hinaus",
-    translation: "What is more",
-    definition: "Zusätzlicher Punkt.",
-    example: "Darüber hinaus gibt es ein Problem.",
-    exampleTranslation: "What is more, there is a problem.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Außerdem"],
-    },
-  },
-  {
-    id: 8079,
-    word: "Im Gegensatz dazu",
-    translation: "By contrast",
-    definition: "Gegensatz.",
-    example: "Im Gegensatz dazu ist der Süden warm.",
-    exampleTranslation: "By contrast, the south is warm.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8080,
-    word: "Das führt mich zu...",
-    translation: "That brings me to...",
-    definition: "Überleitung.",
-    example: "Das führt mich zu einer anderen Frage.",
-    exampleTranslation: "That brings me to another question.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8081,
-    word: "Um darauf zurückzukommen...",
-    translation: "To come back to that...",
-    definition: "Rückbezug.",
-    example: "Um darauf zurückzukommen: Wir haben wenig Zeit.",
-    exampleTranslation: "To come back to that: we have little time.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8082,
-    word: "Wie bereits erwähnt",
-    translation: "As already mentioned",
-    definition: "Verweis auf Gesagtes.",
-    example: "Wie bereits erwähnt, bleibt das Büro zu.",
-    exampleTranslation: "As already mentioned, the office stays closed.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Wie schon gesagt"],
-    },
-  },
-  {
-    id: 8083,
-    word: "Und zwar...",
-    translation: "And specifically...",
-    definition: "Präzisierung.",
-    example: "Er kommt morgen, und zwar um neun.",
-    exampleTranslation: "He's coming tomorrow, at nine to be exact.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Nämlich..."],
-    },
-  },
-  {
-    id: 8084,
-    word: "Nicht nur das...",
-    translation: "Not only that...",
-    definition: "Zusatz.",
-    example: "Nicht nur das, er ist auch freundlich.",
-    exampleTranslation: "Not only that, he's also friendly.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8085,
-    word: "Hinzu kommt, dass...",
-    translation: "On top of that...",
-    definition: "Zusatzargument.",
-    example: "Hinzu kommt, dass es teuer ist.",
-    exampleTranslation: "On top of that, it's expensive.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8086,
-    word: "Genauer gesagt",
-    translation: "More precisely",
-    definition: "Präzisierung.",
-    example: "Genauer gesagt, es war gestern.",
-    exampleTranslation: "More precisely, it was yesterday.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Präziser gesagt"],
-    },
-  },
-  {
-    id: 8087,
-    word: "Im Grunde genommen",
-    translation: "Basically / When it comes down to it",
-    definition: "Im Kern.",
-    example: "Im Grunde genommen stimmt das.",
-    exampleTranslation: "Basically, that's true.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Im Grunde"],
-    },
-  },
-  {
-    id: 8088,
-    word: "Um ein Beispiel zu nennen...",
-    translation: "To give an example...",
-    definition: "Beispiel einleiten.",
-    example: "Um ein Beispiel zu nennen: Berlin.",
-    exampleTranslation: "To give an example: Berlin.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Zum Beispiel..."],
-    },
-  },
-  {
-    id: 8089,
-    word: "Zusammenfassend gesagt",
-    translation: "To sum up",
-    definition: "Zusammenfassung.",
-    example: "Zusammenfassend gesagt: Es ist gut.",
-    exampleTranslation: "To sum up: it's good.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Zusammengefasst"],
-    },
-  },
-  {
-    id: 8090,
-    word: "Um es auf den Punkt zu bringen...",
-    translation: "To put it in a nutshell...",
-    definition: "Auf den Punkt.",
-    example: "Um es auf den Punkt zu bringen: Wir brauchen Hilfe.",
-    exampleTranslation: "To put it in a nutshell: we need help.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Kurz gesagt..."],
-    },
-  },
-  {
-    id: 8091,
-    word: "Letzten Endes",
-    translation: "When all is said and done",
-    definition: "Schlussfolgerung.",
-    example: "Letzten Endes entscheidest du.",
-    exampleTranslation: "When all is said and done, you decide.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Schließlich"],
-    },
-  },
-  {
-    id: 8092,
-    word: "Um das Ganze abzurunden...",
-    translation: "To round things off...",
-    definition: "Abschlusswort.",
-    example: "Um das Ganze abzurunden, gibt es Kuchen.",
-    exampleTranslation: "To round things off, there's cake.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8093,
-    word: "So viel dazu",
-    translation: "So much for that",
-    definition: "Thema abschließen.",
-    example: "So viel dazu.",
-    exampleTranslation: "So much for that.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Das war es dazu"],
-    },
-  },
-  {
-    id: 8094,
-    word: "Bevor ich es vergesse...",
-    translation: "Before I forget...",
-    definition: "Man erinnert sich.",
-    example: "Bevor ich es vergesse: Ich komme später.",
-    exampleTranslation: "Before I forget: I'll come later.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8095,
-    word: "Ich komme gleich darauf zurück",
-    translation: "I will come back to that in a moment",
-    definition: "Man verschiebt eine Antwort.",
-    example: "Ich komme gleich darauf zurück.",
-    exampleTranslation: "I'll come back to that in a moment.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8096,
-    word: "Wenn ich kurz einhaken darf...",
-    translation: "If I could just jump in for a second...",
-    definition: "Höflich unterbrechen.",
-    example: "Wenn ich kurz einhaken darf: Das stimmt nicht.",
-    exampleTranslation: "If I may jump in: that's not right.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8097,
-    word: "Dem kann ich nur zustimmen",
-    translation: "I can only agree with that",
-    definition: "Formelle Zustimmung.",
-    example: "Dem kann ich nur zustimmen.",
-    exampleTranslation: "I can only agree with that.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8098,
-    word: "Da ist was dran",
-    translation: "There is something to that",
-    definition: "Teilzustimmung.",
-    example: "Da ist was dran.",
-    exampleTranslation: "There's something to that.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Das stimmt zum Teil"],
-    },
-  },
-  {
-    id: 8099,
-    word: "Das würde ich so nicht sagen",
-    translation: "I would not put it that way",
-    definition: "Höflicher Widerspruch.",
-    example: "Das würde ich so nicht sagen.",
-    exampleTranslation: "I wouldn't put it that way.",
-    thema: "Denken & Meinung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8100,
-    word: "Da muss ich widersprechen",
-    translation: "I have to disagree there",
-    definition: "Höflicher Widerspruch.",
-    example: "Da muss ich widersprechen.",
-    exampleTranslation: "I have to disagree there.",
-    thema: "Denken & Meinung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8101,
-    word: "Da gehe ich mit",
-    translation: "I am on board with that",
-    definition: "Zustimmung.",
-    example: "Da gehe ich mit.",
-    exampleTranslation: "I'm on board with that.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Da stimme ich zu"],
-    },
-  },
-  {
-    id: 8102,
-    word: "Das kann man so sehen",
-    translation: "You could see it that way",
-    definition: "Man akzeptiert eine Sichtweise.",
-    example: "Das kann man so sehen.",
-    exampleTranslation: "You could see it that way.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8103,
-    word: "Das ist Ansichtssache",
-    translation: "That is a matter of opinion",
-    definition: "Meinungssache.",
-    example: "Das ist Ansichtssache.",
-    exampleTranslation: "That's a matter of opinion.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Das ist eine Frage der Sichtweise"],
-    },
-  },
-  {
-    id: 8104,
-    word: "Das leuchtet mir ein",
-    translation: "That makes sense to me",
-    definition: "Man versteht ein Argument.",
-    example: "Das leuchtet mir ein.",
-    exampleTranslation: "That makes sense to me.",
-    thema: "Denken & Meinung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Das verstehe ich"],
-    },
-  },
-  {
-    id: 8105,
-    word: "Da hast du nicht ganz unrecht",
-    translation: "You are not entirely wrong there",
-    definition: "Teilzustimmung.",
-    example: "Da hast du nicht ganz unrecht.",
-    exampleTranslation: "You're not entirely wrong there.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8106,
-    word: "Genau meine Rede!",
-    translation: "Exactly what I have been saying",
-    definition: "Starke Zustimmung.",
-    example: "Genau meine Rede!",
-    exampleTranslation: "Exactly what I've been saying!",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Das sage ich auch!"],
-    },
-  },
-  {
-    id: 8107,
-    word: "Damit kann ich leben",
-    translation: "I can live with that",
-    definition: "Man akzeptiert.",
-    example: "Damit kann ich leben.",
-    exampleTranslation: "I can live with that.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Damit bin ich einverstanden"],
-    },
-  },
-  {
-    id: 8108,
-    word: "Ich bin da skeptisch",
-    translation: "I am sceptical about that",
-    definition: "Zweifel.",
-    example: "Ich bin da skeptisch.",
-    exampleTranslation: "I'm sceptical about that.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8109,
-    word: "Das überzeugt mich nicht",
-    translation: "That does not convince me",
-    definition: "Man bleibt skeptisch.",
-    example: "Das überzeugt mich nicht.",
-    exampleTranslation: "That doesn't convince me.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8110,
-    word: "Da hast du was falsch verstanden",
-    translation: "You have misunderstood something there",
-    definition: "Man korrigiert.",
-    example: "Da hast du was falsch verstanden.",
-    exampleTranslation: "You've misunderstood something there.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8111,
-    word: "Da gehen die Meinungen auseinander",
-    translation: "Opinions differ on that",
-    definition: "Uneinigkeit.",
-    example: "Da gehen die Meinungen auseinander.",
-    exampleTranslation: "Opinions differ on that.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8112,
-    word: "Da lässt sich drüber streiten",
-    translation: "That is debatable",
-    definition: "Strittig.",
-    example: "Da lässt sich drüber streiten.",
-    exampleTranslation: "That's debatable.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8113,
-    word: "Einigen wir uns darauf",
-    translation: "Let us settle on that",
-    definition: "Kompromiss.",
-    example: "Einigen wir uns darauf.",
-    exampleTranslation: "Let's settle on that.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8114,
-    word: "Ich bleibe bei meiner Meinung",
-    translation: "I am sticking to my view",
-    definition: "Man hält an der Meinung fest.",
-    example: "Ich bleibe bei meiner Meinung.",
-    exampleTranslation: "I'm sticking to my view.",
-    thema: "Denken & Meinung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8115,
-    word: "Ich wäre dir sehr dankbar, wenn...",
-    translation: "I would be really grateful if...",
-    definition: "Höfliche Bitte.",
-    example: "Ich wäre dir sehr dankbar, wenn du kommen könntest.",
-    exampleTranslation: "I'd be very grateful if you could come.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8116,
-    word: "Leider muss ich Ihnen mitteilen, dass...",
-    translation: "I regret to inform you that...",
-    definition: "Formeller Brief- oder Mailanfang.",
-    example: "Leider muss ich Ihnen mitteilen, dass die Stelle besetzt ist.",
-    exampleTranslation:
-      "I regret to inform you that the position has been filled.",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8117,
-    word: "Ich setze dich in Kopie",
-    translation: "I will copy you in",
-    definition: "Man sendet eine Kopie.",
-    example: "Ich setze dich in Kopie.",
-    exampleTranslation: "I'll copy you in.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8118,
-    word: "Was erwarten Sie von uns?",
-    translation: "What do you expect from us?",
-    definition: "Frage im Vorstellungsgespräch.",
-    example: "Was erwarten Sie von uns?",
-    exampleTranslation: "What do you expect from us?",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8119,
-    word: "Ich komme auf Ihre E-Mail zurück",
-    translation: "I am following up on your email",
-    definition: "Bezug auf eine Mail.",
-    example: "Ich komme auf Ihre E-Mail zurück.",
-    exampleTranslation: "I'm following up on your email.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8120,
-    word: "Hiermit bewerbe ich mich um die Stelle als...",
-    translation: "I am hereby applying for the position of...",
-    definition: "Anfang einer Bewerbung.",
-    example: "Hiermit bewerbe ich mich um die Stelle als Verkäufer.",
-    exampleTranslation: "I am hereby applying for the position of salesperson.",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8121,
-    word: "Wann kann ich mit einer Antwort rechnen?",
-    translation: "When can I expect to hear back?",
-    definition: "Nachfrage zur Bewerbung.",
-    example: "Wann kann ich mit einer Antwort rechnen?",
-    exampleTranslation: "When can I expect to hear back?",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8122,
-    word: "Ich fasse kurz zusammen",
-    translation: "Let me quickly summarise",
-    definition: "Zusammenfassung in einer Besprechung.",
-    example: "Ich fasse kurz zusammen.",
-    exampleTranslation: "Let me quickly summarise.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8123,
-    word: "Darf ich kurz etwas ergänzen?",
-    translation: "May I add something briefly?",
-    definition: "Höfliche Ergänzung.",
-    example: "Darf ich kurz etwas ergänzen?",
-    exampleTranslation: "May I add something briefly?",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8124,
-    word: "Ich hätte da eine Anmerkung",
-    translation: "I have a comment on that",
-    definition: "Wortmeldung.",
-    example: "Ich hätte da eine Anmerkung.",
-    exampleTranslation: "I have a comment on that.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8125,
-    word: "Kommen wir zum nächsten Punkt",
-    translation: "Let us move on to the next point",
-    definition: "Besprechung.",
-    example: "Kommen wir zum nächsten Punkt.",
-    exampleTranslation: "Let's move on to the next point.",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8126,
-    word: "Das können wir später klären",
-    translation: "We can sort that out later",
-    definition: "Thema verschieben.",
-    example: "Das können wir später klären.",
-    exampleTranslation: "We can sort that out later.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8127,
-    word: "Das führt jetzt zu weit",
-    translation: "That is taking us too far off topic",
-    definition: "Thema abgrenzen.",
-    example: "Das führt jetzt zu weit.",
-    exampleTranslation: "That's taking us too far off topic.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8128,
-    word: "Das hat für mich Priorität",
-    translation: "That is a priority for me",
-    definition: "Priorität setzen.",
-    example: "Das hat für mich Priorität.",
-    exampleTranslation: "That's a priority for me.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8129,
-    word: "Wie ist der Stand?",
-    translation: "Where do things stand?",
-    definition: "Frage nach dem Fortschritt.",
-    example: "Wie ist der Stand?",
-    exampleTranslation: "Where do things stand?",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8130,
-    word: "Ich freue mich auf die Zusammenarbeit",
-    translation: "I look forward to working together",
-    definition: "Formelle Höflichkeit.",
-    example: "Ich freue mich auf die Zusammenarbeit.",
-    exampleTranslation: "I look forward to working together.",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8131,
-    word: "Ich bringe Erfahrung in dem Bereich mit",
-    translation: "I bring experience in that area",
-    definition: "Vorstellungsgespräch.",
-    example: "Ich bringe Erfahrung in dem Bereich mit.",
-    exampleTranslation: "I bring experience in that area.",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8132,
-    word: "Was sind Ihre Stärken?",
-    translation: "What are your strengths?",
-    definition: "Frage im Vorstellungsgespräch.",
-    example: "Was sind Ihre Stärken?",
-    exampleTranslation: "What are your strengths?",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8133,
-    word: "Warum wollen Sie zu uns?",
-    translation: "Why do you want to join us?",
-    definition: "Frage im Vorstellungsgespräch.",
-    example: "Warum wollen Sie zu uns?",
-    exampleTranslation: "Why do you want to join us?",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8134,
-    word: "Ich passe gut ins Team",
-    translation: "I am a good fit for the team",
-    definition: "Vorstellungsgespräch.",
-    example: "Ich passe gut ins Team.",
-    exampleTranslation: "I'm a good fit for the team.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8135,
-    word: "Ich kündige zum Monatsende",
-    translation: "I am resigning effective at the end of the month",
-    definition: "Kündigung.",
-    example: "Ich kündige zum Monatsende.",
-    exampleTranslation: "I'm resigning effective at the end of the month.",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8136,
-    word: "Wer macht das Protokoll?",
-    translation: "Who is taking the minutes?",
-    definition: "Besprechung.",
-    example: "Wer macht das Protokoll?",
-    exampleTranslation: "Who is taking the minutes?",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8137,
-    word: "Wir sind über der Zeit",
-    translation: "We are over time",
-    definition: "Zeitüberschreitung.",
-    example: "Wir sind über der Zeit.",
-    exampleTranslation: "We're over time.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8138,
-    word: "Damit wären wir durch",
-    translation: "That covers everything",
-    definition: "Besprechungsende.",
-    example: "Damit wären wir durch.",
-    exampleTranslation: "That covers everything.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8139,
-    word: "Ich schicke die Unterlagen nach",
-    translation: "I will send the documents afterwards",
-    definition: "Nachreichen.",
-    example: "Ich schicke die Unterlagen nach.",
-    exampleTranslation: "I'll send the documents afterwards.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8140,
-    word: "Lass uns das offline besprechen",
-    translation: "Let us take this offline",
-    definition: "Gespräch verlagern.",
-    example: "Lass uns das offline besprechen.",
-    exampleTranslation: "Let's take this offline.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8141,
-    word: "Da bin ich überfragt",
-    translation: "That is beyond me / I could not tell you",
-    definition: "Man weiß es nicht.",
-    example: "Da bin ich überfragt.",
-    exampleTranslation: "That's beyond me.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Das weiß ich nicht"],
-    },
-  },
-  {
-    id: 8142,
-    word: "Können wir einen Folgetermin machen?",
-    translation: "Could we set up a follow-up?",
-    definition: "Terminvorschlag.",
-    example: "Können wir einen Folgetermin machen?",
-    exampleTranslation: "Could we set up a follow-up?",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8143,
-    word: "Das müssen wir noch abstimmen",
-    translation: "We still need to coordinate that",
-    definition: "Koordination.",
-    example: "Das müssen wir noch abstimmen.",
-    exampleTranslation: "We still need to coordinate that.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8144,
-    word: "Ich bin am Boden zerstört",
-    translation: "I am devastated",
-    definition: "Starke Trauer.",
-    example: "Ich bin am Boden zerstört.",
-    exampleTranslation: "I'm devastated.",
-    thema: "Gefühle",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8145,
-    word: "Mir ist unwohl dabei",
-    translation: "I feel uneasy about it",
-    definition: "Unbehagen.",
-    example: "Mir ist unwohl dabei.",
-    exampleTranslation: "I feel uneasy about it.",
-    thema: "Gefühle",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8146,
-    word: "Ich bin gerührt",
-    translation: "I am touched",
-    definition: "Gefühl.",
-    example: "Ich bin gerührt.",
-    exampleTranslation: "I'm touched.",
-    thema: "Gefühle",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8147,
-    word: "Ich kann das nachvollziehen",
-    translation: "I can see why you feel that way",
-    definition: "Verständnis zeigen.",
-    example: "Ich kann das nachvollziehen.",
-    exampleTranslation: "I can see why you feel that way.",
-    thema: "Gefühle",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8148,
-    word: "Lass den Kopf nicht hängen",
-    translation: "Do not let it get you down",
-    definition: "Trost.",
-    example: "Lass den Kopf nicht hängen!",
-    exampleTranslation: "Don't let it get you down!",
-    thema: "Gefühle",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8149,
-    word: "Das geht mir nah",
-    translation: "That really gets to me",
-    definition: "Betroffenheit.",
-    example: "Das geht mir nah.",
-    exampleTranslation: "That really gets to me.",
-    thema: "Gefühle",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8150,
-    word: "Ich fühle mich überfordert",
-    translation: "I feel overwhelmed",
-    definition: "Gefühl.",
-    example: "Ich fühle mich überfordert.",
-    exampleTranslation: "I feel overwhelmed.",
-    thema: "Gefühle",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8151,
-    word: "Ich bin hin- und hergerissen",
-    translation: "I am torn",
-    definition: "Unentschlossenheit.",
-    example: "Ich bin hin- und hergerissen.",
-    exampleTranslation: "I'm torn.",
-    thema: "Gefühle",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8152,
-    word: "Mir fällt ein Stein vom Herzen",
-    translation: "That is a huge weight off my mind",
-    definition: "Erleichterung.",
-    example: "Mir fällt ein Stein vom Herzen.",
-    exampleTranslation: "That's a huge weight off my mind.",
-    thema: "Gefühle",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8153,
-    word: "Ich bitte um Entschuldigung",
-    translation: "Please accept my apologies",
-    definition: "Formelle Entschuldigung.",
-    example: "Ich bitte um Entschuldigung.",
-    exampleTranslation: "Please accept my apologies.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8154,
-    word: "Ich möchte mich entschuldigen",
-    translation: "I would like to apologise",
-    definition: "Formelle Entschuldigung.",
-    example: "Ich möchte mich entschuldigen.",
-    exampleTranslation: "I would like to apologise.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8155,
-    word: "Das hätte ich nicht sagen sollen",
-    translation: "I should not have said that",
-    definition: "Reue.",
-    example: "Das hätte ich nicht sagen sollen.",
-    exampleTranslation: "I shouldn't have said that.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8156,
-    word: "Ich habe Mist gebaut",
-    translation: "I messed up",
-    definition: "Umgangssprachlich: Einen Fehler machen.",
-    example: "Ich habe Mist gebaut.",
-    exampleTranslation: "I messed up.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8157,
-    word: "Es wird nicht wieder vorkommen",
-    translation: "It will not happen again",
-    definition: "Versprechen.",
-    example: "Es wird nicht wieder vorkommen.",
-    exampleTranslation: "It won't happen again.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8158,
-    word: "Ich mache es wieder gut",
-    translation: "I will make it up to you",
-    definition: "Wiedergutmachung.",
-    example: "Ich mache es wieder gut.",
-    exampleTranslation: "I'll make it up to you.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8159,
-    word: "Wie kann ich das wiedergutmachen?",
-    translation: "How can I make up for it?",
-    definition: "Frage nach Wiedergutmachung.",
-    example: "Wie kann ich das wiedergutmachen?",
-    exampleTranslation: "How can I make up for it?",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8160,
-    word: "Ich nehme es zurück",
-    translation: "I take it back",
-    definition: "Zurücknehmen.",
-    example: "Ich nehme es zurück.",
-    exampleTranslation: "I take it back.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8161,
-    word: "Da bin ich zu weit gegangen",
-    translation: "I went too far there",
-    definition: "Reue.",
-    example: "Da bin ich zu weit gegangen.",
-    exampleTranslation: "I went too far there.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8162,
-    word: "Nichts für ungut",
-    translation: "No offence / No hard feelings",
-    definition: "Versöhnung.",
-    example: "Nichts für ungut!",
-    exampleTranslation: "No offence!",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Nimm es mir nicht übel"],
-    },
-  },
-  {
-    id: 8163,
-    word: "Ich stehe in deiner Schuld",
-    translation: "I am in your debt",
-    definition: "Dank.",
-    example: "Ich stehe in deiner Schuld.",
-    exampleTranslation: "I'm in your debt.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8164,
-    word: "Ich habe zu danken",
-    translation: "No, I should be thanking you",
-    definition: "Antwort auf Dank.",
-    example: "Ich habe zu danken!",
-    exampleTranslation: "No, I should be thanking you!",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8165,
-    word: "Danke, das ist sehr aufmerksam",
-    translation: "Thank you, that is very thoughtful",
-    definition: "Dank.",
-    example: "Danke, das ist sehr aufmerksam.",
-    exampleTranslation: "Thank you, that's very thoughtful.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Danke, das ist sehr freundlich"],
-    },
-  },
-  {
-    id: 8166,
-    word: "Ich weiß nicht, wie ich dir danken soll",
-    translation: "I do not know how to thank you",
-    definition: "Dank.",
-    example: "Ich weiß nicht, wie ich dir danken soll.",
-    exampleTranslation: "I don't know how to thank you.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8167,
-    word: "Kein Grund, sich zu entschuldigen",
-    translation: "There is no need to apologise",
-    definition: "Antwort auf Entschuldigung.",
-    example: "Kein Grund, sich zu entschuldigen.",
-    exampleTranslation: "There's no need to apologise.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8168,
-    word: "Er nimmt kein Blatt vor den Mund",
-    translation: "He does not mince his words",
-    definition: "Redewendung: Er sagt offen seine Meinung.",
-    example: "Er nimmt kein Blatt vor den Mund.",
-    exampleTranslation: "He doesn't mince his words.",
-    thema: "Charakter",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8169,
-    word: "Er ist schwer einzuschätzen",
-    translation: "He is hard to read",
-    definition: "Beschreibung.",
-    example: "Er ist schwer einzuschätzen.",
-    exampleTranslation: "He's hard to read.",
-    thema: "Charakter",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8170,
-    word: "Sie lässt sich nichts gefallen",
-    translation: "She does not let people walk all over her",
-    definition: "Beschreibung.",
-    example: "Sie lässt sich nichts gefallen.",
-    exampleTranslation: "She doesn't let people walk all over her.",
-    thema: "Charakter",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8171,
-    word: "Er meint es gut",
-    translation: "He means well",
-    definition: "Beschreibung.",
-    example: "Er meint es gut.",
-    exampleTranslation: "He means well.",
-    thema: "Charakter",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8172,
-    word: "Sie ist die Ruhe selbst",
-    translation: "Nothing rattles her",
-    definition: "Beschreibung.",
-    example: "Sie ist die Ruhe selbst.",
-    exampleTranslation: "Nothing rattles her.",
-    thema: "Charakter",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8173,
-    word: "Sie hat das Herz am rechten Fleck",
-    translation: "Her heart is in the right place",
-    definition: "Redewendung: Sie ist gutherzig.",
-    example: "Sie hat das Herz am rechten Fleck.",
-    exampleTranslation: "Her heart is in the right place.",
-    thema: "Charakter",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8174,
-    word: "Die Hitze ist kaum auszuhalten",
-    translation: "The heat is almost unbearable",
-    definition: "Wetter.",
-    example: "Die Hitze ist kaum auszuhalten.",
-    exampleTranslation: "The heat is almost unbearable.",
-    thema: "Natur & Tiere",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8175,
-    word: "Ich halte diese Kälte nicht mehr aus",
-    translation: "I cannot stand this cold any longer",
-    definition: "Wetter.",
-    example: "Ich halte diese Kälte nicht mehr aus.",
-    exampleTranslation: "I can't stand this cold any longer.",
-    thema: "Natur & Tiere",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8176,
-    word: "Das Wetter spielt verrückt",
-    translation: "The weather has gone crazy",
-    definition: "Wetter.",
-    example: "Das Wetter spielt verrückt.",
-    exampleTranslation: "The weather has gone crazy.",
-    thema: "Natur & Tiere",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8177,
-    word: "Ich verlange mein Geld zurück",
-    translation: "I demand my money back",
-    definition: "Beschwerde.",
-    example: "Ich verlange mein Geld zurück.",
-    exampleTranslation: "I demand my money back.",
-    thema: "Wirtschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8178,
-    word: "Ich bestehe auf einer Lösung",
-    translation: "I insist on a solution",
-    definition: "Beschwerde.",
-    example: "Ich bestehe auf einer Lösung.",
-    exampleTranslation: "I insist on a solution.",
-    thema: "Wirtschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8179,
-    word: "Das ist inakzeptabel",
-    translation: "That is unacceptable",
-    definition: "Beschwerde.",
-    example: "Das ist inakzeptabel.",
-    exampleTranslation: "That's unacceptable.",
-    thema: "Wirtschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8180,
-    word: "So kann das nicht weitergehen",
-    translation: "This cannot go on like this",
-    definition: "Beschwerde.",
-    example: "So kann das nicht weitergehen.",
-    exampleTranslation: "This can't go on like this.",
-    thema: "Wirtschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8181,
-    word: "Ich erwarte eine Erklärung",
-    translation: "I expect an explanation",
-    definition: "Beschwerde.",
-    example: "Ich erwarte eine Erklärung.",
-    exampleTranslation: "I expect an explanation.",
-    thema: "Wirtschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8182,
-    word: "Das lasse ich mir nicht gefallen",
-    translation: "I will not stand for this",
-    definition: "Beschwerde.",
-    example: "Das lasse ich mir nicht gefallen.",
-    exampleTranslation: "I won't stand for this.",
-    thema: "Wirtschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8183,
-    word: "Damit bin ich nicht einverstanden",
-    translation: "I am not okay with this",
-    definition: "Beschwerde.",
-    example: "Damit bin ich nicht einverstanden.",
-    exampleTranslation: "I'm not okay with this.",
-    thema: "Wirtschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8184,
-    word: "Das war so nicht abgesprochen",
-    translation: "That is not what we agreed",
-    definition: "Beschwerde.",
-    example: "Das war so nicht abgesprochen.",
-    exampleTranslation: "That's not what we agreed.",
-    thema: "Wirtschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8185,
-    word: "Das entspricht nicht der Bestellung",
-    translation: "This does not match the order",
-    definition: "Reklamation.",
-    example: "Das entspricht nicht der Bestellung.",
-    exampleTranslation: "This doesn't match the order.",
-    thema: "Wirtschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8186,
-    word: "Da ist Ihnen ein Fehler unterlaufen",
-    translation: "It seems a mistake has slipped in on your end",
-    definition: "Höfliche Beschwerde.",
-    example: "Da ist Ihnen ein Fehler unterlaufen.",
-    exampleTranslation: "It seems a mistake has slipped in on your end.",
-    thema: "Wirtschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8187,
-    word: "Ich möchte das reklamieren",
-    translation: "I would like to report a fault with this",
-    definition: "Reklamation.",
-    example: "Ich möchte das reklamieren.",
-    exampleTranslation: "I would like to report a fault with this.",
-    thema: "Wirtschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8188,
-    word: "Die Ware ist beschädigt angekommen",
-    translation: "The goods arrived damaged",
-    definition: "Reklamation.",
-    example: "Die Ware ist beschädigt angekommen.",
-    exampleTranslation: "The goods arrived damaged.",
-    thema: "Wirtschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8189,
-    word: "Der Artikel hat einen Mangel",
-    translation: "The item has a defect",
-    definition: "Reklamation.",
-    example: "Der Artikel hat einen Mangel.",
-    exampleTranslation: "The item has a defect.",
-    thema: "Wirtschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8190,
-    word: "Können Sie sich bitte hinten anstellen?",
-    translation: "Could you please go to the back of the queue?",
-    definition: "Höfliche Aufforderung.",
-    example: "Können Sie sich bitte hinten anstellen?",
-    exampleTranslation: "Could you please go to the back of the queue?",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8191,
-    word: "Ich möchte eine schriftliche Bestätigung",
-    translation: "I would like written confirmation",
-    definition: "Bitte.",
-    example: "Ich möchte eine schriftliche Bestätigung.",
-    exampleTranslation: "I would like written confirmation.",
-    thema: "Verwaltung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8192,
-    word: "Ich möchte eine Beschwerde einreichen",
-    translation: "I would like to file a complaint",
-    definition: "Beschwerde.",
-    example: "Ich möchte eine Beschwerde einreichen.",
-    exampleTranslation: "I would like to file a complaint.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8193,
-    word: "Aus dem Nichts...",
-    translation: "Out of nowhere...",
-    definition: "Erzählen.",
-    example: "Aus dem Nichts kam ein Hund.",
-    exampleTranslation: "Out of nowhere a dog appeared.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8194,
-    word: "Ich schwöre dir...",
-    translation: "I swear...",
-    definition: "Beteuerung.",
-    example: "Ich schwöre dir, es ist wahr.",
-    exampleTranslation: "I swear to you, it's true.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8195,
-    word: "Jetzt kommt der beste Teil",
-    translation: "Now comes the best part",
-    definition: "Erzählen.",
-    example: "Jetzt kommt der beste Teil!",
-    exampleTranslation: "Now comes the best part!",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Jetzt kommt das Beste"],
-    },
-  },
-  {
-    id: 8196,
-    word: "Und jetzt halt dich fest",
-    translation: "And now brace yourself",
-    definition: "Erzählen.",
-    example: "Und jetzt halt dich fest!",
-    exampleTranslation: "And now brace yourself!",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8197,
-    word: "Kaum zu glauben, aber...",
-    translation: "Hard to believe, but...",
-    definition: "Erzählen.",
-    example: "Kaum zu glauben, aber es ist wahr.",
-    exampleTranslation: "Hard to believe, but it's true.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8198,
-    word: "Ich konnte es nicht fassen",
-    translation: "I could not believe it",
-    definition: "Erzählen.",
-    example: "Ich konnte es nicht fassen.",
-    exampleTranslation: "I couldn't believe it.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8199,
-    word: "Ich dachte, ich seh nicht richtig",
-    translation: "I could not believe my eyes",
-    definition: "Erzählen.",
-    example: "Ich dachte, ich seh nicht richtig.",
-    exampleTranslation: "I couldn't believe my eyes.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8200,
-    word: "Und keiner hat damit gerechnet",
-    translation: "And nobody saw it coming",
-    definition: "Erzählen.",
-    example: "Und keiner hat damit gerechnet.",
-    exampleTranslation: "And nobody saw it coming.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8201,
-    word: "Und das war noch nicht alles",
-    translation: "And that was not even all of it",
-    definition: "Erzählen.",
-    example: "Und das war noch nicht alles.",
-    exampleTranslation: "And that wasn't even all of it.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8202,
-    word: "Und das Beste kommt noch",
-    translation: "And the best part is yet to come",
-    definition: "Erzählen.",
-    example: "Und das Beste kommt noch.",
-    exampleTranslation: "And the best part is yet to come.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8203,
-    word: "Um es kurz zu machen...",
-    translation: "To make a long story short...",
-    definition: "Erzählen.",
-    example: "Um es kurz zu machen: Wir sind umgezogen.",
-    exampleTranslation: "To make a long story short: we moved.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Kurz gesagt..."],
-    },
-  },
-  {
-    id: 8204,
-    word: "Lange Rede, kurzer Sinn...",
-    translation: "Long story short...",
-    definition: "Erzählen.",
-    example: "Lange Rede, kurzer Sinn: Es hat nicht geklappt.",
-    exampleTranslation: "Long story short: it didn't work out.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Kurz gesagt..."],
-    },
-  },
-  {
-    id: 8205,
-    word: "Das war der Moment, als...",
-    translation: "That was the moment when...",
-    definition: "Erzählen.",
-    example: "Das war der Moment, als sie anrief.",
-    exampleTranslation: "That was the moment when she called.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8206,
-    word: "Und so kam es, dass...",
-    translation: "And that is how it came about that...",
-    definition: "Erzählen.",
-    example: "Und so kam es, dass wir Freunde wurden.",
-    exampleTranslation: "And that is how we came to be friends.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8207,
-    word: "Und die Moral von der Geschichte...",
-    translation: "And the moral of the story...",
-    definition: "Erzählen.",
-    example: "Und die Moral von der Geschichte: Plane voraus.",
-    exampleTranslation: "And the moral of the story: plan ahead.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8208,
-    word: "Bitte notieren Sie es im Mietvertrag.",
-    translation: "Please add it to the rental agreement.",
-    definition: "Bitte.",
-    example: "Bitte notieren Sie es im Mietvertrag.",
-    exampleTranslation: "Please add it to the rental agreement.",
-    thema: "Reisen & Verkehr",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8209,
-    word: "Wie schalte ich die Alarmanlage aus?",
-    translation: "How do I turn off the security system?",
-    definition: "Frage.",
-    example: "Wie schalte ich die Alarmanlage aus?",
-    exampleTranslation: "How do I turn off the security system?",
-    thema: "Reisen & Verkehr",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8210,
-    word: "Ist hier eine Mehrwertsteuererstattung möglich?",
-    translation: "Is a VAT refund possible here?",
-    definition: "Frage.",
-    example: "Ist hier eine Mehrwertsteuererstattung möglich?",
-    exampleTranslation: "Is a VAT refund possible here?",
-    thema: "Wirtschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-  },
-  {
-    id: 8211,
-    word: "Ach du liebe Zeit.",
-    translation: "Goodness gracious.",
-    definition: "Altmodischer Ausruf.",
-    example: "Ach du liebe Zeit, ist es schon so spät?",
-    exampleTranslation: "Goodness gracious, is it that late already?",
-    thema: "Gefühle",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["Du liebe Zeit."],
-    },
-  },
-  {
-    id: 8212,
-    word: "Oh, Jemine.",
-    translation: "Oh, my gosh.",
-    definition: "Altmodischer Ausruf.",
-    example: "Oh, Jemine, was ist passiert?",
-    exampleTranslation: "Oh my gosh, what happened?",
-    thema: "Gefühle",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "word",
-    synonyms: {
-      A2: ["Ach du meine Güte"],
-      B1: ["Du liebe Zeit"],
     },
   },
   {
@@ -28420,6 +24520,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     synonyms: {
       B1: ["die Trockenheit"],
     },
@@ -28436,6 +24537,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
   },
   {
     id: 8215,
@@ -28449,6 +24551,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.82,
     family: "die Art",
     synonyms: {
       B2: ["die Biodiversität"],
@@ -28466,6 +24569,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     family: "sterben",
     synonyms: {
       B1: ["verschwinden"],
@@ -28483,6 +24587,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.36,
     family: "das Holz",
     synonyms: {
       B1: ["fällen"],
@@ -28500,6 +24605,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.51,
     family: "das Treibhaus",
   },
   {
@@ -28514,6 +24620,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.24,
     family: "leben",
     synonyms: {
       B2: ["das Habitat"],
@@ -28531,6 +24638,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
   },
   {
     id: 8221,
@@ -28544,6 +24652,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     synonyms: {
       B1: ["der Schneerutsch"],
     },
@@ -28560,26 +24669,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.31,
     family: "schaden",
     synonyms: {
       B1: ["der Giftstoff"],
-    },
-  },
-  {
-    id: 8223,
-    word: "erneuerbare Energien",
-    translation: "renewable energy",
-    definition: "Energie aus Sonne, Wind und Wasser.",
-    example: "Das Land setzt stark auf erneuerbare Energien.",
-    exampleTranslation: "The country relies heavily on renewable energy.",
-    thema: "Natur & Tiere",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Energie",
-    synonyms: {
-      B2: ["regenerative Energien"],
     },
   },
   {
@@ -28594,6 +24687,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.76,
     family: "die Kraft",
     synonyms: {
       B1: ["das Windrad"],
@@ -28611,6 +24705,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     family: "das Wasser",
   },
   {
@@ -28625,6 +24720,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
     family: "der Stoff",
   },
   {
@@ -28639,6 +24735,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     family: "die Zeile",
     synonyms: {
       B1: ["die Überschrift"],
@@ -28656,6 +24753,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.8,
     family: "berichten",
   },
   {
@@ -28670,6 +24768,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     family: "die Presse",
   },
   {
@@ -28684,6 +24783,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
   },
   {
     id: 8231,
@@ -28697,6 +24797,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     family: "die Meldung",
     synonyms: {
       B1: ["die Unwahrheit"],
@@ -28714,6 +24815,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
   },
   {
     id: 8233,
@@ -28727,6 +24829,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
   },
   {
     id: 8234,
@@ -28740,6 +24843,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     family: "einschalten",
   },
   {
@@ -28754,6 +24858,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     synonyms: {
       B1: ["die Kritik"],
     },
@@ -28770,6 +24875,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     family: "glauben",
     synonyms: {
       B1: ["die Zuverlässigkeit"],
@@ -28787,6 +24893,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.57,
     synonyms: {
       B1: ["beeinflussen"],
     },
@@ -28803,23 +24910,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
-  },
-  {
-    id: 8239,
-    word: "die Künstliche Intelligenz",
-    translation: "artificial intelligence",
-    definition: "Computerprogramme, die wie Menschen lernen und entscheiden.",
-    example: "Künstliche Intelligenz verändert viele Berufe.",
-    exampleTranslation: "Artificial intelligence is changing many professions.",
-    thema: "Technik",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Intelligenz",
-    synonyms: {
-      B2: ["die KI"],
-    },
+    frequency: 67.6,
   },
   {
     id: 8240,
@@ -28834,6 +24925,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.48,
     family: "die Lücke",
   },
   {
@@ -28848,6 +24940,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.0,
     family: "der Schlüssel",
   },
   {
@@ -28862,6 +24955,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     family: "schneiden",
   },
   {
@@ -28877,6 +24971,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.05,
     family: "die Meldung",
   },
   {
@@ -28891,6 +24986,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     family: "das System",
   },
   {
@@ -28905,6 +25001,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.57,
   },
   {
     id: 8246,
@@ -28919,6 +25016,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.95,
     family: "der Automat",
   },
   {
@@ -28933,6 +25031,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.26,
     family: "kriminell",
   },
   {
@@ -28947,6 +25046,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
     family: "benutzen",
   },
   {
@@ -28961,6 +25061,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.23,
     family: "die Nebenkosten",
   },
   {
@@ -28975,6 +25076,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
   },
   {
     id: 8251,
@@ -28988,6 +25090,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.05,
     family: "dämmen",
     synonyms: {
       B1: ["die Isolierung"],
@@ -29005,6 +25108,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     family: "sanieren",
     synonyms: {
       B1: ["die Renovierung"],
@@ -29022,6 +25126,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.98,
     family: "die Miete",
   },
   {
@@ -29037,6 +25142,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     family: "sprechen",
   },
   {
@@ -29051,6 +25157,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.78,
     family: "das Wasser",
   },
   {
@@ -29066,6 +25173,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.79,
     family: "stören",
   },
   {
@@ -29080,6 +25188,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
     family: "mieten",
   },
   {
@@ -29094,6 +25203,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     family: "der Eigentümer",
   },
   {
@@ -29108,6 +25218,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
   },
   {
     id: 8260,
@@ -29122,6 +25233,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.45,
     family: "der Brauch",
     synonyms: {
       B1: ["die Tradition"],
@@ -29139,6 +25251,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.7,
     family: "aufführen",
     synonyms: {
       B1: ["die Vorstellung"],
@@ -29156,6 +25269,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.71,
     family: "inszenieren",
   },
   {
@@ -29170,6 +25284,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
   },
   {
     id: 8264,
@@ -29183,6 +25298,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.76,
     family: "lesen",
   },
   {
@@ -29197,6 +25313,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.8,
     family: "malen",
     synonyms: {
       B1: ["das Bild"],
@@ -29214,6 +25331,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.13,
     synonyms: {
       B2: ["die Plastik"],
     },
@@ -29230,6 +25348,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.65,
     family: "die Sprache",
   },
   {
@@ -29244,6 +25363,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.52,
     family: "die Kultur",
   },
   {
@@ -29258,6 +25378,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     family: "der Verkehr",
   },
   {
@@ -29273,6 +25394,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.72,
     family: "die Schiene",
   },
   {
@@ -29287,6 +25409,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.57,
     family: "einreisen",
   },
   {
@@ -29301,6 +25424,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     family: "ausreisen",
   },
   {
@@ -29315,6 +25439,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     family: "das Ziel",
     synonyms: {
       B1: ["das Ziel der Reise"],
@@ -29332,6 +25457,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     family: "landen",
   },
   {
@@ -29346,6 +25472,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
     family: "mieten",
   },
   {
@@ -29360,6 +25487,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.43,
     family: "warnen",
   },
   {
@@ -29374,6 +25502,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     family: "fern",
   },
   {
@@ -29388,6 +25517,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.04,
     family: "die Gebühr",
     synonyms: {
       B1: ["die Maut"],
@@ -29405,6 +25535,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.13,
     family: "wandern",
   },
   {
@@ -29419,6 +25550,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     family: "der Ausflug",
   },
   {
@@ -29433,6 +25565,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.49,
     family: "vertragen",
   },
   {
@@ -29447,6 +25580,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
     family: "zubereiten",
   },
   {
@@ -29461,6 +25595,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.79,
     family: "die Nahrung",
   },
   {
@@ -29475,6 +25610,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.04,
     family: "konservieren",
   },
   {
@@ -29489,6 +25625,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     family: "der Hof",
   },
   {
@@ -29503,6 +25640,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
     family: "das Gewürz",
   },
   {
@@ -29517,6 +25655,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.26,
     family: "die Marinade",
   },
   {
@@ -29531,6 +25670,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.38,
   },
   {
     id: 8289,
@@ -29544,6 +25684,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     family: "beilegen",
   },
   {
@@ -29558,6 +25699,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     family: "der Notfall",
   },
   {
@@ -29572,6 +25714,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.62,
     family: "das Feuer",
   },
   {
@@ -29586,6 +25729,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.57,
     family: "die Vorsicht",
     synonyms: {
       B2: ["die Schutzmaßnahme"],
@@ -29603,6 +25747,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.08,
     family: "haften",
     synonyms: {
       B2: ["die Verantwortung"],
@@ -29620,6 +25765,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     family: "die Haftung",
   },
   {
@@ -29634,6 +25780,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.74,
     family: "der Alarm",
   },
   {
@@ -29648,6 +25795,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.26,
     family: "überwachen",
   },
   {
@@ -29662,6 +25810,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 27.5,
     family: "betrügen",
     synonyms: {
       B1: ["die Täuschung"],
@@ -29679,6 +25828,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
   },
   {
     id: 8299,
@@ -29692,6 +25842,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.5,
     family: "solidarisch",
     synonyms: {
       B2: ["der Zusammenhalt"],
@@ -29709,22 +25860,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     family: "die Armut",
-  },
-  {
-    id: 8301,
-    word: "der demografische Wandel",
-    translation: "demographic change",
-    definition: "Die Veränderung der Altersstruktur einer Bevölkerung.",
-    example: "Der demografische Wandel stellt die Rentenkassen vor Probleme.",
-    exampleTranslation:
-      "Demographic change poses problems for the pension funds.",
-    thema: "Gesellschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Wandel",
   },
   {
     id: 8302,
@@ -29738,6 +25875,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     family: "gleich",
   },
   {
@@ -29753,6 +25891,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     family: "der Bürger",
   },
   {
@@ -29767,6 +25906,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     family: "entscheiden",
     synonyms: {
       B2: ["die Volksabstimmung"],
@@ -29784,6 +25924,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.59,
     family: "die Wahl",
   },
   {
@@ -29798,6 +25939,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 23.4,
   },
   {
     id: 8307,
@@ -29811,6 +25953,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.5,
     synonyms: {
       B2: ["das Regierungsbündnis"],
     },
@@ -29827,6 +25970,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     family: "das Gesetz",
   },
   {
@@ -29843,6 +25987,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     family: "der Abschied",
     synonyms: {
       B1: ["beschließen"],
@@ -29861,6 +26006,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     family: "die Verantwortung",
   },
   {
@@ -29875,6 +26021,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     family: "der Wert",
   },
   {
@@ -29889,6 +26036,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.51,
     synonyms: {
       B2: ["die Teuerung"],
     },
@@ -29905,6 +26053,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     synonyms: {
       B1: ["der Abschwung"],
     },
@@ -29921,6 +26070,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
   },
   {
     id: 8315,
@@ -29934,6 +26084,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.46,
     family: "liefern",
   },
   {
@@ -29948,6 +26099,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
     family: "die Fachkraft",
   },
   {
@@ -29962,6 +26114,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.24,
   },
   {
     id: 8318,
@@ -29975,6 +26128,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     synonyms: {
       B1: ["der Ertrag"],
     },
@@ -29991,6 +26145,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.7,
     family: "der Lohn",
   },
   {
@@ -30005,6 +26160,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
     synonyms: {
       B1: ["der Zusammenschluss"],
     },
@@ -30021,6 +26177,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.7,
   },
   {
     id: 8322,
@@ -30034,6 +26191,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     synonyms: {
       B1: ["der Bankrott"],
     },
@@ -30050,6 +26208,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.07,
     synonyms: {
       B1: ["der Zuschuss"],
     },
@@ -30066,6 +26225,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     family: "die Steuer",
   },
   {
@@ -30080,6 +26240,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.72,
     family: "die Wirtschaft",
     synonyms: {
       B1: ["die Branche"],
@@ -30097,6 +26258,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.8,
     synonyms: {
       B1: ["deshalb"],
     },
@@ -30113,6 +26275,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.98,
     synonyms: {
       B1: ["deshalb"],
     },
@@ -30129,6 +26292,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     synonyms: {
       B1: ["trotzdem"],
     },
@@ -30145,6 +26309,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 33.9,
     synonyms: {
       B1: ["vor allem weil"],
     },
@@ -30161,6 +26326,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     synonyms: {
       B1: ["höchstens"],
     },
@@ -30177,6 +26343,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.8,
     synonyms: {
       B1: ["überhaupt nicht"],
     },
@@ -30193,6 +26360,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     synonyms: {
       B1: ["dennoch"],
     },
@@ -30209,6 +26377,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.04,
     synonyms: {
       B1: ["übrigens"],
     },
@@ -30225,6 +26394,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 145,
     synonyms: {
       B1: ["wegen"],
     },
@@ -30241,6 +26411,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.2,
   },
   {
     id: 8336,
@@ -30254,6 +26425,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.24,
     synonyms: {
       B1: ["um ... zu"],
     },
@@ -30270,105 +26442,9 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.4,
     synonyms: {
       B1: ["von"],
-    },
-  },
-  {
-    id: 8338,
-    word: "vorausgesetzt, dass",
-    translation: "provided that",
-    definition: "Unter der Bedingung, dass.",
-    example: "Ich komme, vorausgesetzt, dass ich Zeit habe.",
-    exampleTranslation: "I will come, provided that I have time.",
-    thema: "Grammatik",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["falls"],
-    },
-  },
-  {
-    id: 8339,
-    word: "es sei denn",
-    translation: "unless",
-    definition: "Außer wenn.",
-    example: "Wir gehen wandern, es sei denn, es regnet.",
-    exampleTranslation: "We will go hiking, unless it rains.",
-    thema: "Grammatik",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["außer wenn"],
-    },
-  },
-  {
-    id: 8340,
-    word: "je nachdem",
-    translation: "depending on",
-    definition: "Abhängig von den Umständen.",
-    example: "Je nachdem, wie das Wetter ist, fahren wir los.",
-    exampleTranslation:
-      "Depending on what the weather is like, we will set off.",
-    thema: "Grammatik",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["abhängig davon"],
-    },
-  },
-  {
-    id: 8341,
-    word: "nach wie vor",
-    translation: "still, as before",
-    definition: "Weiterhin; immer noch.",
-    example: "Das Problem besteht nach wie vor.",
-    exampleTranslation: "The problem still exists.",
-    thema: "Grammatik",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["immer noch"],
-    },
-  },
-  {
-    id: 8342,
-    word: "im Hinblick auf (+ A.)",
-    translation: "with regard to",
-    definition: "Mit Bezug auf etwas.",
-    example: "Im Hinblick auf die Kosten ist das Projekt zu teuer.",
-    exampleTranslation: "With regard to costs the project is too expensive.",
-    thema: "Grammatik",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["in Bezug auf"],
-    },
-  },
-  {
-    id: 8343,
-    word: "im Zusammenhang mit (+ D.)",
-    translation: "in connection with",
-    definition: "Bezogen auf etwas.",
-    example: "Im Zusammenhang mit dem Unfall wurde ein Mann festgenommen.",
-    exampleTranslation: "In connection with the accident a man was arrested.",
-    thema: "Grammatik",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["bezüglich"],
     },
   },
   {
@@ -30383,6 +26459,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.0,
   },
   {
     id: 8345,
@@ -30396,6 +26473,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.83,
   },
   {
     id: 8346,
@@ -30409,6 +26487,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.0,
     synonyms: {
       B1: ["schaffen"],
     },
@@ -30426,6 +26505,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.0,
     family: "treiben",
     synonyms: {
       B1: ["fördern"],
@@ -30443,6 +26523,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     family: "aufrecht",
     synonyms: {
       B1: ["beibehalten"],
@@ -30460,6 +26541,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
     family: "fragen",
     synonyms: {
       B1: ["überprüfen"],
@@ -30477,6 +26559,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     synonyms: {
       B1: ["zugeben"],
     },
@@ -30491,6 +26574,7 @@ export const B2_Vocabulary = [
     thema: "Kommunikation",
     level: "B2",
     type: "Word",
+    frequency: 3.63,
     family: "stellen",
     priority: "Medium",
     favorite: false,
@@ -30508,6 +26592,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.27,
     synonyms: {
       B1: ["vermitteln"],
     },
@@ -30524,6 +26609,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.82,
     family: "wiegen",
     synonyms: {
       B1: ["überlegen"],
@@ -30541,6 +26627,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.72,
     family: "die Pflicht",
     synonyms: {
       B1: ["zustimmen"],
@@ -30558,6 +26645,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     family: "legen",
     synonyms: {
       B1: ["das Gegenteil beweisen"],
@@ -30575,6 +26663,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.78,
     family: "wirken",
     synonyms: {
       B1: ["verhindern"],
@@ -30592,75 +26681,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     family: "greifen",
     synonyms: {
       B1: ["nutzen"],
-    },
-  },
-  {
-    id: 8358,
-    word: "in Betracht ziehen",
-    translation: "to take into consideration",
-    definition: "Etwas bei einer Entscheidung berücksichtigen.",
-    example: "Wir ziehen mehrere Möglichkeiten in Betracht.",
-    exampleTranslation: "We are considering several options.",
-    thema: "Denken & Meinung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Betrachtung",
-    synonyms: {
-      B1: ["berücksichtigen"],
-    },
-  },
-  {
-    id: 8359,
-    word: "Stellung nehmen zu",
-    translation: "to comment (on), to take a position",
-    definition: "Seine Meinung zu etwas sagen.",
-    example: "Der Minister nahm zu den Vorwürfen Stellung.",
-    exampleTranslation: "The minister commented on the accusations.",
-    thema: "Denken & Meinung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Stellungnahme",
-    synonyms: {
-      B1: ["sich äußern"],
-    },
-  },
-  {
-    id: 8360,
-    word: "zur Rede stellen",
-    translation: "to call to account",
-    definition: "Jemanden zur Erklärung zwingen.",
-    example: "Sie stellte ihren Chef wegen der Kündigung zur Rede.",
-    exampleTranslation: "She called her boss to account over the dismissal.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["zur Verantwortung ziehen"],
-    },
-  },
-  {
-    id: 8361,
-    word: "ins Auge fassen",
-    translation: "to consider, to envisage",
-    definition: "Etwas planen oder erwägen.",
-    example: "Wir fassen einen Umzug ins Ausland ins Auge.",
-    exampleTranslation: "We are considering a move abroad.",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["planen"],
     },
   },
   {
@@ -30675,6 +26699,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
     family: "rehabilitieren",
     synonyms: {
       B1: ["die Reha"],
@@ -30693,6 +26718,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     family: "die Erkrankung",
   },
   {
@@ -30707,6 +26733,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.15,
     family: "die Wirkung",
   },
   {
@@ -30721,6 +26748,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.21,
     family: "die Meinung",
   },
   {
@@ -30736,6 +26764,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     family: "verfügen",
   },
   {
@@ -30750,6 +26779,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.2,
     family: "spannen",
   },
   {
@@ -30764,6 +26794,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.95,
     family: "das Blut",
     synonyms: {
       B1: ["der Kreislauf"],
@@ -30781,6 +26812,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     family: "der Stoff",
   },
   {
@@ -30795,6 +26827,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     family: "das System",
   },
   {
@@ -30809,6 +26842,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.69,
     family: "impfen",
   },
   {
@@ -30823,6 +26857,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     family: "die Genesung",
     synonyms: {
       B1: ["gesund werden"],
@@ -30840,6 +26875,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.15,
     family: "schlafen",
   },
   {
@@ -30854,6 +26890,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     synonyms: {
       B2: ["die Erschöpfungsdepression"],
     },
@@ -30870,6 +26907,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.23,
     family: "die Angst",
   },
   {
@@ -30885,6 +26923,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.07,
     family: "die Hochschule",
   },
   {
@@ -30899,6 +26938,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.39,
     family: "sich immatrikulieren",
     synonyms: {
       B1: ["die Einschreibung"],
@@ -30916,6 +26956,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     family: "vorlesen",
   },
   {
@@ -30930,6 +26971,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.38,
     family: "der Abschluss",
     synonyms: {
       B2: ["die Diplomarbeit"],
@@ -30947,6 +26989,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     family: "der Plan",
   },
   {
@@ -30961,6 +27004,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.07,
     family: "die Schule",
   },
   {
@@ -30975,6 +27019,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     family: "die Nachhilfe",
   },
   {
@@ -30989,6 +27034,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.01,
     family: "eifersüchtig",
     synonyms: {
       B1: ["der Neid"],
@@ -31006,6 +27052,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     synonyms: {
       B1: ["der Ärger"],
     },
@@ -31022,6 +27069,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     family: "die Hilfe",
     synonyms: {
       B1: ["ratlos"],
@@ -31039,6 +27087,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     family: "reizen",
     synonyms: {
       B1: ["genervt"],
@@ -31056,6 +27105,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.08,
     family: "der Ausgleich",
     synonyms: {
       B1: ["ruhig"],
@@ -31073,6 +27123,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
     synonyms: {
       B1: ["dickköpfig"],
     },
@@ -31089,6 +27140,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.48,
     family: "der Geiz",
     synonyms: {
       B1: ["knauserig"],
@@ -31106,6 +27158,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     family: "die Bescheidenheit",
     synonyms: {
       B1: ["zurückhaltend"],
@@ -31123,6 +27176,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.26,
     family: "der Boden",
     synonyms: {
       B1: ["realistisch"],
@@ -31140,6 +27194,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.35,
     family: "der Kompromiss",
   },
   {
@@ -31154,6 +27209,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.17,
     family: "fühlen",
     synonyms: {
       B1: ["verständnisvoll"],
@@ -31171,6 +27227,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
     family: "schlagen",
   },
   {
@@ -31185,6 +27242,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     family: "die Laune",
   },
   {
@@ -31199,6 +27257,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
     family: "verschließen",
     synonyms: {
       B1: ["zurückhaltend"],
@@ -31216,6 +27275,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     synonyms: {
       B1: ["arrogant"],
     },
@@ -31232,6 +27292,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.4,
     family: "der Pedant",
     synonyms: {
       B1: ["kleinlich"],
@@ -31249,6 +27310,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     family: "der Sinn",
     synonyms: {
       B1: ["unvorsichtig"],
@@ -31266,6 +27328,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.42,
     family: "glauben",
     synonyms: {
       B1: ["naiv"],
@@ -31283,6 +27346,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.23,
     family: "glauben",
   },
   {
@@ -31297,6 +27361,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     family: "die Macht",
   },
   {
@@ -31311,6 +27376,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.39,
     family: "bearbeiten",
   },
   
@@ -31326,6 +27392,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.29,
     family: "die Steuer",
   },
   {
@@ -31340,6 +27407,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.15,
     family: "der Kredit",
     synonyms: {
       B2: ["der Überziehungskredit"],
@@ -31357,6 +27425,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.0,
     family: "die Zinsen",
   },
   {
@@ -31371,6 +27440,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "tilgen",
     synonyms: {
       B1: ["die Rückzahlung"],
@@ -31388,6 +27458,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.48,
     family: "der Bürge",
   },
   {
@@ -31402,6 +27473,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.21,
     family: "die Schulden",
   },
   {
@@ -31416,6 +27488,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.85,
     family: "der Kredit",
   },
   {
@@ -31430,6 +27503,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     family: "anlegen",
     synonyms: {
       B1: ["die Anlage"],
@@ -31449,6 +27523,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
   },
   {
     id: 8414,
@@ -31462,6 +27537,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     synonyms: {
       B1: ["aufbauen"],
     },
@@ -31478,6 +27554,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.17,
     family: "das Abenteuer",
     synonyms: {
       B1: ["spannend"],
@@ -31495,6 +27572,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.2,
     family: "aufregen",
     synonyms: {
       B1: ["nervös"],
@@ -31512,6 +27590,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     family: "die Reue",
     synonyms: {
       B1: ["bedauern"],
@@ -31529,6 +27608,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.34,
     family: "der Stress",
     synonyms: {
       B1: ["überlastet"],
@@ -31546,6 +27626,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
     family: "der Auswanderer",
     synonyms: {
       B1: ["ins Ausland ziehen"],
@@ -31563,6 +27644,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.4,
     family: "das Leben",
     synonyms: {
       B1: ["sich gewöhnen"],
@@ -31580,6 +27662,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     family: "weit",
     synonyms: {
       B1: ["vergrößern"],
@@ -31597,6 +27680,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     family: "die Konfrontation",
   },
   {
@@ -31611,6 +27695,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.31,
     family: "die Kultur",
   },
   {
@@ -31625,6 +27710,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     family: "der Trost",
     synonyms: {
       B1: ["beruhigen"],
@@ -31642,6 +27728,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
     family: "vertraut",
   },
   {
@@ -31656,6 +27743,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.02,
     family: "die Sprache",
     synonyms: {
       B2: ["mehrsprachig"],
@@ -31673,6 +27761,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.24,
     family: "das Amt",
     synonyms: {
       B1: ["offiziell"],
@@ -31690,6 +27779,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.38,
     family: "die Schrift",
   },
   {
@@ -31704,6 +27794,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
     family: "falsch",
     synonyms: {
       B1: ["irrtümlich"],
@@ -31721,6 +27812,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
   },
   {
     id: 8431,
@@ -31734,6 +27826,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.05,
     family: "leicht",
   },
   {
@@ -31748,6 +27841,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.52,
     family: "nett",
   },
   {
@@ -31762,6 +27856,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.66,
     family: "die Sehnsucht",
   },
   {
@@ -31777,6 +27872,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.15,
     family: "die Regel",
   },
   {
@@ -31791,6 +27887,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     family: "das Geschäft",
   },
   {
@@ -31805,6 +27902,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 21.4,
     family: "wandeln",
     synonyms: {
       B1: ["die Veränderung"],
@@ -31822,6 +27920,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.5,
     family: "auffassen",
     synonyms: {
       B1: ["die Meinung"],
@@ -31839,6 +27938,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.9,
     family: "entscheiden",
     synonyms: {
       B1: ["wichtig"],
@@ -31856,6 +27956,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.9,
     family: "erstaunen",
     synonyms: {
       B1: ["überraschend"],
@@ -31873,6 +27974,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 72.4,
     family: "sehen",
     synonyms: {
       B1: ["die Ansicht"],
@@ -31890,6 +27992,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.05,
     family: "verstehen",
   },
   {
@@ -31904,6 +28007,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "abteilen",
   },
   {
@@ -31918,6 +28022,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 41.7,
     family: "abstehen",
     synonyms: {
       B1: ["die Entfernung"],
@@ -31935,6 +28040,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 37.2,
     family: "äußern",
     synonyms: {
       B1: ["sehr"],
@@ -31952,6 +28058,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
     family: "begleiten",
   },
   {
@@ -31966,6 +28073,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     family: "freundlich",
   },
   {
@@ -31980,6 +28088,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.06,
   },
   {
     id: 8448,
@@ -31993,6 +28102,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     family: "die Chance",
   },
   {
@@ -32007,6 +28117,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.59,
     family: "die Migration",
   },
   {
@@ -32021,6 +28132,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     family: "die Uniform",
   },
   {
@@ -32035,6 +28147,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.2,
     family: "gehen",
     synonyms: {
       B1: ["sich befassen mit"],
@@ -32052,6 +28165,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
   },
   {
     id: 8453,
@@ -32065,6 +28179,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     family: "privat",
   },
   {
@@ -32079,6 +28194,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.18,
     family: "das Spiel",
   },
   {
@@ -32093,6 +28209,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.59,
     family: "der Alkohol",
   },
   {
@@ -32107,6 +28224,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.28,
     family: "typisch",
   },
   {
@@ -32121,6 +28239,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     synonyms: {
       B1: ["ausschließen"],
     },
@@ -32137,6 +28256,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
     family: "tolerant",
     synonyms: {
       B2: ["engstirnig"],
@@ -32154,6 +28274,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.21,
     family: "real",
   },
   {
@@ -32168,6 +28289,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.17,
     family: "verbal",
   },
   {
@@ -32182,24 +28304,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.45,
     family: "verstehen",
-  },
-  {
-    id: 8462,
-    word: "infrage kommen",
-    translation: "to be an option",
-    definition: "Als Möglichkeit gelten.",
-    example: "Dieser Kandidat kommt nicht infrage.",
-    exampleTranslation: "This candidate is out of the question.",
-    thema: "Denken & Meinung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Frage",
-    synonyms: {
-      B1: ["in Betracht kommen"],
-    },
   },
   {
     id: 8463,
@@ -32213,6 +28319,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     family: "mitten",
     synonyms: {
       B1: ["mitten in"],
@@ -32230,6 +28337,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.23,
     family: "studieren",
   },
   {
@@ -32244,6 +28352,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 23.4,
     synonyms: {
       B1: ["die Möglichkeit"],
     },
@@ -32260,6 +28369,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     family: "der Verbergen",
     synonyms: {
       B1: ["verstecken"],
@@ -32277,6 +28387,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 47.9,
     family: "voll",
     synonyms: {
       B1: ["völlig"],
@@ -32294,6 +28405,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     family: "binden",
   },
   {
@@ -32310,6 +28422,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.7,
     family: "hören",
   },
   {
@@ -32324,6 +28437,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.1,
     family: "einigen",
     synonyms: {
       B1: ["einverstanden"],
@@ -32341,6 +28455,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     family: "begehren",
   },
   {
@@ -32355,6 +28470,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     family: "der Bürger",
   },
   {
@@ -32369,6 +28485,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.2,
     family: "durchbrechen",
   },
   {
@@ -32383,6 +28500,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     family: "einwandern",
     synonyms: {
       B1: ["der Zuwanderer"],
@@ -32400,6 +28518,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.1,
     family: "prägen",
   },
   {
@@ -32414,6 +28533,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.7,
     family: "glauben",
   },
   {
@@ -32428,6 +28548,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     family: "hart",
   },
   {
@@ -32442,6 +28563,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     family: "die Rolle",
   },
   {
@@ -32456,6 +28578,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     family: "die Heimat",
   },
   {
@@ -32470,6 +28593,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
   },
   {
     id: 8481,
@@ -32483,6 +28607,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.81,
     synonyms: {
       B1: ["der Unsinn"],
     },
@@ -32499,6 +28624,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     family: "die Zeit",
   },
   {
@@ -32513,6 +28639,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     family: "die Sprache",
   },
   {
@@ -32527,6 +28654,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
   },
   {
     id: 8485,
@@ -32540,6 +28668,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.5,
     family: "legen",
     synonyms: {
       B1: ["investieren"],
@@ -32557,6 +28686,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     family: "zahlen",
   },
   {
@@ -32571,6 +28701,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.29,
     synonyms: {
       B2: ["zweisprachig"],
     },
@@ -32587,6 +28718,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.04,
     family: "die Sprache",
   },
   {
@@ -32601,6 +28733,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     family: "der Kommerz",
   },
   {
@@ -32615,6 +28748,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     family: "das Leben",
   },
   {
@@ -32629,6 +28763,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
   },
   {
     id: 8492,
@@ -32642,6 +28777,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     family: "produzieren",
   },
   {
@@ -32656,6 +28792,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.1,
     family: "die Regie",
   },
   {
@@ -32670,6 +28807,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     family: "der Film",
   },
   {
@@ -32684,6 +28822,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     family: "geben",
     synonyms: {
       B1: ["behaupten"],
@@ -32701,6 +28840,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 26.9,
   },
   {
     id: 8497,
@@ -32714,6 +28854,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
     family: "das Kind",
     synonyms: {
       B1: ["sehr einfach"],
@@ -32731,6 +28872,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     family: "die Psychologie",
   },
   {
@@ -32745,6 +28887,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.47,
     family: "die Sprache",
   },
   {
@@ -32759,6 +28902,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.45,
     family: "die Sprache",
     synonyms: {
       B2: ["der Linguist"],
@@ -32776,6 +28920,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
     family: "fordern",
     synonyms: {
       B1: ["zu viel verlangen"],
@@ -32793,6 +28938,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "fordern",
   },
   {
@@ -32807,6 +28953,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.6,
     family: "entspannen",
     synonyms: {
       B1: ["locker"],
@@ -32824,6 +28971,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.05,
     family: "teilen",
     synonyms: {
       B1: ["verteilen"],
@@ -32841,6 +28989,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     family: "das Leid",
     synonyms: {
       B1: ["das Mitgefühl"],
@@ -32858,6 +29007,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.0,
     family: "besser",
   },
   {
@@ -32872,6 +29022,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     family: "die Schulden",
   },
   {
@@ -32886,6 +29037,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.55,
     family: "hören",
   },
   {
@@ -32900,6 +29052,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     family: "die Aufgabe",
   },
   {
@@ -32914,6 +29067,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.0,
     family: "verhandeln",
   },
   {
@@ -32931,6 +29085,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.0,
     family: "die Werbung",
   },
   {
@@ -32945,6 +29100,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
     family: "die Sprache",
   },
   {
@@ -32959,20 +29115,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
-  },
-  {
-    id: 8514,
-    word: "ernst meinen",
-    translation: "to mean seriously",
-    definition: "Etwas aufrichtig sagen.",
-    example: "Ich meine das ernst.",
-    exampleTranslation: "I mean that seriously.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "ernst",
+    frequency: 3.24,
   },
   {
     id: 8515,
@@ -32986,6 +29129,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.47,
     family: "sagen",
   },
   {
@@ -33000,6 +29144,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.2,
     family: "vertreten",
   },
   {
@@ -33014,6 +29159,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     synonyms: {
       B2: ["zerstörerisch"],
     },
@@ -33030,6 +29176,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.72,
     family: "der Konflikt",
   },
   {
@@ -33044,6 +29191,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     family: "der Rat",
     synonyms: {
       B1: ["empfehlenswert"],
@@ -33061,6 +29209,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     family: "nehmen",
     synonyms: {
       B1: ["akzeptieren"],
@@ -33078,6 +29227,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
     family: "die Hitze",
   },
   {
@@ -33092,6 +29242,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.29,
     family: "das Problem",
   },
   {
@@ -33106,6 +29257,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     synonyms: {
       B1: ["die Zusammenfassung"],
     },
@@ -33122,6 +29274,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.27,
     family: "stimmen",
     synonyms: {
       B1: ["der Streit"],
@@ -33139,6 +29292,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.8,
     family: "verteilen",
   },
   {
@@ -33153,6 +29307,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     family: "der Tag",
   },
   {
@@ -33167,6 +29322,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.62,
     family: "die Bibliothek",
   },
   {
@@ -33181,6 +29337,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 41.7,
     family: "absehen",
     synonyms: {
       B1: ["außer"],
@@ -33198,6 +29355,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.82,
     family: "dringend",
   },
   {
@@ -33212,6 +29370,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 28.2,
     family: "laden",
     synonyms: {
       B1: ["die Belastung"],
@@ -33229,6 +29388,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 708,
     family: "machen",
   },
   {
@@ -33243,6 +29403,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
     family: "treiben",
     synonyms: {
       B1: ["führen"],
@@ -33260,6 +29421,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     family: "der Beruf",
   },
   {
@@ -33274,6 +29436,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     family: "kreativ",
     synonyms: {
       B1: ["erfinden"],
@@ -33291,6 +29454,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.5,
     synonyms: {
       B1: ["der Lebensstil"],
     },
@@ -33307,6 +29471,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.07,
     family: "der Nerv",
   },
   {
@@ -33321,6 +29486,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.5,
     family: "proben",
   },
   {
@@ -33335,6 +29501,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 31.6,
     family: "schicken",
   },
   {
@@ -33349,6 +29516,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     synonyms: {
       B1: ["clever"],
     },
@@ -33365,6 +29533,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.7,
     family: "fragen",
   },
   {
@@ -33379,6 +29548,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 57.5,
     family: "gleich",
     synonyms: {
       B1: ["gleichzeitig"],
@@ -33396,6 +29566,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.06,
     family: "der Nieselregen",
   },
   {
@@ -33410,6 +29581,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     family: "die Pflicht",
     synonyms: {
       B1: ["verpflichtend"],
@@ -33427,6 +29599,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
     family: "der Sturm",
   },
   {
@@ -33441,6 +29614,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.74,
     family: "die Zeit",
     synonyms: {
       B1: ["das Hobby"],
@@ -33458,6 +29632,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.45,
     family: "der Arzt",
   },
   {
@@ -33472,6 +29647,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.24,
     family: "sehen",
     synonyms: {
       B1: ["verstehen"],
@@ -33489,6 +29665,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
     synonyms: {
       B2: ["das Taktgefühl"],
     },
@@ -33505,6 +29682,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     family: "genau",
   },
   {
@@ -33519,6 +29697,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.57,
     family: "geschickt",
     synonyms: {
       B1: ["die Fähigkeit"],
@@ -33536,6 +29715,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     family: "Jura",
   },
   {
@@ -33550,6 +29730,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     family: "der Job",
   },
   {
@@ -33564,6 +29745,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 7.08,
     family: "absagen",
   },
   {
@@ -33578,6 +29760,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.16,
     family: "reiben",
   },
   {
@@ -33592,6 +29775,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     family: "erwarten",
   },
   {
@@ -33606,6 +29790,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
     family: "die Last",
     synonyms: {
       B1: ["gestresst"],
@@ -33623,6 +29808,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.5,
     family: "anstellen",
   },
   {
@@ -33637,6 +29823,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.5,
     family: "arbeitslos",
   },
   {
@@ -33651,6 +29838,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.6,
     family: "die Arbeit",
   },
   {
@@ -33665,6 +29853,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     family: "der Weg",
     synonyms: {
       B1: ["die Lösung"],
@@ -33682,6 +29871,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     family: "befragen",
   },
   {
@@ -33696,6 +29886,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.48,
     family: "sagen",
   },
   {
@@ -33710,6 +29901,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     family: "motivieren",
   },
   {
@@ -33724,6 +29916,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     family: "das Fach",
   },
   {
@@ -33738,6 +29931,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     family: "die Krise",
   },
   {
@@ -33752,6 +29946,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.83,
     family: "gestalten",
   },
   {
@@ -33766,6 +29961,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "die Frustration",
   },
   {
@@ -33780,6 +29976,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 29.5,
     family: "genug",
     synonyms: {
       B1: ["ausreichend"],
@@ -33797,6 +29994,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 49.0,
     family: "die Hauptsache",
     synonyms: {
       B1: ["vor allem"],
@@ -33814,6 +30012,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     family: "das Herz",
   },
   {
@@ -33828,6 +30027,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.38,
     family: "kooperieren",
   },
   {
@@ -33842,6 +30042,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
     family: "die Last",
     synonyms: {
       B1: ["störend"],
@@ -33859,6 +30060,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.7,
     synonyms: {
       B1: ["anziehen"],
     },
@@ -33875,6 +30077,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
     synonyms: {
       B2: ["einträglich"],
     },
@@ -33891,6 +30094,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     family: "der Mangel",
   },
   {
@@ -33905,6 +30109,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.13,
     family: "gehen",
   },
   {
@@ -33919,6 +30124,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "der Rest",
     synonyms: {
       B1: ["übrig"],
@@ -33936,6 +30142,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     family: "verzichten",
     synonyms: {
       B2: ["unentbehrlich"],
@@ -33953,6 +30160,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
     family: "verlassen",
     synonyms: {
       B1: ["zuverlässig"],
@@ -33970,6 +30178,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.29,
     family: "das Team",
   },
   {
@@ -33984,6 +30193,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.04,
     family: "der Bachelor",
   },
   {
@@ -33998,6 +30208,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.1,
     family: "durchführen",
   },
   {
@@ -34012,6 +30223,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     family: "kalkulieren",
     synonyms: {
       B1: ["die Berechnung"],
@@ -34029,6 +30241,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.4,
     family: "kennen",
     synonyms: {
       B1: ["das Wissen"],
@@ -34047,6 +30260,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     family: "das Konzept",
   },
   {
@@ -34061,6 +30275,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.51,
     family: "mitarbeiten",
   },
   {
@@ -34075,6 +30290,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.79,
     synonyms: {
       B1: ["vertrauenswürdig"],
     },
@@ -34091,6 +30307,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
   },
   {
     id: 8589,
@@ -34104,6 +30321,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     family: "die Übersicht",
     synonyms: {
       B1: ["klar"],
@@ -34121,6 +30339,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.82,
     family: "die Wirkung",
     synonyms: {
       B1: ["wirksam"],
@@ -34138,6 +30357,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.8,
     family: "wetten",
   },
   {
@@ -34152,6 +30372,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
   },
   {
     id: 8593,
@@ -34165,6 +30386,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     family: "das Glied",
     synonyms: {
       B1: ["ordnen"],
@@ -34182,6 +30404,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 49.0,
     family: "abschließen",
   },
   {
@@ -34196,6 +30419,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     family: "arbeiten",
   },
   {
@@ -34210,6 +30434,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.1,
     synonyms: {
       B1: ["die Stimmung"],
     },
@@ -34226,6 +30451,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
     family: "aussagen",
   },
   {
@@ -34240,6 +30466,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 21.9,
   },
   {
     id: 8599,
@@ -34253,6 +30480,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.71,
     family: "die Stelle",
   },
   {
@@ -34267,6 +30495,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     family: "die Verantwortung",
   },
   {
@@ -34281,6 +30510,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.72,
     family: "das Ausland",
   },
   {
@@ -34295,6 +30525,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "bisher",
     synonyms: {
       B1: ["früher"],
@@ -34312,6 +30543,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.29,
     family: "das Ziel",
   },
   {
@@ -34326,6 +30558,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     family: "hoffen",
   },
   {
@@ -34340,6 +30573,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
     family: "die Information",
   },
   {
@@ -34354,6 +30588,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.06,
     family: "jetzt",
     synonyms: {
       B1: ["aktuell"],
@@ -34371,6 +30606,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 38.9,
     family: "wechseln",
     synonyms: {
       B1: ["die Veränderung"],
@@ -34388,6 +30624,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
     family: "anschreiben",
     synonyms: {
       B1: ["die Adresse"],
@@ -34405,6 +30642,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     family: "bewerben",
   },
   {
@@ -34419,6 +30657,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.1,
     family: "aussprechen",
     synonyms: {
       B1: ["besonders"],
@@ -34436,6 +30675,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.22,
     synonyms: {
       B2: ["aufsteigen"],
     },
@@ -34452,6 +30692,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "bekleiden",
     synonyms: {
       B1: ["die Kleidung"],
@@ -34469,6 +30710,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.05,
     family: "der Lohn",
   },
   {
@@ -34485,26 +30727,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     family: "aufregen",
     synonyms: {
       B1: ["wecken"],
-    },
-  },
-  {
-    id: 8615,
-    word: "gefragt sein",
-    translation: "to be in demand",
-    definition: "Von vielen gewünscht werden.",
-    example: "Fachkräfte sind sehr gefragt.",
-    exampleTranslation: "Skilled workers are in high demand.",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "fragen",
-    synonyms: {
-      B1: ["begehrt sein"],
     },
   },
   {
@@ -34519,6 +30745,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.9,
     family: "das Geschäft",
   },
   {
@@ -34533,6 +30760,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     family: "bringen",
     synonyms: {
       B1: ["lehren"],
@@ -34550,6 +30778,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.04,
     family: "der Fluch",
   },
   {
@@ -34564,6 +30793,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.5,
     synonyms: {
       B1: ["bei uns"],
     },
@@ -34580,6 +30810,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 87.1,
     family: "neu",
     synonyms: {
       B1: ["wieder"],
@@ -34597,6 +30828,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.37,
     synonyms: {
       B1: ["fangen"],
     },
@@ -34613,6 +30845,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.6,
     family: "führen",
   },
   {
@@ -34627,6 +30860,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     family: "lieben",
     synonyms: {
       B1: ["die Neigung"],
@@ -34644,6 +30878,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     synonyms: {
       B1: ["überheblich"],
     },
@@ -34660,6 +30895,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     family: "der Import",
     synonyms: {
       B1: ["einführen"],
@@ -34677,6 +30913,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.5,
     family: "loben",
   },
   {
@@ -34691,6 +30928,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     family: "der Respekt",
   },
   {
@@ -34705,6 +30943,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     family: "die Lage",
   },
   {
@@ -34721,6 +30960,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     family: "trauen",
   },
   {
@@ -34735,6 +30975,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.7,
     family: "der Geist",
   },
   {
@@ -34749,6 +30990,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.41,
     family: "das Verbot",
   },
   {
@@ -34763,6 +31005,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     synonyms: {
       B1: ["stehlen"],
     },
@@ -34779,6 +31022,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.85,
   },
   {
     id: 8634,
@@ -34792,6 +31036,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     family: "beschädigen",
   },
   {
@@ -34806,6 +31051,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.85,
     family: "beherrschen",
   },
   {
@@ -34820,6 +31066,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 23.4,
     family: "stark",
     synonyms: {
       B1: ["kräftigen"],
@@ -34837,6 +31084,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     family: "die Tat",
   },
   {
@@ -34853,6 +31101,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.0,
     family: "geben",
     synonyms: {
       B1: ["abgeben"],
@@ -34870,6 +31119,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.1,
     family: "anerkennen",
   },
   {
@@ -34884,6 +31134,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.66,
     family: "bedürfen",
     synonyms: {
       B1: ["arm"],
@@ -34901,6 +31152,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     family: "ausgrenzen",
   },
   {
@@ -34915,6 +31167,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.45,
     family: "die Bevölkerung",
   },
   {
@@ -34929,6 +31182,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.59,
     family: "die Bildung",
   },
   {
@@ -34944,6 +31198,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.02,
     family: "die Bildung",
   },
   {
@@ -34958,6 +31213,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     family: "die Definition",
     synonyms: {
       B1: ["erklären"],
@@ -34975,6 +31231,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
   },
   {
     id: 8647,
@@ -34988,6 +31245,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     family: "fassen",
     synonyms: {
       B1: ["aufnehmen"],
@@ -35005,6 +31263,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.7,
   },
   {
     id: 8649,
@@ -35018,6 +31277,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
     family: "die Macht",
   },
   {
@@ -35032,6 +31292,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     family: "die Strafe",
     synonyms: {
       B1: ["das Verbrechen"],
@@ -35049,6 +31310,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     family: "jeweils",
   },
   {
@@ -35063,6 +31325,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     family: "erschrecken",
   },
   {
@@ -35077,6 +31340,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
     family: "streben",
   },
   {
@@ -35091,6 +31355,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.5,
     family: "fliehen",
   },
   {
@@ -35105,6 +31370,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.07,
     family: "fördern",
   },
   {
@@ -35119,6 +31385,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 30.2,
     synonyms: {
       B1: ["das Areal"],
     },
@@ -35135,6 +31402,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
     family: "die Gesundheit",
   },
   {
@@ -35149,6 +31417,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.78,
     family: "die Kleidung",
   },
   {
@@ -35163,6 +31432,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.0,
     synonyms: {
       B1: ["die Tagung"],
     },
@@ -35179,6 +31449,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 27.5,
   },
   {
     id: 8661,
@@ -35192,6 +31463,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     family: "die Katastrophe",
   },
   {
@@ -35206,6 +31478,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "die Not",
   },
   {
@@ -35220,6 +31493,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 26.3,
     family: "die Spende",
     synonyms: {
       B1: ["schenken"],
@@ -35237,6 +31511,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "die Sucht",
   },
   {
@@ -35251,6 +31526,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.94,
     family: "greifen",
   },
   {
@@ -35265,6 +31541,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.81,
     family: "parallel",
   },
   {
@@ -35281,6 +31558,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     family: "setzen",
   },
   {
@@ -35295,6 +31573,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.7,
     family: "das Prinzip",
     synonyms: {
       B1: ["grundsätzlich"],
@@ -35312,6 +31591,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
     family: "allgemein",
   },
   {
@@ -35326,6 +31606,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.24,
     synonyms: {
       B1: ["das Gleichgewicht"],
     },
@@ -35342,6 +31623,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.62,
     family: "erwerben",
   },
   {
@@ -35356,6 +31638,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.8,
     family: "die Gefahr",
   },
   {
@@ -35370,6 +31653,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.56,
     family: "zögern",
     synonyms: {
       B1: ["verschieben"],
@@ -35387,6 +31671,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     family: "erziehen",
   },
   {
@@ -35401,6 +31686,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 27.5,
     synonyms: {
       B1: ["der Plan"],
     },
@@ -35417,6 +31703,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     family: "das Thema",
   },
   {
@@ -35431,6 +31718,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.0,
     family: "lassen",
   },
   {
@@ -35445,6 +31733,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 89.1,
     family: "verfügen",
   },
   {
@@ -35459,6 +31748,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
     family: "nichts",
     synonyms: {
       B1: ["zerstören"],
@@ -35476,6 +31766,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.71,
     family: "leben",
   },
   {
@@ -35490,6 +31781,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.27,
     family: "zuneigen",
     synonyms: {
       B1: ["die Liebe"],
@@ -35507,6 +31799,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.5,
     synonyms: {
       B1: ["riesig"],
     },
@@ -35523,6 +31816,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.22,
     family: "das Leben",
   },
   {
@@ -35537,6 +31831,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.76,
     family: "die Mehrheit",
   },
   {
@@ -35551,6 +31846,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     family: "obwohl",
     synonyms: {
       B1: ["obwohl"],
@@ -35568,6 +31864,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.2,
     family: "orientieren",
   },
   {
@@ -35582,6 +31879,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.0,
     family: "zurückziehen",
   },
   {
@@ -35596,6 +31894,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.57,
     family: "bezahlen",
   },
   {
@@ -35610,6 +31909,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.17,
     family: "entscheiden",
     synonyms: {
       B1: ["unsicher"],
@@ -35627,6 +31927,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.0,
     family: "verändern",
   },
   {
@@ -35641,6 +31942,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     family: "vereinbar",
   },
   {
@@ -35655,6 +31957,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.98,
   },
   {
     id: 8693,
@@ -35668,6 +31971,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     synonyms: {
       B1: ["die Eigenart"],
     },
@@ -35684,6 +31988,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
     family: "der Nachteil",
   },
   {
@@ -35698,6 +32003,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.27,
     family: "bestechen",
     synonyms: {
       B1: ["überzeugend"],
@@ -35715,6 +32021,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.0,
     family: "betreiben",
   },
   {
@@ -35729,6 +32036,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     family: "der Bund",
   },
   {
@@ -35743,6 +32051,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 30.9,
   },
   {
     id: 8699,
@@ -35756,6 +32065,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.57,
   },
   {
     id: 8700,
@@ -35769,6 +32079,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     family: "die Kraft",
     synonyms: {
       B1: ["das Benzin"],
@@ -35786,6 +32097,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.51,
     family: "beachten",
   },
   {
@@ -35800,6 +32112,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     family: "übertreiben",
   },
   {
@@ -35814,6 +32127,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     family: "legen",
   },
   {
@@ -35830,6 +32144,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     family: "leihen",
     synonyms: {
       B1: ["leihen"],
@@ -35847,6 +32162,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     synonyms: {
       B1: ["sich beschweren"],
     },
@@ -35863,6 +32179,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.93,
     family: "der Mobilfunk",
   },
   {
@@ -35877,6 +32194,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.51,
     family: "die Qualität",
   },
   {
@@ -35891,6 +32209,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
   },
   {
     id: 8709,
@@ -35904,6 +32223,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     family: "das Symbol",
   },
   {
@@ -35918,6 +32238,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
     family: "regional",
   },
   {
@@ -35932,6 +32253,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.34,
     family: "das Entgelt",
     synonyms: {
       B1: ["kostenlos"],
@@ -35949,6 +32271,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     family: "verderben",
   },
   {
@@ -35963,6 +32286,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     family: "das Leben",
   },
   {
@@ -35979,6 +32303,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     family: "falten",
     synonyms: {
       B1: ["entwickeln"],
@@ -35996,6 +32321,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.51,
     synonyms: {
       B1: ["steuern"],
     },
@@ -36012,6 +32338,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     family: "bauen",
     synonyms: {
       B1: ["verringern"],
@@ -36031,6 +32358,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.45,
     family: "das Experiment",
   },
   {
@@ -36045,6 +32373,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     family: "erfinden",
   },
   {
@@ -36059,6 +32388,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.5,
     synonyms: {
       B1: ["der Versuch"],
     },
@@ -36075,6 +32405,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.48,
     family: "forschen",
   },
   {
@@ -36089,6 +32420,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.39,
     family: "führen",
   },
   {
@@ -36103,6 +32435,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     family: "lügen",
   },
   {
@@ -36117,6 +32450,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.37,
     family: "das Wort",
   },
   {
@@ -36131,6 +32465,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
   },
   {
     id: 8725,
@@ -36144,6 +32479,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.66,
   },
   {
     id: 8726,
@@ -36157,6 +32493,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     family: "bekannt",
   },
   {
@@ -36171,6 +32508,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     synonyms: {
       B1: ["so sehr"],
     },
@@ -36187,6 +32525,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.37,
     family: "wecken",
   },
   {
@@ -36201,6 +32540,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
   },
   {
     id: 8730,
@@ -36214,6 +32554,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.71,
     family: "kommunizieren",
   },
   {
@@ -36228,6 +32569,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
   },
   {
     id: 8732,
@@ -36241,6 +32583,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.7,
     family: "lang",
   },
   {
@@ -36255,6 +32598,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.1,
     family: "konzentrieren",
   },
   {
@@ -36269,6 +32613,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.56,
     family: "das Konzept",
   },
   {
@@ -36283,6 +32628,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     family: "die Mathematik",
   },
   {
@@ -36297,6 +32643,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     family: "die Natur",
   },
   {
@@ -36311,6 +32658,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.45,
     family: "die Pädagogik",
   },
   {
@@ -36325,6 +32673,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.2,
     synonyms: {
       B1: ["weich"],
     },
@@ -36341,6 +32690,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "scheu",
   },
   {
@@ -36355,6 +32705,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     synonyms: {
       B1: ["kleiner werden"],
     },
@@ -36371,6 +32722,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.42,
     family: "überleben",
   },
   {
@@ -36385,6 +32737,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     family: "fallen",
   },
   {
@@ -36397,6 +32750,7 @@ export const B2_Vocabulary = [
     thema: "Alltag",
     level: "B2",
     type: "Word",
+    frequency: 2.04,
     priority: "Medium",
     favorite: true,
   },
@@ -36412,6 +32766,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.26,
     family: "fallen",
   },
   {
@@ -36426,6 +32781,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 21.9,
     family: "oft",
     synonyms: {
       B1: ["häufig"],
@@ -36443,6 +32799,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.27,
   },
   {
     id: 8747,
@@ -36456,6 +32813,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
   },
   {
     id: 8748,
@@ -36469,6 +32827,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     synonyms: {
       B1: ["lügen"],
     },
@@ -36485,6 +32844,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.75,
     family: "sympathisch",
   },
   {
@@ -36499,6 +32859,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     family: "täuschen",
     synonyms: {
       B1: ["der Betrug"],
@@ -36516,6 +32877,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.0,
     synonyms: {
       B1: ["der Trend"],
     },
@@ -36532,6 +32894,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.0,
     family: "sehen",
   },
   {
@@ -36546,6 +32909,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 35.5,
     family: "verbreiten",
   },
   {
@@ -36560,6 +32924,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     family: "schaffen",
   },
   {
@@ -36574,6 +32939,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.49,
     family: "warnen",
   },
   {
@@ -36588,6 +32954,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
     family: "wohnen",
   },
   {
@@ -36602,6 +32969,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     family: "passen",
   },
   {
@@ -36616,6 +32984,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.41,
     family: "das Atom",
     synonyms: {
       B1: ["die Kernenergie"],
@@ -36633,6 +33002,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.55,
     family: "das Kraftwerk",
   },
   {
@@ -36647,6 +33017,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 38.0,
     family: "aufbauen",
   },
   {
@@ -36661,6 +33032,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.5,
     family: "tanken",
   },
   {
@@ -36675,6 +33047,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
     family: "kommen",
   },
   {
@@ -36689,6 +33062,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
   },
   {
     id: 8764,
@@ -36702,6 +33076,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     family: "bauen",
     synonyms: {
       B1: ["das Gebäude"],
@@ -36719,6 +33094,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
     family: "drohen",
   },
   {
@@ -36733,6 +33109,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.08,
   },
   {
     id: 8767,
@@ -36746,6 +33123,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     family: "Depression",
   },
   {
@@ -36760,6 +33138,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.49,
     family: "stürzen",
   },
   {
@@ -36774,6 +33153,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.9,
     family: "forschen",
   },
   {
@@ -36788,6 +33168,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.0,
     family: "schützen",
   },
   {
@@ -36802,6 +33183,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.0,
     family: "gewinnen",
   },
   {
@@ -36816,6 +33198,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     family: "das Wasser",
   },
   {
@@ -36830,6 +33213,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
   },
   {
     id: 8774,
@@ -36843,6 +33227,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.37,
     family: "lang",
     synonyms: {
       B1: ["haltbar"],
@@ -36860,6 +33245,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.55,
     family: "schlafen",
   },
   {
@@ -36874,6 +33260,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.37,
     synonyms: {
       B1: ["schlummern"],
     },
@@ -36890,6 +33277,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
   },
   {
     id: 8778,
@@ -36903,6 +33291,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.3,
     family: "fressen",
   },
   {
@@ -36917,6 +33306,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.11,
     family: "die Ökologie",
   },
   {
@@ -36931,6 +33321,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.7,
   },
   {
     id: 8781,
@@ -36944,6 +33335,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     family: "das Plastik",
   },
   {
@@ -36958,6 +33350,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.85,
     family: "das Radio",
   },
   {
@@ -36972,6 +33365,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
   },
   {
     id: 8784,
@@ -36985,6 +33379,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     synonyms: {
       B1: ["die Art"],
     },
@@ -37001,6 +33396,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
     family: "das Leben",
   },
   {
@@ -37015,6 +33411,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.0,
     family: "gehen",
     synonyms: {
       B1: ["vorbeigehen"],
@@ -37032,6 +33429,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     family: "mehr",
   },
   {
@@ -37046,6 +33444,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     family: "sinken",
   },
   {
@@ -37060,6 +33459,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.8,
   },
   {
     id: 8790,
@@ -37073,6 +33473,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     family: "werfen",
     synonyms: {
       B1: ["entsorgen"],
@@ -37090,6 +33491,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     family: "fallen",
   },
   {
@@ -37104,6 +33506,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 39.8,
   },
   {
     id: 8793,
@@ -37117,6 +33520,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     family: "der Druck",
   },
   {
@@ -37131,6 +33535,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.78,
     family: "arbeiten",
   },
   {
@@ -37145,6 +33550,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     family: "eifrig",
   },
   {
@@ -37159,6 +33565,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     family: "tauchen",
   },
   {
@@ -37173,6 +33580,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
     synonyms: {
       B1: ["der Gegner"],
     },
@@ -37189,6 +33597,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.57,
     family: "heben",
   },
   {
@@ -37203,6 +33612,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     synonyms: {
       B1: ["behindern"],
     },
@@ -37219,6 +33629,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     family: "das Herz",
   },
   {
@@ -37233,6 +33644,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
   },
   {
     id: 8802,
@@ -37246,6 +33658,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.41,
     family: "das Leben",
   },
   {
@@ -37260,6 +33673,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.08,
     family: "leisten",
   },
   {
@@ -37274,6 +33688,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.0,
     family: "die Medizin",
     synonyms: {
       B1: ["der Arzt"],
@@ -37291,6 +33706,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.69,
     family: "das Mittelalter",
   },
   {
@@ -37305,6 +33721,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.2,
     family: "die Nacht",
   },
   {
@@ -37319,6 +33736,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.59,
   },
   {
     id: 8808,
@@ -37332,6 +33750,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.5,
     family: "der Preis",
     synonyms: {
       B1: ["loben"],
@@ -37349,6 +33768,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.48,
     family: "die Rast",
     synonyms: {
       B1: ["unruhig"],
@@ -37366,6 +33786,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     family: "die Ruhe",
     synonyms: {
       B1: ["sich ausruhen"],
@@ -37383,6 +33804,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.21,
     family: "der Schlaf",
   },
   {
@@ -37397,6 +33819,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.52,
     family: "der Schlaf",
   },
   {
@@ -37411,6 +33834,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     family: "der Schlaf",
   },
   {
@@ -37425,6 +33849,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 33.1,
     family: "schneiden",
     synonyms: {
       B1: ["der Durchschnitt"],
@@ -37442,6 +33867,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 50.1,
   },
   {
     id: 8816,
@@ -37455,6 +33881,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
     synonyms: {
       B1: ["zuverlässig"],
     },
@@ -37471,6 +33898,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.07,
     synonyms: {
       B1: ["verschlafen"],
     },
@@ -37487,6 +33915,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.1,
     synonyms: {
       B1: ["laut"],
     },
@@ -37503,6 +33932,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
     family: "der Tag",
   },
   {
@@ -37517,6 +33947,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     family: "verschwenden",
   },
   {
@@ -37531,6 +33962,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.27,
     family: "das Vorbild",
   },
   {
@@ -37545,6 +33977,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.57,
     family: "rufen",
   },
   {
@@ -37559,6 +33992,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     family: "der Sinn",
     synonyms: {
       B1: ["stur"],
@@ -37576,6 +34010,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
     synonyms: {
       B1: ["der Strom"],
     },
@@ -37592,6 +34027,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     family: "der Erfolg",
   },
   {
@@ -37606,6 +34042,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.0,
     synonyms: {
       B1: ["das Ergebnis"],
     },
@@ -37622,6 +34059,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.8,
     family: "beschäftigen",
   },
   {
@@ -37636,6 +34074,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 74.1,
     family: "die Zeit",
     synonyms: {
       B1: ["momentan"],
@@ -37653,6 +34092,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.57,
   },
   {
     id: 8830,
@@ -37666,6 +34106,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
   },
   {
     id: 8831,
@@ -37679,6 +34120,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.51,
   },
   {
     id: 8832,
@@ -37692,6 +34134,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     synonyms: {
       B1: ["nachdenken"],
     },
@@ -37708,6 +34151,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.34,
   },
   {
     id: 8834,
@@ -37721,6 +34165,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.5,
     family: "der Inhalt",
   },
   {
@@ -37735,6 +34180,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.95,
     family: "lang",
   },
   {
@@ -37749,6 +34195,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
     family: "der Preis",
   },
   {
@@ -37763,6 +34210,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     family: "die Physik",
   },
   {
@@ -37777,6 +34225,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.5,
     family: "die Physik",
   },
   {
@@ -37791,6 +34240,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     synonyms: {
       B1: ["veröffentlichen"],
     },
@@ -37808,6 +34258,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 123,
   },
   {
     id: 8841,
@@ -37821,6 +34272,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
     family: "die Revolution",
   },
   {
@@ -37835,6 +34287,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.4,
     family: "vorder",
   },
   {
@@ -37849,6 +34302,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.78,
     synonyms: {
       B1: ["seltsam"],
     },
@@ -37865,6 +34319,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
     family: "der Begriff",
   },
   {
@@ -37879,6 +34334,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.13,
   },
   {
     id: 8846,
@@ -37892,6 +34348,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 33.1,
   },
   {
     id: 8847,
@@ -37905,6 +34362,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
   },
   {
     id: 8848,
@@ -37918,6 +34376,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     family: "benutzen",
   },
   {
@@ -37932,6 +34391,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.5,
   },
   {
     id: 8850,
@@ -37945,6 +34405,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.19,
     family: "klicken",
   },
   {
@@ -37959,6 +34420,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.7,
   },
   {
     id: 8852,
@@ -37972,6 +34434,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.18,
     family: "die Rechnung",
   },
   {
@@ -37986,6 +34449,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     family: "starten",
   },
   {
@@ -38000,6 +34464,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     family: "suchen",
   },
   {
@@ -38014,6 +34479,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     family: "verschlüsseln",
   },
   {
@@ -38028,6 +34494,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     family: "bequem",
   },
   {
@@ -38042,6 +34509,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     family: "der Preis",
   },
   {
@@ -38056,6 +34524,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.19,
     family: "das Produkt",
   },
   {
@@ -38070,6 +34539,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 36.3,
     family: "rufen",
     synonyms: {
       B1: ["das Ansehen"],
@@ -38087,6 +34557,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     family: "unterdrücken",
   },
   {
@@ -38101,6 +34572,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     synonyms: {
       B2: ["heftig"],
     },
@@ -38117,6 +34589,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.1,
     family: "einig",
     synonyms: {
       B1: ["verbinden"],
@@ -38134,6 +34607,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.7,
     family: "stark",
   },
   {
@@ -38148,6 +34622,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "der Versand",
   },
   {
@@ -38162,6 +34637,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     family: "die Daten",
   },
   {
@@ -38176,6 +34652,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     synonyms: {
       B1: ["das Ergebnis"],
     },
@@ -38192,6 +34669,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.76,
     family: "verkaufen",
   },
   {
@@ -38206,6 +34684,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.04,
     family: "der Vertrag",
   },
   {
@@ -38220,6 +34699,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.34,
     family: "der Widerruf",
   },
   {
@@ -38234,6 +34714,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     family: "geben",
   },
   {
@@ -38248,6 +34729,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.98,
     family: "anrufen",
   },
   {
@@ -38262,6 +34744,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.8,
     synonyms: {
       B1: ["der Trainer"],
     },
@@ -38278,6 +34761,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
   },
   {
     id: 8874,
@@ -38291,6 +34775,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.2,
     family: "wählen",
   },
   {
@@ -38305,6 +34790,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.59,
     family: "bringen",
   },
   {
@@ -38319,6 +34805,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.49,
     family: "haken",
     synonyms: {
       B1: ["nachfragen"],
@@ -38336,6 +34823,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.6,
     synonyms: {
       B1: ["die Rückmeldung"],
     },
@@ -38352,6 +34840,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     family: "nervös",
   },
   {
@@ -38366,6 +34855,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.45,
     family: "der Freund",
   },
   {
@@ -38382,6 +34872,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.48,
     family: "prägen",
     synonyms: {
       B1: ["lernen"],
@@ -38399,6 +34890,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 89.1,
   },
   {
     id: 8882,
@@ -38412,6 +34904,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.7,
     family: "das Leben",
   },
   {
@@ -38426,6 +34919,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
     family: "das Erbe",
   },
   {
@@ -38440,6 +34934,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     family: "der Teil",
   },
   {
@@ -38456,6 +34951,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
   },
   {
     id: 8886,
@@ -38469,6 +34965,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.13,
     family: "lernen",
   },
   {
@@ -38483,6 +34980,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
     family: "schlimm",
   },
   {
@@ -38497,6 +34995,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.0,
     family: "national",
   },
   {
@@ -38511,6 +35010,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     family: "die Kunst",
   },
   {
@@ -38525,6 +35025,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     family: "steigen",
   },
   {
@@ -38539,6 +35040,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 66.1,
     family: "verbinden",
   },
   {
@@ -38553,6 +35055,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.04,
     family: "unsicher",
   },
   {
@@ -38567,6 +35070,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.41,
     family: "gewiss",
     synonyms: {
       B1: ["kontrollieren"],
@@ -38584,6 +35088,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
   },
   {
     id: 8895,
@@ -38597,6 +35102,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.57,
     family: "bleiben",
   },
   {
@@ -38611,6 +35117,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     family: "wählen",
   },
   {
@@ -38625,6 +35132,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.04,
     synonyms: {
       B1: ["freundlich"],
     },
@@ -38641,6 +35149,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.5,
     family: "die Zeit",
   },
   {
@@ -38655,6 +35164,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     family: "sich benehmen",
     synonyms: {
       B1: ["das Verhalten"],
@@ -38672,6 +35182,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.83,
     family: "der Student",
   },
   {
@@ -38686,6 +35197,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     family: "würdig",
     synonyms: {
       B1: ["anerkennen"],
@@ -38703,6 +35215,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     family: "stehen",
   },
   {
@@ -38717,6 +35230,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.66,
     family: "hilfsbereit",
   },
   {
@@ -38731,6 +35245,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.05,
     family: "bestimmen",
   },
   {
@@ -38745,6 +35260,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.1,
     family: "die Kritik",
   },
   {
@@ -38759,6 +35275,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
     family: "die Umgangssprache",
   },
   {
@@ -38773,6 +35290,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
     family: "höflich",
   },
   {
@@ -38787,6 +35305,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.05,
     family: "das Team",
   },
   {
@@ -38801,6 +35320,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.78,
     family: "malen",
     synonyms: {
       B1: ["vorstellen"],
@@ -38818,6 +35338,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.02,
     family: "der Termin",
   },
   {
@@ -38832,6 +35353,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.25,
     family: "kommunizieren",
   },
   {
@@ -38846,6 +35368,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
   },
   {
     id: 8913,
@@ -38859,6 +35382,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.62,
     family: "planen",
   },
   {
@@ -38873,6 +35397,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.1,
   },
   {
     id: 8915,
@@ -38886,6 +35411,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.28,
     family: "die Kritik",
   },
   {
@@ -38900,6 +35426,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.47,
     family: "der Umgang",
   },
   {
@@ -38914,6 +35441,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.28,
     family: "sehen",
   },
   {
@@ -38928,6 +35456,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.0,
     family: "die Politik",
   },
   {
@@ -38942,6 +35471,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     family: "offen",
   },
   {
@@ -38956,6 +35486,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "denken",
   },
   {
@@ -38970,6 +35501,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.66,
     family: "klar",
   },
   {
@@ -38984,6 +35516,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     family: "schlagen",
   },
   {
@@ -38998,6 +35531,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     family: "schätzen",
     synonyms: {
       B1: ["die Anerkennung"],
@@ -39015,6 +35549,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 31.6,
     family: "viel",
   },
   {
@@ -39029,6 +35564,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     synonyms: {
       B1: ["gleichbleibend"],
     },
@@ -39045,6 +35581,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.69,
     family: "der Kaiser",
   },
   {
@@ -39059,6 +35596,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.76,
     family: "die Arbeit",
     synonyms: {
       B1: ["die Stimmung"],
@@ -39076,6 +35614,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     family: "tragen",
     synonyms: {
       B1: ["präsentieren"],
@@ -39093,6 +35632,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     family: "korrigieren",
   },
   {
@@ -39107,6 +35647,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.34,
     synonyms: {
       B1: ["berühmt"],
     },
@@ -39123,6 +35664,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     family: "der Befehl",
     synonyms: {
       B1: ["anordnen"],
@@ -39140,6 +35682,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     synonyms: {
       B1: ["der Vorteil"],
     },
@@ -39156,6 +35699,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     family: "lernen",
   },
   {
@@ -39170,6 +35714,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.7,
     family: "die Reform",
   },
   {
@@ -39184,6 +35729,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.26,
     family: "die Schule",
   },
   {
@@ -39198,6 +35744,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
   },
   {
     id: 8937,
@@ -39211,6 +35758,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     family: "das Tier",
   },
   {
@@ -39225,6 +35773,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 52.5,
   },
   {
     id: 8939,
@@ -39238,6 +35787,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.07,
     family: "das Aufsehen",
   },
   {
@@ -39252,6 +35802,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.1,
   },
   {
     id: 8941,
@@ -39265,6 +35816,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.13,
     family: "der Film",
   },
   {
@@ -39279,6 +35831,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     family: "das Geständnis",
     synonyms: {
       B1: ["zugeben"],
@@ -39296,6 +35849,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.76,
   },
   {
     id: 8944,
@@ -39309,6 +35863,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.44,
     family: "die Notiz",
   },
   {
@@ -39323,6 +35878,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     family: "der Schlag",
     synonyms: {
       B1: ["plötzlich"],
@@ -39340,6 +35896,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     family: "verdächtigen",
   },
   {
@@ -39356,6 +35913,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.34,
     family: "die Erpressung",
   },
   {
@@ -39372,6 +35930,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     family: "passen",
   },
   {
@@ -39386,6 +35945,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.8,
     family: "der Fall",
   },
   {
@@ -39400,6 +35960,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.29,
     family: "die Kultur",
   },
   {
@@ -39414,6 +35975,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.44,
     family: "bekannt",
     synonyms: {
       B1: ["berühmt"],
@@ -39431,6 +35993,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.57,
     synonyms: {
       B1: ["beeindruckend"],
     },
@@ -39447,6 +36010,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.5,
   },
   {
     id: 8954,
@@ -39460,6 +36024,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.24,
     family: "glauben",
   },
   {
@@ -39474,6 +36039,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.93,
     family: "informieren",
   },
   {
@@ -39488,6 +36054,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
   },
   {
     id: 8957,
@@ -39501,6 +36068,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.0,
     family: "deuten",
     synonyms: {
       B1: ["anspielen"],
@@ -39518,6 +36086,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     family: "rauben",
   },
   {
@@ -39532,6 +36101,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
   },
   {
     id: 8960,
@@ -39545,6 +36115,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
   },
   {
     id: 8961,
@@ -39558,6 +36129,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 28.8,
     family: "aufklären",
   },
   {
@@ -39572,6 +36144,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     family: "der Verdacht",
   },
   {
@@ -39586,6 +36159,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     synonyms: {
       B1: ["fröhlich"],
     },
@@ -39602,6 +36176,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.68,
     family: "bleiben",
   },
   {
@@ -39616,6 +36191,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
   },
   {
     id: 8966,
@@ -39629,6 +36205,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
     family: "sehen",
   },
   {
@@ -39643,6 +36220,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
   },
   {
     id: 8968,
@@ -39656,6 +36234,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 31.6,
     family: "der Erfolg",
     synonyms: {
       B1: ["stattfinden"],
@@ -39673,6 +36252,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
   },
   {
     id: 8970,
@@ -39686,6 +36266,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 28.8,
     family: "der Mensch",
   },
   {
@@ -39700,6 +36281,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.66,
     family: "die Muttersprache",
   },
   {
@@ -39714,6 +36296,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
   },
   {
     id: 8973,
@@ -39727,6 +36310,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
   },
   {
     id: 8974,
@@ -39740,6 +36324,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.5,
     family: "bereit",
   },
   {
@@ -39754,6 +36339,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     family: "lassen",
   },
   {
@@ -39768,6 +36354,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.91,
     family: "die Frage",
     synonyms: {
       B1: ["unsicher"],
@@ -39785,6 +36372,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.5,
     family: "gelingen",
   },
   {
@@ -39799,6 +36387,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     family: "lesen",
   },
   {
@@ -39813,6 +36402,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.7,
     family: "mischen",
   },
   {
@@ -39827,6 +36417,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     family: "die Philosophie",
   },
   {
@@ -39841,6 +36432,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.57,
     family: "das Schicksal",
   },
   {
@@ -39855,6 +36447,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     family: "skeptisch",
   },
   {
@@ -39869,6 +36462,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     family: "überlegen",
   },
   {
@@ -39883,6 +36477,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.45,
     family: "glaubwürdig",
   },
   {
@@ -39897,6 +36492,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.35,
     family: "sterben",
     synonyms: {
       B1: ["sterben"],
@@ -39914,6 +36510,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     family: "gehen",
   },
   {
@@ -39928,6 +36525,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
     family: "das Wunder",
     synonyms: {
       B1: ["wunderbar"],
@@ -39945,6 +36543,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.4,
     family: "das Buch",
   },
   {
@@ -39959,6 +36558,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     family: "anlehnen",
   },
   {
@@ -39973,6 +36573,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.85,
     family: "erben",
   },
   {
@@ -39987,6 +36588,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 70.8,
     synonyms: {
       B1: ["die Bevölkerung"],
     },
@@ -40003,6 +36605,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.41,
     family: "erkennen",
   },
   {
@@ -40017,6 +36620,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     family: "decken",
   },
   {
@@ -40031,6 +36635,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.8,
     family: "treten",
     synonyms: {
       B1: ["hineingehen"],
@@ -40048,6 +36653,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.26,
     family: "empfinden",
   },
   {
@@ -40062,6 +36668,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 21.9,
   },
   {
     id: 8997,
@@ -40075,6 +36682,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 45.7,
   },
   {
     id: 8998,
@@ -40088,6 +36696,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
   },
   {
     id: 8999,
@@ -40101,6 +36710,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
     family: "die Hand",
   },
   {
@@ -40115,6 +36725,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.95,
   },
   {
     id: 9001,
@@ -40128,6 +36739,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.34,
   },
   {
     id: 9002,
@@ -40141,6 +36753,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     family: "der Finger",
   },
   {
@@ -40155,6 +36768,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.7,
     family: "greifen",
     synonyms: {
       B1: ["verstehen"],
@@ -40172,6 +36786,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.8,
     family: "riechen",
   },
   {
@@ -40186,6 +36801,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.37,
     family: "rauschen",
   },
   {
@@ -40200,6 +36816,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
   },
   {
     id: 9007,
@@ -40213,6 +36830,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.66,
     family: "sehen",
   },
   {
@@ -40227,6 +36845,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     synonyms: {
       B1: ["die Tatsache"],
     },
@@ -40243,6 +36862,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     family: "die Fürsorge",
     synonyms: {
       B1: ["liebevoll"],
@@ -40260,6 +36880,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     family: "pflegen",
     synonyms: {
       B1: ["ordentlich"],
@@ -40277,6 +36898,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     family: "treten",
   },
   {
@@ -40291,6 +36913,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.0,
     synonyms: {
       B1: ["anfassen"],
     },
@@ -40307,6 +36930,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.5,
     family: "betrachten",
   },
   {
@@ -40321,6 +36945,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.45,
     family: "entdecken",
   },
   {
@@ -40335,6 +36960,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.71,
     family: "starr",
   },
   {
@@ -40349,6 +36975,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     family: "fertig",
   },
   {
@@ -40363,6 +36990,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     family: "das Format",
   },
   {
@@ -40377,6 +37005,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     family: "die Liste",
   },
   {
@@ -40391,6 +37020,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.21,
     family: "der Gegenstand",
   },
   {
@@ -40405,6 +37035,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.08,
     family: "inspirieren",
     synonyms: {
       B1: ["die Anregung"],
@@ -40422,6 +37053,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.6,
     family: "malen",
   },
   {
@@ -40436,6 +37068,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.52,
     family: "die Attraktion",
   },
   {
@@ -40450,6 +37083,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     family: "monoton",
   },
   {
@@ -40464,6 +37098,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
     family: "die Güte",
   },
   {
@@ -40478,6 +37113,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.57,
   },
   {
     id: 9026,
@@ -40491,6 +37127,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.71,
   },
   {
     id: 9027,
@@ -40504,6 +37141,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.15,
     family: "der Sieg",
   },
   {
@@ -40518,6 +37156,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.22,
   },
   {
     id: 9029,
@@ -40531,6 +37170,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.52,
   },
   {
     id: 9030,
@@ -40544,6 +37184,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.5,
   },
   {
     id: 9031,
@@ -40557,6 +37198,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.79,
     family: "die Musik",
   },
   {
@@ -40571,6 +37213,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.15,
     family: "der Sport",
   },
   {
@@ -40585,6 +37228,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
   },
   {
     id: 9034,
@@ -40598,6 +37242,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.7,
   },
   {
     id: 9035,
@@ -40611,6 +37256,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.79,
     family: "strömen",
   },
   {
@@ -40625,6 +37271,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.95,
   },
   {
     id: 9037,
@@ -40638,6 +37285,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.02,
     family: "vorangehen",
   },
   {
@@ -40652,6 +37300,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     family: "der Vordergrund",
   },
   {
@@ -40666,6 +37315,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.8,
     family: "wenden",
   },
   {
@@ -40680,6 +37330,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.2,
     family: "meist",
     synonyms: {
       B1: ["meistens"],
@@ -40697,6 +37348,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.75,
     family: "gehen",
     synonyms: {
       B1: ["sinken"],
@@ -40714,6 +37366,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     family: "schlagen",
   },
   {
@@ -40728,6 +37381,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     family: "der Verweis",
     synonyms: {
       B1: ["hinweisen"],
@@ -40745,6 +37399,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.2,
     family: "antik",
   },
   {
@@ -40759,6 +37414,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.2,
     family: "der Krieg",
   },
   {
@@ -40773,6 +37429,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.0,
   },
   {
     id: 9047,
@@ -40786,6 +37443,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.57,
     family: "faszinieren",
   },
   {
@@ -40800,6 +37458,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.27,
     family: "isolieren",
   },
   {
@@ -40814,6 +37473,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     family: "reizen",
   },
   {
@@ -40828,6 +37488,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.29,
     family: "die Rolle",
   },
   {
@@ -40842,6 +37503,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.09,
     family: "die Arbeit",
   },
   {
@@ -40856,6 +37518,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.5,
     family: "die Wahl",
   },
   {
@@ -40870,6 +37533,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     family: "die Distanz",
   },
   {
@@ -40884,6 +37548,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 26.9,
     family: "gründen",
   },
   {
@@ -40898,6 +37563,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.0,
     family: "die Initiative",
     synonyms: {
       B1: ["anstoßen"],
@@ -40915,6 +37581,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.56,
     family: "die Macht",
   },
   {
@@ -40929,6 +37596,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
   },
   {
     id: 9058,
@@ -40942,6 +37610,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
   },
   {
     id: 9059,
@@ -40955,6 +37624,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
   },
   {
     id: 9060,
@@ -40968,6 +37638,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.18,
     family: "zählen",
     synonyms: {
       B1: ["sehr viele"],
@@ -40985,6 +37656,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.0,
     family: "versorgen",
   },
   {
@@ -40999,6 +37671,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     synonyms: {
       B1: ["sich wundern"],
     },
@@ -41015,6 +37688,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.68,
     family: "der Protest",
   },
   {
@@ -41029,6 +37703,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 39.8,
   },
   {
     id: 9065,
@@ -41042,6 +37717,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
   },
   {
     id: 9066,
@@ -41055,6 +37731,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     family: "geben",
   },
   {
@@ -41069,6 +37746,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     family: "einführen",
     synonyms: {
       B1: ["der Import"],
@@ -41086,6 +37764,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
   },
   {
     id: 9069,
@@ -41099,6 +37778,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
   },
   {
     id: 9070,
@@ -41112,6 +37792,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
   },
   {
     id: 9071,
@@ -41125,6 +37806,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.22,
     family: "der Schutz",
   },
   {
@@ -41139,6 +37821,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.52,
     family: "der Vulkan",
   },
   {
@@ -41153,6 +37836,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.37,
     family: "laut",
   },
   {
@@ -41167,6 +37851,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.68,
     family: "verständlich",
   },
   {
@@ -41181,6 +37866,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     family: "das Buch",
   },
   {
@@ -41195,6 +37881,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.5,
     family: "gehen",
   },
   {
@@ -41209,6 +37896,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     family: "teilen",
   },
   {
@@ -41223,6 +37911,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.26,
     family: "der Riegel",
     synonyms: {
       B1: ["absperren"],
@@ -41240,6 +37929,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
     family: "absperren",
   },
   {
@@ -41254,6 +37944,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     family: "aufteilen",
   },
   {
@@ -41268,6 +37959,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.7,
     family: "ausbauen",
   },
   {
@@ -41282,6 +37974,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     family: "bauen",
     synonyms: {
       B1: ["erweitern"],
@@ -41299,6 +37992,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     family: "richten",
     synonyms: {
       B1: ["bauen"],
@@ -41316,6 +38010,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     family: "die Grenze",
   },
   {
@@ -41330,6 +38025,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.0,
     family: "der Komfort",
     synonyms: {
       B1: ["bequem"],
@@ -41347,6 +38043,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.01,
     family: "das Leben",
   },
   {
@@ -41361,6 +38058,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.5,
     family: "perfekt",
   },
   {
@@ -41375,6 +38073,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     family: "schließen",
   },
   {
@@ -41389,6 +38088,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     family: "hindern",
   },
   {
@@ -41403,6 +38103,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.2,
   },
   {
     id: 9091,
@@ -41416,6 +38117,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     family: "zusammenbrechen",
   },
   {
@@ -41430,6 +38132,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.76,
   },
   {
     id: 9093,
@@ -41443,6 +38146,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
     family: "die Platte",
   },
   {
@@ -41457,6 +38161,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.79,
   },
   {
     id: 9095,
@@ -41470,6 +38175,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     family: "die Taufe",
   },
   {
@@ -41486,6 +38192,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     family: "setzen",
   },
   {
@@ -41500,6 +38207,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
     family: "der Kaffee",
   },
   {
@@ -41514,6 +38222,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 38.9,
     family: "verlaufen",
   },
   {
@@ -41528,6 +38237,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     family: "die Wache",
   },
   {
@@ -41542,6 +38252,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     family: "gehen",
   },
   {
@@ -41556,6 +38267,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.01,
     synonyms: {
       B1: ["streng"],
     },
@@ -41572,6 +38284,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.57,
     family: "der Ausflug",
   },
   {
@@ -41586,6 +38299,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "das Verhalten",
   },
   {
@@ -41600,6 +38314,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.0,
     family: "öffnen",
   },
   {
@@ -41614,6 +38329,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.85,
     family: "lenken",
     synonyms: {
       B1: ["nachgeben"],
@@ -41631,6 +38347,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "der Zwang",
   },
   {
@@ -41645,6 +38362,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.2,
     family: "der Frieden",
   },
   {
@@ -41659,6 +38377,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.2,
     family: "fliehen",
   },
   {
@@ -41673,6 +38392,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     family: "vereinigen",
   },
   {
@@ -41687,6 +38407,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     family: "die Mauer",
   },
   {
@@ -41701,6 +38422,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.0,
     family: "die Presse",
   },
   {
@@ -41715,6 +38437,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     family: "die Presse",
   },
   {
@@ -41729,6 +38452,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.94,
   },
   {
     id: 9114,
@@ -41742,6 +38466,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.57,
     family: "der Zeuge",
   },
   {
@@ -41756,6 +38481,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 21.4,
   },
   {
     id: 9116,
@@ -41769,6 +38495,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     family: "der Minister",
   },
   {
@@ -41785,6 +38512,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.93,
     family: "die Fusion",
   },
   {
@@ -41801,6 +38529,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     family: "die Angst",
   },
   {
@@ -41815,6 +38544,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     family: "der Name",
   },
   {
@@ -41829,6 +38559,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.2,
     family: "hoch",
   },
   {
@@ -41843,6 +38574,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.1,
   },
   {
     id: 9122,
@@ -41856,6 +38588,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     synonyms: {
       B1: ["die Prüfung"],
     },
@@ -41872,6 +38605,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
     family: "das Gold",
   },
   {
@@ -41886,6 +38620,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
   },
   {
     id: 9125,
@@ -41899,6 +38634,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     family: "bewusst",
   },
   {
@@ -41913,6 +38649,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     synonyms: {
       B1: ["vorbei"],
     },
@@ -41929,6 +38666,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
   },
   {
     id: 9128,
@@ -41942,6 +38680,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.08,
     family: "laufen",
     synonyms: {
       B1: ["die Karriere"],
@@ -41959,6 +38698,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     family: "privat",
   },
   {
@@ -41973,6 +38713,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.05,
     family: "der Staat",
   },
   {
@@ -41987,6 +38728,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "beschäftigen",
   },
   {
@@ -42001,6 +38743,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     family: "verwandt",
   },
   {
@@ -42015,6 +38758,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.1,
     family: "wütend",
     synonyms: {
       B1: ["der Zorn"],
@@ -42032,6 +38776,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
     family: "gehen",
   },
   {
@@ -42046,6 +38791,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     family: "laden",
   },
   {
@@ -42060,6 +38806,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
   },
   {
     id: 9137,
@@ -42073,6 +38820,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "die Sehnsucht",
   },
   {
@@ -42087,6 +38835,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.01,
     family: "das Talent",
     synonyms: {
       B1: ["begabt"],
@@ -42104,6 +38853,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     synonyms: {
       B1: ["reichlich"],
     },
@@ -42120,6 +38870,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     family: "laufen",
   },
   {
@@ -42134,6 +38885,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     family: "knüpfen",
   },
   {
@@ -42148,6 +38900,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "beruhigen",
   },
   {
@@ -42162,6 +38915,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.1,
     family: "betreffen",
   },
   {
@@ -42176,6 +38930,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
   },
   {
     id: 9145,
@@ -42189,6 +38944,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.5,
     family: "gedenken",
   },
   {
@@ -42203,6 +38959,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.11,
     family: "das Gehirn",
   },
   {
@@ -42217,6 +38974,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.17,
     family: "die Gesundheit",
   },
   {
@@ -42231,6 +38989,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     family: "das Herz",
   },
   {
@@ -42245,6 +39004,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.93,
     family: "pessimistisch",
   },
   {
@@ -42259,6 +39019,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.51,
     family: "verzweifeln",
   },
   {
@@ -42273,6 +39034,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     family: "die Depression",
   },
   {
@@ -42287,6 +39049,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     family: "die Melancholie",
   },
   {
@@ -42301,6 +39064,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.59,
     family: "das Feuer",
   },
   {
@@ -42315,6 +39079,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.0,
   },
   {
     id: 9155,
@@ -42328,6 +39093,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.3,
     synonyms: {
       B1: ["kompliziert"],
     },
@@ -42344,6 +39110,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "brechen",
   },
   {
@@ -42358,6 +39125,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.6,
     family: "sprechen",
   },
   {
@@ -42372,6 +39140,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     family: "schlagen",
   },
   {
@@ -42386,6 +39155,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 41.7,
     family: "das Steuer",
     synonyms: {
       B1: ["lenken"],
@@ -42403,6 +39173,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
   },
   {
     id: 9161,
@@ -42416,6 +39187,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 38.9,
   },
   {
     id: 9162,
@@ -42429,6 +39201,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     family: "viel",
     synonyms: {
       B1: ["häufig"],
@@ -42446,6 +39219,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 58.9,
     synonyms: {
       B1: ["da"],
     },
@@ -42462,6 +39236,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     family: "wohl",
   },
   {
@@ -42476,6 +39251,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 28.2,
     family: "zunehmen",
   },
   {
@@ -42490,6 +39266,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     family: "ertragen",
   },
   {
@@ -42504,6 +39281,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     family: "verarbeiten",
   },
   {
@@ -42520,6 +39298,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     family: "wandeln",
   },
   {
@@ -42534,6 +39313,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     family: "der Vortrag",
   },
   {
@@ -42548,6 +39328,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     family: "betonen",
   },
   {
@@ -42562,6 +39343,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.9,
     family: "befehlen",
   },
   {
@@ -42576,6 +39358,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.76,
     family: "empört",
     synonyms: {
       B1: ["die Wut"],
@@ -42593,6 +39376,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.1,
     synonyms: {
       B1: ["böse"],
     },
@@ -42611,6 +39395,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     family: "schwach",
   },
   {
@@ -42625,6 +39410,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     family: "unendlich",
   },
   {
@@ -42639,6 +39425,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.45,
     family: "sterben",
   },
   {
@@ -42653,6 +39440,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
   },
   {
     id: 9178,
@@ -42666,6 +39454,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.32,
     family: "der Pessimismus",
   },
   {
@@ -42680,6 +39469,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     family: "die Struktur",
   },
   {
@@ -42694,6 +39484,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 30.9,
     family: "verstehen",
   },
   {
@@ -42706,6 +39497,7 @@ export const B2_Vocabulary = [
     thema: "Alltag",
     level: "B2",
     type: "Word",
+    frequency: 4.27,
     family: "holen",
     priority: "Medium",
     favorite: true,
@@ -42722,6 +39514,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 66.1,
     family: "fallen",
   },
   {
@@ -42736,6 +39529,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
     family: "entscheiden",
   },
   {
@@ -42750,6 +39544,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     family: "das Limit",
     synonyms: {
       B1: ["begrenzt"],
@@ -42767,6 +39562,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.65,
     family: "der Alltag",
   },
   {
@@ -42781,6 +39577,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     family: "außen",
   },
   {
@@ -42795,6 +39592,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     synonyms: {
       B1: ["pleite"],
     },
@@ -42811,6 +39609,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.69,
     family: "die Beerdigung",
   },
   {
@@ -42825,6 +39624,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 52.5,
     family: "beziehen",
   },
   {
@@ -42839,6 +39639,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 33.1,
     synonyms: {
       B1: ["danach"],
     },
@@ -42855,6 +39656,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
     family: "dichten",
   },
   {
@@ -42869,6 +39671,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.44,
     family: "laufen",
   },
   {
@@ -42883,6 +39686,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.05,
     family: "die Gesellschaft",
   },
   {
@@ -42897,6 +39701,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.12,
     family: "das Gesetz",
   },
   {
@@ -42911,6 +39716,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.2,
     family: "die Kunst",
   },
   {
@@ -42925,6 +39731,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
   },
   {
     id: 9197,
@@ -42938,6 +39745,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 29.5,
     family: "nieder",
     synonyms: {
       B1: ["der Verlust"],
@@ -42955,6 +39763,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.5,
   },
   {
     id: 9199,
@@ -42968,6 +39777,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.78,
     family: "sicher",
     synonyms: {
       B1: ["selbstbewusst"],
@@ -42985,6 +39795,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.08,
   },
   {
     id: 9201,
@@ -42998,6 +39809,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.48,
     family: "urteilen",
   },
   {
@@ -43012,6 +39824,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     family: "die Initiative",
   },
   {
@@ -43026,6 +39839,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.46,
     family: "der Job",
   },
   {
@@ -43040,6 +39854,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     synonyms: {
       B1: ["die Gewohnheit"],
     },
@@ -43056,6 +39871,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.79,
     family: "greifen",
   },
   {
@@ -43070,6 +39886,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.56,
     family: "der Kunde",
   },
   {
@@ -43084,6 +39901,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     synonyms: {
       B1: ["werfen"],
     },
@@ -43100,6 +39918,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     family: "die Philosophie",
   },
   {
@@ -43114,6 +39933,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "das Recht",
     synonyms: {
       B2: ["Jura"],
@@ -43131,6 +39951,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
   },
   {
     id: 9211,
@@ -43144,6 +39965,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
     family: "die Satire",
   },
   {
@@ -43158,6 +39980,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "spotten",
     synonyms: {
       B1: ["der Hohn"],
@@ -43175,6 +39998,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.26,
     family: "der Schatten",
   },
   {
@@ -43189,6 +40013,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.46,
     family: "erfüllen",
   },
   {
@@ -43203,6 +40028,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
     family: "der Ärger",
     synonyms: {
       B1: ["ärgern"],
@@ -43220,6 +40046,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     family: "verdecken",
   },
   {
@@ -43234,6 +40061,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.4,
     family: "viel",
     synonyms: {
       B1: ["viele"],
@@ -43253,6 +40081,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     family: "warm",
   },
   {
@@ -43267,6 +40096,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.26,
     family: "der Ton",
   },
   {
@@ -43281,6 +40111,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     family: "das Volk",
   },
   {
@@ -43295,6 +40126,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     family: "hören",
   },
   {
@@ -43309,6 +40141,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.2,
     family: "räumen",
   },
   {
@@ -43323,6 +40156,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.0,
     family: "fahren",
   },
   {
@@ -43337,6 +40171,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.6,
     family: "das Krankenhaus",
   },
   {
@@ -43351,6 +40186,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
     family: "die Diagnose",
   },
   {
@@ -43365,6 +40201,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.45,
     family: "der Körper",
   },
   {
@@ -43379,6 +40216,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.27,
     family: "das Geschäft",
   },
   {
@@ -43393,6 +40231,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
     family: "der Körper",
   },
   {
@@ -43407,6 +40246,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "treiben",
   },
   {
@@ -43421,6 +40261,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     family: "messen",
   },
   {
@@ -43435,6 +40276,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.25,
     family: "der Arzt",
   },
   {
@@ -43449,6 +40291,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.7,
     family: "kommen",
   },
   {
@@ -43463,6 +40306,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.45,
     family: "das Bündel",
   },
   {
@@ -43477,6 +40321,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.04,
     family: "atmen",
   },
   {
@@ -43491,6 +40336,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.05,
     family: "die Reaktion",
   },
   {
@@ -43505,6 +40351,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.65,
     family: "überzeugen",
   },
   {
@@ -43519,6 +40366,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.6,
     family: "mehr",
   },
   {
@@ -43533,6 +40381,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     family: "fallen",
   },
   {
@@ -43547,6 +40396,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.1,
     family: "der Einsatz",
   },
   {
@@ -43561,6 +40411,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.57,
     family: "selbst",
     synonyms: {
       B1: ["selbstständig"],
@@ -43578,6 +40429,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
     family: "die Hose",
   },
   {
@@ -43592,6 +40444,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.57,
     family: "krank",
   },
   {
@@ -43606,6 +40459,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.5,
     family: "leer",
   },
   {
@@ -43620,6 +40474,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.07,
     family: "messen",
   },
   {
@@ -43634,6 +40489,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     synonyms: {
       B1: ["schnell"],
     },
@@ -43650,6 +40506,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
   },
   {
     id: 9247,
@@ -43663,6 +40520,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     synonyms: {
       B1: ["einfach"],
     },
@@ -43679,6 +40537,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.57,
     synonyms: {
       B1: ["sich wehren"],
     },
@@ -43695,6 +40554,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     family: "warten",
   },
   {
@@ -43709,6 +40569,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
     family: "neu",
     synonyms: {
       B1: ["die Veränderung"],
@@ -43726,6 +40587,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.9,
     family: "beraten",
   },
   {
@@ -43740,6 +40602,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.68,
     family: "der Beruf",
   },
   {
@@ -43754,6 +40617,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.48,
     family: "die Arbeit",
   },
   {
@@ -43768,6 +40632,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.38,
     family: "die Rose",
   },
   {
@@ -43782,6 +40647,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     family: "sagen",
     synonyms: {
       B1: ["prophezeien"],
@@ -43799,6 +40665,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.79,
   },
   {
     id: 9257,
@@ -43812,6 +40679,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.2,
     family: "kommen",
   },
   {
@@ -43826,6 +40694,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     family: "anonym",
   },
   {
@@ -43840,6 +40709,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     family: "die Energie",
   },
   {
@@ -43854,6 +40724,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.45,
     family: "fliehen",
   },
   {
@@ -43868,6 +40739,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     family: "die Kosten",
     synonyms: {
       B1: ["billig"],
@@ -43885,6 +40757,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.32,
     family: "der Raum",
   },
   {
@@ -43899,6 +40772,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.2,
     family: "die Sonne",
   },
   {
@@ -43913,6 +40787,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.16,
     family: "wohnen",
   },
   {
@@ -43927,6 +40802,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.98,
     family: "ausstellen",
   },
   {
@@ -43941,6 +40817,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.15,
     family: "die Messe",
   },
   {
@@ -43955,6 +40832,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.69,
     family: "die Sage",
     synonyms: {
       B1: ["toll"],
@@ -43972,6 +40850,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.36,
     family: "die Werbung",
   },
   {
@@ -43986,6 +40865,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.13,
     family: "beschweren",
   },
   {
@@ -44000,6 +40880,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.0,
     family: "angebracht",
     synonyms: {
       B1: ["unpassend"],
@@ -44017,6 +40898,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     family: "das Theater",
   },
   {
@@ -44031,6 +40913,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     family: "die Ausbildung",
   },
   {
@@ -44045,6 +40928,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.37,
     family: "der Beruf",
   },
   {
@@ -44059,6 +40943,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.47,
     family: "der Beruf",
   },
   {
@@ -44073,6 +40958,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.6,
     family: "die Folge",
     synonyms: {
       B1: ["wegen"],
@@ -44090,6 +40976,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.3,
     family: "die Zukunft",
   },
   {
@@ -44104,6 +40991,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 50.1,
     family: "angreifen",
   },
   {
@@ -44118,6 +41006,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "der Angriff",
     synonyms: {
       B1: ["angreifen"],
@@ -44135,6 +41024,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     family: "löschen",
   },
   {
@@ -44149,6 +41039,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.7,
     family: "geben",
     synonyms: {
       B1: ["gehen"],
@@ -44166,6 +41057,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.2,
     family: "erkennen",
   },
   {
@@ -44180,6 +41072,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 41.7,
     family: "der Fisch",
   },
   {
@@ -44194,6 +41087,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.23,
     family: "die Forschung",
   },
   {
@@ -44208,6 +41102,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 26.3,
     family: "raten",
   },
   {
@@ -44222,6 +41117,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
   },
   {
     id: 9286,
@@ -44235,6 +41131,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.66,
     family: "das Thema",
   },
   {
@@ -44249,6 +41146,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.45,
   },
   {
     id: 9288,
@@ -44262,6 +41160,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.09,
     family: "das Meer",
   },
   {
@@ -44276,6 +41175,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 21.4,
     synonyms: {
       B1: ["das Volk"],
     },
@@ -44292,6 +41192,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.5,
   },
   {
     id: 9291,
@@ -44305,6 +41206,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
   },
   {
     id: 9292,
@@ -44318,6 +41220,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.94,
     family: "bringen",
     synonyms: {
       B1: ["töten"],
@@ -44335,6 +41238,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 31.6,
     family: "verbrechen",
   },
   {
@@ -44349,24 +41253,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.72,
     family: "sprechen",
-  },
-  {
-    id: 9295,
-    word: "zustande kommen",
-    translation: "to come about",
-    definition: "Entstehen, gelingen.",
-    example: "Das Treffen kam nicht zustande.",
-    exampleTranslation: "The meeting did not come about.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Stand",
-    synonyms: {
-      B1: ["stattfinden"],
-    },
   },
   {
     id: 9296,
@@ -44380,6 +41268,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     family: "zwischen",
     synonyms: {
       B1: ["der Vorfall"],
@@ -44397,6 +41286,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.5,
   },
   {
     id: 9298,
@@ -44410,6 +41300,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.83,
     family: "die Astronomie",
   },
   {
@@ -44424,6 +41315,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     family: "begabt",
     synonyms: {
       B1: ["das Talent"],
@@ -44441,6 +41333,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     family: "der Name",
   },
   {
@@ -44455,6 +41348,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.15,
     family: "die Lunge",
   },
   {
@@ -44469,6 +41363,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
   },
   {
     id: 9303,
@@ -44482,6 +41377,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     family: "der Professor",
   },
   {
@@ -44496,6 +41392,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     synonyms: {
       B1: ["sehr"],
     },
@@ -44512,6 +41409,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     family: "die Umwelt",
     synonyms: {
       B1: ["umweltfreundlich"],
@@ -44529,6 +41427,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.74,
   },
   {
     id: 9307,
@@ -44542,6 +41441,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.68,
   },
   {
     id: 9308,
@@ -44555,6 +41455,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     family: "die Zukunft",
   },
   {
@@ -44569,6 +41470,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
     family: "die Geburt",
   },
   {
@@ -44583,6 +41485,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.43,
     family: "spannen",
   },
   {
@@ -44597,6 +41500,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.83,
     family: "schieben",
     synonyms: {
       B1: ["verschieben"],
@@ -44616,6 +41520,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     family: "drücken",
     synonyms: {
       B1: ["sagen"],
@@ -44633,6 +41538,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
     family: "schütten",
   },
   {
@@ -44649,6 +41555,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.76,
     family: "tauschen",
   },
   {
@@ -44663,6 +41570,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     family: "drohen",
   },
   {
@@ -44677,6 +41585,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.59,
   },
   {
     id: 9317,
@@ -44690,6 +41599,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     family: "ekeln",
   },
   {
@@ -44704,6 +41614,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
   },
   {
     id: 9319,
@@ -44717,6 +41628,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     synonyms: {
       B1: ["die Doktorarbeit"],
     },
@@ -44733,6 +41645,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.65,
     family: "entwickeln",
   },
   {
@@ -44747,6 +41660,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     family: "lernen",
   },
   {
@@ -44761,6 +41675,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     family: "der Filter",
   },
   {
@@ -44775,6 +41690,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     family: "das Gesicht",
   },
   {
@@ -44789,6 +41705,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 26.9,
     family: "handeln",
   },
   {
@@ -44803,6 +41720,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     synonyms: {
       B1: ["weinen"],
     },
@@ -44819,6 +41737,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
   },
   {
     id: 9327,
@@ -44832,6 +41751,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.62,
     synonyms: {
       B1: ["nachmachen"],
     },
@@ -44848,6 +41768,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     family: "rational",
   },
   {
@@ -44864,6 +41785,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.45,
     family: "isoliert",
   },
   {
@@ -44878,6 +41800,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.32,
     family: "der Körper",
   },
   {
@@ -44892,6 +41815,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     family: "kühl",
   },
   {
@@ -44906,6 +41830,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     family: "lahm",
   },
   {
@@ -44920,6 +41845,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 67.6,
     family: "leiden",
   },
   {
@@ -44934,6 +41860,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.95,
     family: "der Wert",
     synonyms: {
       B1: ["schlecht"],
@@ -44951,6 +41878,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     family: "der Nerv",
   },
   {
@@ -44965,6 +41893,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     family: "die Obsession",
   },
   {
@@ -44979,6 +41908,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     family: "orientieren",
   },
   {
@@ -44993,6 +41923,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.98,
     synonyms: {
       B1: ["die Angst"],
     },
@@ -45009,6 +41940,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     synonyms: {
       B1: ["körperlich"],
     },
@@ -45025,6 +41957,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     synonyms: {
       B1: ["hauptsächlich"],
     },
@@ -45041,6 +41974,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     family: "promovieren",
   },
   {
@@ -45055,6 +41989,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
     family: "die Psychologie",
   },
   {
@@ -45069,6 +42004,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     family: "die Therapie",
   },
   {
@@ -45083,6 +42019,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "saugen",
     synonyms: {
       B1: ["das Baby"],
@@ -45100,6 +42037,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     family: "der Schaden",
   },
   {
@@ -45114,6 +42052,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.1,
   },
   {
     id: 9347,
@@ -45127,6 +42066,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     family: "der Schock",
   },
   {
@@ -45141,6 +42081,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "die Seele",
   },
   {
@@ -45155,6 +42096,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.66,
     synonyms: {
       B1: ["zweitrangig"],
     },
@@ -45171,6 +42113,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
     family: "die Gruppe",
   },
   {
@@ -45185,6 +42128,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     family: "traurig",
   },
   {
@@ -45199,6 +42143,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     family: "überfordern",
   },
   {
@@ -45213,6 +42158,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.26,
     family: "das Verhalten",
   },
   {
@@ -45227,6 +42173,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.0,
     family: "der Versager",
     synonyms: {
       B1: ["scheitern"],
@@ -45244,6 +42191,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "der Wert",
   },
   {
@@ -45258,6 +42206,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     family: "wirken",
   },
   {
@@ -45272,6 +42221,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.26,
     family: "das Ziel",
   },
   {
@@ -45286,6 +42236,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.8,
     family: "geben",
     synonyms: {
       B1: ["gestehen"],
@@ -45303,6 +42254,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.7,
   },
   {
     id: 9360,
@@ -45316,6 +42268,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.37,
     synonyms: {
       B1: ["vorhersehen"],
     },
@@ -45332,6 +42285,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     family: "gehen",
   },
   {
@@ -45349,6 +42303,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     family: "blamieren",
   },
   {
@@ -45363,6 +42318,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.51,
     family: "denken",
   },
   {
@@ -45377,6 +42333,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.2,
     family: "der Effekt",
     synonyms: {
       B1: ["wirksam"],
@@ -45394,6 +42351,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.26,
     family: "ehemals",
     synonyms: {
       B1: ["früher"],
@@ -45411,6 +42369,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     family: "das Ende",
   },
   {
@@ -45425,6 +42384,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     family: "fix",
   },
   {
@@ -45439,6 +42399,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.7,
     family: "langen",
     synonyms: {
       B1: ["kommen"],
@@ -45456,6 +42417,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.6,
   },
   {
     id: 9370,
@@ -45469,6 +42431,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     family: "akzeptieren",
   },
   {
@@ -45483,6 +42446,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     synonyms: {
       B1: ["der Einzelne"],
     },
@@ -45499,6 +42463,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.44,
     family: "reparieren",
   },
   {
@@ -45513,6 +42478,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     family: "die Klammer",
   },
   {
@@ -45527,6 +42493,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.57,
   },
   {
     id: 9375,
@@ -45540,6 +42507,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.66,
     family: "die Kultur",
   },
   {
@@ -45554,6 +42522,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.38,
     family: "der Scherz",
   },
   {
@@ -45568,6 +42537,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 33.1,
   },
   {
     id: 9378,
@@ -45581,6 +42551,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.43,
     family: "der Takt",
   },
   {
@@ -45597,6 +42568,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.2,
     family: "vertrauen",
     synonyms: {
       B1: ["vertrauen"],
@@ -45614,6 +42586,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.76,
     family: "fliegen",
   },
   {
@@ -45628,6 +42601,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.41,
     family: "übermitteln",
   },
   {
@@ -45642,6 +42616,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.74,
     family: "beschreiben",
   },
   {
@@ -45656,6 +42631,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.45,
     family: "vergessen",
   },
   {
@@ -45670,6 +42646,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     family: "verlegen",
   },
   {
@@ -45684,6 +42661,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.55,
     family: "vertrauen",
     synonyms: {
       B1: ["zuverlässig"],
@@ -45701,6 +42679,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.24,
     family: "viel",
   },
   {
@@ -45715,6 +42694,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     family: "vollständig",
   },
   {
@@ -45729,6 +42709,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     family: "vorhersehen",
   },
   {
@@ -45743,6 +42724,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     family: "vorhersehbar",
   },
   {
@@ -45757,6 +42739,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.26,
     synonyms: {
       B1: ["elegant"],
     },
@@ -45773,6 +42756,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
     family: "das Wissen",
   },
   {
@@ -45787,6 +42771,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     family: "der Wandel",
     synonyms: {
       B1: ["sich verändern"],
@@ -45804,6 +42789,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.51,
     family: "die Zeit",
   },
   {
@@ -45820,6 +42806,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     family: "halten",
   },
   {
@@ -45834,6 +42821,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.27,
   },
   {
     id: 9396,
@@ -45847,6 +42835,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.59,
     family: "schneiden",
   },
   {
@@ -45861,6 +42850,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.31,
   },
   {
     id: 9398,
@@ -45874,6 +42864,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     synonyms: {
       B1: ["lange"],
     },
@@ -45890,6 +42881,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     synonyms: {
       B1: ["selbstständig"],
     },
@@ -45906,6 +42898,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     family: "fest",
   },
   {
@@ -45920,6 +42913,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.24,
     family: "die Last",
   },
   {
@@ -45934,6 +42928,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
     family: "tätig",
     synonyms: {
       B1: ["drücken"],
@@ -45951,6 +42946,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.11,
     family: "der Angriff",
   },
   {
@@ -45965,6 +42961,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.51,
     family: "der Draht",
   },
   {
@@ -45979,6 +42976,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     family: "die Fläche",
   },
   {
@@ -45993,6 +42991,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.62,
     family: "gehen",
     synonyms: {
       B1: ["üblich"],
@@ -46010,6 +43009,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     family: "erlauben",
     synonyms: {
       B1: ["erlauben"],
@@ -46027,6 +43027,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
   },
   {
     id: 9409,
@@ -46040,24 +43041,11 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
     family: "der Harm",
     synonyms: {
       B1: ["ungefährlich"],
     },
-  },
-  {
-    id: 9410,
-    word: "imstande sein",
-    translation: "to be capable",
-    definition: "Fähig sein, etwas zu tun.",
-    example: "Er ist imstande, es zu schaffen.",
-    exampleTranslation: "He is capable of managing it.",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Stand",
   },
   {
     id: 9411,
@@ -46071,6 +43059,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
   },
   {
     id: 9412,
@@ -46084,6 +43073,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.0,
     family: "interagieren",
   },
   {
@@ -46098,6 +43088,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.48,
   },
   {
     id: 9414,
@@ -46111,6 +43102,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.48,
     family: "lahm",
   },
   {
@@ -46125,6 +43117,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.36,
     family: "glauben",
     synonyms: {
       B1: ["gutgläubig"],
@@ -46142,6 +43135,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.0,
   },
   {
     id: 9417,
@@ -46155,6 +43149,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "die Nachricht",
   },
   {
@@ -46169,6 +43164,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.23,
     family: "persönlich",
   },
   {
@@ -46183,6 +43179,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.79,
     family: "die Lücke",
   },
   {
@@ -46197,6 +43194,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.4,
   },
   {
     id: 9421,
@@ -46210,6 +43208,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.16,
     family: "der Nutzen",
   },
   {
@@ -46224,6 +43223,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
   },
   {
     id: 9423,
@@ -46237,6 +43237,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.74,
     synonyms: {
       B1: ["der Beitrag"],
     },
@@ -46253,6 +43254,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
   },
   {
     id: 9425,
@@ -46266,6 +43268,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.0,
   },
   {
     id: 9426,
@@ -46279,6 +43282,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.26,
     family: "der Skandal",
   },
   {
@@ -46293,6 +43297,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     family: "das Thema",
   },
   {
@@ -46307,6 +43312,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
   },
   {
     id: 9429,
@@ -46320,6 +43326,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     family: "umfassen",
     synonyms: {
       B1: ["vollständig"],
@@ -46337,6 +43344,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.09,
     family: "ahnen",
   },
   {
@@ -46351,6 +43359,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.22,
     family: "der Verschleiß",
   },
   {
@@ -46365,6 +43374,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.0,
   },
   {
     id: 9433,
@@ -46378,6 +43388,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     family: "weit",
   },
   {
@@ -46394,6 +43405,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.19,
     family: "schweifen",
   },
   {
@@ -46410,6 +43422,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     family: "wenden",
     synonyms: {
       B1: ["verhindern"],
@@ -46427,6 +43440,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     family: "aktiv",
   },
   {
@@ -46441,6 +43455,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     family: "regen",
     synonyms: {
       B1: ["fördern"],
@@ -46458,6 +43473,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.36,
     family: "reich",
   },
   {
@@ -46472,6 +43488,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
     family: "antreiben",
   },
   {
@@ -46486,6 +43503,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.23,
     family: "sterben",
   },
   {
@@ -46500,6 +43518,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     family: "ausstoßen",
     synonyms: {
       B1: ["die Emission"],
@@ -46517,6 +43536,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     family: "stoßen",
   },
   {
@@ -46531,6 +43551,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.33,
     family: "der Staub",
   },
   {
@@ -46545,6 +43566,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.7,
     synonyms: {
       B1: ["ansehen"],
     },
@@ -46561,6 +43583,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     family: "die Bewunderung",
   },
   {
@@ -46575,6 +43598,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.62,
     family: "der Boykott",
   },
   {
@@ -46589,6 +43613,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     family: "der Damm",
     synonyms: {
       B1: ["begrenzen"],
@@ -46606,6 +43631,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     family: "die Verpackung",
   },
   {
@@ -46622,6 +43648,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
   },
   {
     id: 9450,
@@ -46637,6 +43664,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "warm",
   },
   {
@@ -46651,6 +43679,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.91,
     synonyms: {
       B1: ["das Stück"],
     },
@@ -46667,6 +43696,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.95,
     family: "bleiben",
   },
   {
@@ -46681,6 +43711,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     synonyms: {
       B1: ["das Hochwasser"],
     },
@@ -46697,6 +43728,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.71,
     family: "setzen",
   },
   {
@@ -46711,6 +43743,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     family: "der Stein",
   },
   {
@@ -46725,6 +43758,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     family: "wachsen",
   },
   {
@@ -46739,6 +43773,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
     family: "die Gier",
   },
   {
@@ -46753,6 +43788,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     family: "die Industrie",
   },
   {
@@ -46767,6 +43803,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     family: "komfortabel",
   },
   {
@@ -46781,6 +43818,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     synonyms: {
       B1: ["ausgleichen"],
     },
@@ -46797,6 +43835,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.68,
     family: "der Krebs",
   },
   {
@@ -46811,6 +43850,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
   },
   {
     id: 9463,
@@ -46824,6 +43864,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.5,
     family: "laut",
   },
   {
@@ -46838,6 +43879,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.5,
     family: "luxuriös",
   },
   {
@@ -46852,6 +43894,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     family: "die Masse",
   },
   {
@@ -46866,6 +43909,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.72,
     synonyms: {
       B1: ["das Problem"],
     },
@@ -46882,6 +43926,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.09,
     family: "die Pflanze",
   },
   {
@@ -46896,6 +43941,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.38,
   },
   {
     id: 9469,
@@ -46909,6 +43955,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
   },
   {
     id: 9470,
@@ -46922,6 +43969,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     family: "quälen",
   },
   {
@@ -46936,6 +43984,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.98,
     family: "die Qual",
   },
   {
@@ -46950,6 +43999,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
   },
   {
     id: 9473,
@@ -46963,6 +44013,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
   },
   {
     id: 9474,
@@ -46976,6 +44027,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.51,
     family: "strahlen",
   },
   {
@@ -46990,6 +44042,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.08,
   },
   {
     id: 9476,
@@ -47003,6 +44056,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     family: "denken",
   },
   {
@@ -47017,6 +44071,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     family: "das Kraut",
   },
   {
@@ -47031,6 +44086,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.15,
     family: "untätig",
   },
   {
@@ -47045,6 +44101,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.8,
     family: "vergleichen",
   },
   {
@@ -47059,6 +44116,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.05,
   },
   {
     id: 9481,
@@ -47074,6 +44132,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.24,
     family: "gering",
     synonyms: {
       B1: ["senken"],
@@ -47093,6 +44152,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     family: "schlecht",
   },
   {
@@ -47107,6 +44167,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     family: "schreiben",
     synonyms: {
       B1: ["verlangen"],
@@ -47124,6 +44185,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     family: "weiden",
   },
   {
@@ -47138,6 +44200,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.22,
     family: "brechen",
   },
   {
@@ -47152,6 +44215,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     family: "fallen",
     synonyms: {
       B1: ["entstehen"],
@@ -47169,6 +44233,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
     family: "anhängen",
   },
   {
@@ -47183,6 +44248,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
   },
   {
     id: 9489,
@@ -47196,6 +44262,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.85,
     family: "sortieren",
   },
   {
@@ -47213,6 +44280,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     family: "der Auftrag",
   },
   {
@@ -47227,6 +44295,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.93,
     family: "bedenken",
   },
   {
@@ -47241,6 +44310,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     family: "fragen",
   },
   {
@@ -47255,6 +44325,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.35,
     family: "fügen",
     synonyms: {
       B1: ["beilegen"],
@@ -47272,6 +44343,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     family: "messen",
   },
   {
@@ -47286,6 +44358,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.94,
   },
   {
     id: 9496,
@@ -47299,6 +44372,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.48,
     family: "der Topf",
   },
   {
@@ -47313,6 +44387,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "erzeugen",
     synonyms: {
       B1: ["der Hersteller"],
@@ -47330,6 +44405,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.66,
     family: "die Gastronomie",
   },
   {
@@ -47344,6 +44420,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.23,
     family: "verlieren",
   },
   {
@@ -47358,6 +44435,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.25,
     family: "der Handel",
   },
   {
@@ -47372,6 +44450,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.09,
     family: "sprechen",
   },
   {
@@ -47386,6 +44465,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     family: "die Inspiration",
     synonyms: {
       B1: ["anregen"],
@@ -47403,6 +44483,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.0,
     synonyms: {
       B1: ["schief"],
     },
@@ -47419,6 +44500,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     family: "das Lager",
     synonyms: {
       B1: ["aufbewahren"],
@@ -47436,6 +44518,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.91,
   },
   {
     id: 9506,
@@ -47449,6 +44532,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     family: "das Maß",
     synonyms: {
       B1: ["übertrieben"],
@@ -47466,6 +44550,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.09,
     family: "der Ruf",
     synonyms: {
       B1: ["berühmt"],
@@ -47483,6 +44568,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.81,
   },
   {
     id: 9509,
@@ -47496,6 +44582,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     family: "der Schimmel",
   },
   {
@@ -47510,6 +44597,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
   },
   {
     id: 9511,
@@ -47523,6 +44611,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 38.9,
     family: "die Tat",
     synonyms: {
       B1: ["beschäftigt"],
@@ -47540,6 +44629,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.78,
     family: "das Angebot",
   },
   {
@@ -47554,6 +44644,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     family: "die Form",
   },
   {
@@ -47568,6 +44659,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.76,
     family: "fein",
   },
   {
@@ -47582,6 +44674,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.23,
     synonyms: {
       B1: ["verderben"],
     },
@@ -47598,6 +44691,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
     synonyms: {
       B1: ["verschwenden"],
     },
@@ -47614,6 +44708,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     family: "der Wert",
     synonyms: {
       B1: ["nutzen"],
@@ -47631,6 +44726,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     family: "lassen",
   },
   {
@@ -47645,6 +44741,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.62,
     family: "vollständig",
   },
   {
@@ -47659,6 +44756,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     synonyms: {
       B1: ["essen"],
     },
@@ -47675,6 +44773,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.2,
     family: "schnell",
   },
   {
@@ -47689,6 +44788,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     family: "schmeißen",
     synonyms: {
       B1: ["wegwerfen"],
@@ -47706,6 +44806,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.71,
     family: "sehen",
   },
   {
@@ -47720,6 +44821,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.75,
   },
   {
     id: 9525,
@@ -47733,6 +44835,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 35.5,
     family: "scheinen",
     synonyms: {
       B1: ["offenbar"],
@@ -47750,6 +44853,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
     family: "anwesend",
   },
   {
@@ -47764,6 +44868,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     family: "die Arbeit",
   },
   {
@@ -47778,6 +44883,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     family: "attraktiv",
   },
   {
@@ -47792,6 +44898,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.0,
     family: "aufsteigen",
   },
   {
@@ -47806,6 +44913,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.32,
     family: "handeln",
   },
   {
@@ -47820,6 +44928,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     family: "schreiben",
   },
   {
@@ -47834,6 +44943,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.95,
     family: "reisen",
   },
   {
@@ -47848,6 +44958,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "der Beruf",
   },
   {
@@ -47862,6 +44973,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 28.8,
     family: "das Zeichen",
     synonyms: {
       B1: ["nennen"],
@@ -47879,6 +44991,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.85,
     family: "danken",
   },
   {
@@ -47893,6 +45006,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.04,
     family: "die Daten",
   },
   {
@@ -47907,6 +45021,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     synonyms: {
       B1: ["aktiv"],
     },
@@ -47923,6 +45038,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     family: "reden",
   },
   {
@@ -47937,6 +45053,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     family: "das Einvernehmen",
   },
   {
@@ -47951,6 +45068,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.71,
     family: "ergeben",
   },
   {
@@ -47965,6 +45083,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.02,
     family: "fließen",
   },
   {
@@ -47979,6 +45098,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.9,
     synonyms: {
       B1: ["der Schwerpunkt"],
     },
@@ -47997,6 +45117,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.04,
     family: "der Fokus",
   },
   {
@@ -48011,6 +45132,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.93,
     family: "der Fortschritt",
   },
   {
@@ -48025,6 +45147,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     family: "frustriert",
   },
   {
@@ -48039,6 +45162,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "führen",
   },
   {
@@ -48053,6 +45177,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 61.7,
   },
   {
     id: 9548,
@@ -48066,6 +45191,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
     family: "die Gesellschaft",
   },
   {
@@ -48080,6 +45206,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.24,
     family: "gliedern",
   },
   {
@@ -48094,6 +45221,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 21.9,
     synonyms: {
       B1: ["stark"],
     },
@@ -48110,6 +45238,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
   },
   {
     id: 9552,
@@ -48123,6 +45252,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
   },
   {
     id: 9553,
@@ -48136,6 +45266,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.7,
     family: "die Industrie",
   },
   {
@@ -48150,6 +45281,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     family: "inner",
   },
   {
@@ -48164,6 +45296,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
   },
   {
     id: 9556,
@@ -48177,6 +45310,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     family: "klein",
   },
   {
@@ -48191,6 +45325,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
   },
   {
     id: 9558,
@@ -48204,6 +45339,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     family: "die Konkurrenz",
   },
   {
@@ -48218,6 +45354,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.79,
     family: "krank",
   },
   {
@@ -48232,6 +45369,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.5,
     family: "der Kreis",
   },
   {
@@ -48246,6 +45384,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.98,
     family: "die Leistung",
   },
   {
@@ -48260,6 +45399,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.76,
     family: "die Lust",
   },
   {
@@ -48274,24 +45414,11 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     family: "der Mangel",
     synonyms: {
       B1: ["fehlen"],
     },
-  },
-  {
-    id: 9564,
-    word: "die soziale Marktwirtschaft",
-    translation: "social market economy",
-    definition: "Ein Wirtschaftssystem mit sozialem Ausgleich.",
-    example: "Deutschland hat eine soziale Marktwirtschaft.",
-    exampleTranslation: "Germany has a social market economy.",
-    thema: "Wirtschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Wirtschaft",
   },
   {
     id: 9565,
@@ -48305,6 +45432,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.0,
     family: "mehr",
     synonyms: {
       B1: ["oft"],
@@ -48322,6 +45450,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.3,
     family: "das Mitleid",
   },
   {
@@ -48336,6 +45465,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.75,
     family: "nachweisen",
     synonyms: {
       B1: ["bewiesen"],
@@ -48353,6 +45483,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     family: "der Effekt",
     synonyms: {
       B1: ["die Nebenwirkung"],
@@ -48370,6 +45501,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.29,
     family: "der Nerv",
   },
   {
@@ -48384,6 +45516,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     family: "produzieren",
     synonyms: {
       B1: ["leistungsfähig"],
@@ -48401,6 +45534,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 17.8,
     family: "psychologisch",
   },
   {
@@ -48415,6 +45549,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
     family: "rückgängig machen",
   },
   {
@@ -48429,6 +45564,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.05,
     family: "sitzen",
   },
   {
@@ -48443,6 +45579,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.07,
   },
   {
     id: 9575,
@@ -48456,6 +45593,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.67,
   },
   {
     id: 9576,
@@ -48469,6 +45607,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.71,
     family: "stark",
   },
   {
@@ -48483,6 +45622,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
   },
   {
     id: 9578,
@@ -48496,6 +45636,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.76,
     family: "das Streben",
   },
   {
@@ -48510,6 +45651,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     family: "das Unternehmen",
   },
   {
@@ -48524,6 +45666,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     family: "verbal",
   },
   {
@@ -48538,6 +45681,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.06,
     family: "bitter",
   },
   {
@@ -48552,6 +45696,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
     family: "kurz",
     synonyms: {
       B1: ["kürzen"],
@@ -48569,6 +45714,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     family: "spüren",
     synonyms: {
       B1: ["fühlen"],
@@ -48586,6 +45732,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     family: "entwickeln",
   },
   {
@@ -48600,6 +45747,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.29,
   },
   {
     id: 9586,
@@ -48613,6 +45761,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     family: "die Zeit",
     synonyms: {
       B1: ["bald"],
@@ -48630,6 +45779,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.76,
     family: "zusetzen",
   },
   {
@@ -48644,6 +45794,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     family: "abschlagen",
   },
   {
@@ -48658,6 +45809,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
     family: "abnehmen",
     synonyms: {
       B1: ["der Käufer"],
@@ -48675,6 +45827,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
     family: "raten",
   },
   {
@@ -48689,6 +45842,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.1,
     family: "absetzen",
     synonyms: {
       B1: ["der Verkauf"],
@@ -48706,6 +45860,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     family: "schaffen",
   },
   {
@@ -48720,6 +45875,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     family: "der Acker",
   },
   {
@@ -48734,6 +45890,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     family: "steigen",
     synonyms: {
       B1: ["steigen"],
@@ -48751,6 +45908,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     synonyms: {
       B1: ["ausnutzen"],
     },
@@ -48767,6 +45925,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.75,
     family: "ausbeuten",
   },
   {
@@ -48781,6 +45940,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     family: "brechen",
   },
   {
@@ -48795,6 +45955,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.38,
     synonyms: {
       B1: ["der Geldschein"],
     },
@@ -48811,6 +45972,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     family: "drohen",
   },
   {
@@ -48825,6 +45987,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 0.5,
     family: "die Betriebswirtschaft",
   },
   {
@@ -48839,6 +46002,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.1,
     family: "das Heim",
     synonyms: {
       B1: ["zu Hause"],
@@ -48856,6 +46020,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "einschneiden",
   },
   {
@@ -48870,6 +46035,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.8,
   },
   {
     id: 9604,
@@ -48883,6 +46049,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
   },
   {
     id: 9605,
@@ -48896,6 +46063,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     family: "richten",
     synonyms: {
       B1: ["zahlen"],
@@ -48913,6 +46081,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.8,
     family: "heben",
   },
   {
@@ -48927,6 +46096,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.5,
     family: "erheben",
     synonyms: {
       B1: ["die Umfrage"],
@@ -48944,6 +46114,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.5,
     synonyms: {
       B1: ["herausfinden"],
     },
@@ -48960,6 +46131,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.13,
     family: "schließen",
   },
   {
@@ -48974,6 +46146,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.12,
     family: "erwerben",
     synonyms: {
       B1: ["der Kauf"],
@@ -48991,6 +46164,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.44,
     family: "erzeugen",
     synonyms: {
       B1: ["das Produkt"],
@@ -49008,6 +46182,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.27,
     family: "die Explosion",
   },
   {
@@ -49022,6 +46197,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.09,
     family: "das Wort",
   },
   {
@@ -49036,6 +46212,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.38,
     family: "anstellen",
   },
   {
@@ -49050,6 +46227,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
   },
   {
     id: 9616,
@@ -49063,6 +46241,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     family: "die Finanzen",
   },
   {
@@ -49077,6 +46256,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     family: "fliehen",
     synonyms: {
       B1: ["der Flüchtling"],
@@ -49094,6 +46274,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.92,
     family: "das Wasser",
   },
   {
@@ -49108,6 +46289,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.42,
     family: "formal",
   },
   {
@@ -49122,6 +46304,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.1,
     family: "das Geld",
   },
   {
@@ -49136,24 +46319,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.5,
     family: "gerade",
-  },
-  {
-    id: 9622,
-    word: "gewillt sein",
-    translation: "to be willing",
-    definition: "Bereit sein.",
-    example: "Er ist gewillt, zu helfen.",
-    exampleTranslation: "He is willing to help.",
-    thema: "Charakter",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Wille",
-    synonyms: {
-      B1: ["bereit sein"],
-    },
   },
   {
     id: 9623,
@@ -49167,6 +46334,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     family: "greifen",
   },
   {
@@ -49181,6 +46349,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.35,
     family: "der Konzern",
   },
   {
@@ -49195,6 +46364,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.17,
     family: "die Industrie",
   },
   {
@@ -49209,6 +46379,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.05,
     family: "die Kalkulation",
     synonyms: {
       B1: ["berechnen"],
@@ -49226,6 +46397,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.81,
     family: "der Kommunismus",
   },
   {
@@ -49240,6 +46412,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.1,
     family: "kooperieren",
     synonyms: {
       B1: ["die Zusammenarbeit"],
@@ -49257,6 +46430,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.0,
     family: "die Kosten",
   },
   {
@@ -49271,6 +46445,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     family: "legen",
     synonyms: {
       B1: ["anfangen"],
@@ -49288,6 +46463,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.62,
     family: "der Luxus",
   },
   {
@@ -49302,6 +46478,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     family: "der Markt",
   },
   {
@@ -49316,6 +46493,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
     family: "die Masse",
   },
   {
@@ -49330,6 +46508,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.12,
     family: "die Masse",
   },
   {
@@ -49344,6 +46523,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     family: "der Missbrauch",
   },
   {
@@ -49358,6 +46538,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.48,
     family: "modern",
     synonyms: {
       B1: ["renovieren"],
@@ -49375,6 +46556,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.13,
     family: "national",
   },
   {
@@ -49389,6 +46571,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     family: "offen",
     synonyms: {
       B1: ["zeigen"],
@@ -49406,6 +46589,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     family: "ökonomisch",
     synonyms: {
       B1: ["die Wirtschaft"],
@@ -49423,6 +46607,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.81,
     family: "produzieren",
   },
   {
@@ -49437,6 +46622,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     synonyms: {
       B1: ["der Gewinn"],
     },
@@ -49453,6 +46639,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     family: "rechnen",
   },
   {
@@ -49467,6 +46654,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.18,
     family: "die Wohnung",
   },
   {
@@ -49481,6 +46669,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.79,
     family: "die Stelle",
   },
   {
@@ -49495,6 +46684,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.38,
     family: "tauschen",
   },
   {
@@ -49509,39 +46699,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     synonyms: {
       B1: ["das Gebiet"],
     },
-  },
-  {
-    id: 9647,
-    word: "im Übrigen",
-    translation: "moreover",
-    definition: "Außerdem.",
-    example: "Im Übrigen ist das nicht meine Aufgabe.",
-    exampleTranslation: "Moreover, that is not my job.",
-    thema: "Grammatik",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    synonyms: {
-      B1: ["übrigens"],
-    },
-  },
-  {
-    id: 9648,
-    word: "in Umlauf bringen",
-    translation: "to put into circulation",
-    definition: "Verbreiten.",
-    example: "Gerüchte wurden in Umlauf gebracht.",
-    exampleTranslation: "Rumours were put into circulation.",
-    thema: "Gesellschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Umlauf",
   },
   {
     id: 9649,
@@ -49555,6 +46716,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     family: "die Steuer",
     synonyms: {
       B1: ["die Mehrwertsteuer"],
@@ -49572,6 +46734,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     family: "stellen",
   },
   {
@@ -49586,6 +46749,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     family: "geheuer",
     synonyms: {
       B1: ["riesig"],
@@ -49603,6 +46767,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     synonyms: {
       B1: ["inzwischen"],
     },
@@ -49619,6 +46784,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     family: "umgehen",
     synonyms: {
       B1: ["notwendig"],
@@ -49636,6 +46802,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.69,
     family: "flechten",
   },
   {
@@ -49650,6 +46817,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     family: "langsam",
     synonyms: {
       B1: ["bremsen"],
@@ -49667,6 +46835,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     family: "versäumen",
     synonyms: {
       B1: ["der Fehler"],
@@ -49686,6 +46855,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.51,
     family: "teuer",
   },
   {
@@ -49700,6 +46870,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.02,
     family: "der Handel",
   },
   {
@@ -49714,6 +46885,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     family: "die Wirtschaft",
   },
   {
@@ -49728,6 +46900,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.12,
     family: "die Werbung",
   },
   {
@@ -49742,6 +46915,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
     family: "der Wille",
   },
   {
@@ -49756,6 +46930,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "zahlen",
   },
   {
@@ -49770,6 +46945,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     family: "zerstören",
   },
   {
@@ -49784,6 +46960,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.2,
     family: "zulassen",
     synonyms: {
       B1: ["erlaubt"],
@@ -49801,6 +46978,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.52,
     family: "rücken",
   },
   {
@@ -49815,6 +46993,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.15,
     family: "schließen",
     synonyms: {
       B1: ["vereinen"],
@@ -49832,6 +47011,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
     family: "zuziehen",
   },
   {
@@ -49846,24 +47026,11 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.68,
     family: "die Acht",
     synonyms: {
       B1: ["aufmerksam"],
     },
-  },
-  {
-    id: 9669,
-    word: "angeschlagen sein",
-    translation: "to be run down",
-    definition: "Gesundheitlich schwach sein.",
-    example: "Er ist nach der Grippe noch angeschlagen.",
-    exampleTranslation: "He is still run down after the flu.",
-    thema: "Gesundheit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "schlagen",
   },
   {
     id: 9670,
@@ -49879,6 +47046,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.41,
     family: "die Ausstattung",
     synonyms: {
       B1: ["versorgen"],
@@ -49896,6 +47064,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.62,
     family: "das Blinken",
   },
   {
@@ -49910,6 +47079,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.83,
     family: "das Design",
     synonyms: {
       B1: ["gestalten"],
@@ -49927,6 +47097,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.01,
     family: "bauen",
   },
   {
@@ -49941,6 +47112,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.75,
     family: "dringen",
   },
   {
@@ -49955,6 +47127,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
     family: "eindringen",
   },
   {
@@ -49969,6 +47142,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.04,
   },
   {
     id: 9677,
@@ -49982,6 +47156,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
     family: "der Eroberer",
   },
   {
@@ -49996,6 +47171,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     family: "fertigen",
     synonyms: {
       B1: ["die Produktion"],
@@ -50013,6 +47189,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.6,
   },
   {
     id: 9680,
@@ -50026,6 +47203,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.43,
     family: "die Hand",
   },
   {
@@ -50040,6 +47218,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.71,
     family: "heil",
   },
   {
@@ -50054,6 +47233,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.82,
     family: "der Wert",
   },
   {
@@ -50068,6 +47248,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
   },
   {
     id: 9684,
@@ -50081,6 +47262,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     synonyms: {
       B1: ["die Spritze"],
     },
@@ -50097,23 +47279,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
-  },
-  {
-    id: 9686,
-    word: "im Nachhinein",
-    translation: "in retrospect",
-    definition: "Später betrachtet.",
-    example: "Im Nachhinein war es ein Fehler.",
-    exampleTranslation: "In retrospect it was a mistake.",
-    thema: "Zeit & Jahreszeiten",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "nachher",
-    synonyms: {
-      B1: ["nachträglich"],
-    },
+    frequency: 3.31,
   },
   {
     id: 9687,
@@ -50127,6 +47293,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.29,
     family: "passen",
   },
   {
@@ -50141,6 +47308,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.15,
   },
   {
     id: 9689,
@@ -50154,6 +47322,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     family: "das Recycling",
   },
   {
@@ -50168,6 +47337,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     family: "die Revolution",
   },
   {
@@ -50182,6 +47352,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     family: "verdauen",
   },
   {
@@ -50196,6 +47367,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     family: "die Zeit",
     synonyms: {
       B1: ["früh"],
@@ -50213,6 +47385,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     family: "schrecken",
   },
   {
@@ -50227,6 +47400,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.2,
     synonyms: {
       B1: ["der Akku"],
     },
@@ -50245,6 +47419,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     family: "stecken",
   },
   {
@@ -50259,6 +47434,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
     family: "treiben",
   },
   {
@@ -50273,6 +47449,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.51,
     family: "bewahren",
   },
   {
@@ -50289,6 +47466,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.35,
     family: "heizen",
   },
   {
@@ -50303,6 +47481,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
     family: "wenden",
     synonyms: {
       B1: ["investieren"],
@@ -50322,6 +47501,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     family: "die Grenze",
   },
   {
@@ -50336,6 +47516,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     family: "montieren",
   },
   {
@@ -50350,6 +47531,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     family: "brechen",
   },
   {
@@ -50364,6 +47546,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     family: "elektrisch",
   },
   {
@@ -50378,6 +47561,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
     family: "gehen",
   },
   {
@@ -50394,6 +47578,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     family: "ziehen",
   },
   {
@@ -50410,6 +47595,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     family: "heiß",
   },
   {
@@ -50424,6 +47610,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.71,
     family: "schaffen",
     synonyms: {
       B1: ["schaffen"],
@@ -50441,6 +47628,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     family: "schwer",
   },
   {
@@ -50457,6 +47645,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.76,
     synonyms: {
       B1: ["einführen"],
     },
@@ -50473,6 +47662,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.77,
   },
   {
     id: 9711,
@@ -50486,6 +47676,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     family: "halb",
   },
   {
@@ -50500,6 +47691,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     family: "die Konstruktion",
     synonyms: {
       B1: ["bauen"],
@@ -50517,6 +47709,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.0,
     family: "die Leistung",
   },
   {
@@ -50531,6 +47724,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     family: "manipulieren",
   },
   {
@@ -50545,24 +47739,11 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     family: "die Mühe",
     synonyms: {
       B1: ["anstrengend"],
     },
-  },
-  {
-    id: 9716,
-    word: "ernst nehmen",
-    translation: "to take seriously",
-    definition: "Etwas wichtig finden.",
-    example: "Man muss die Warnung ernst nehmen.",
-    exampleTranslation: "You must take the warning seriously.",
-    thema: "Denken & Meinung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "ernst",
   },
   {
     id: 9717,
@@ -50576,6 +47757,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.38,
     synonyms: {
       B1: ["ohne Pause"],
     },
@@ -50592,6 +47774,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
   },
   {
     id: 9719,
@@ -50605,6 +47788,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.82,
     family: "neu",
   },
   {
@@ -50619,6 +47803,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     family: "die Nummer",
   },
   {
@@ -50633,6 +47818,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.71,
     family: "die Prognose",
     synonyms: {
       B1: ["vorhersagen"],
@@ -50650,6 +47836,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
   },
   {
     id: 9723,
@@ -50663,6 +47850,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.19,
     family: "die Sache",
     synonyms: {
       B1: ["richtig"],
@@ -50682,6 +47870,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     synonyms: {
       B1: ["sich ändern"],
     },
@@ -50698,6 +47887,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     family: "schwitzen",
   },
   {
@@ -50712,6 +47902,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.62,
   },
   {
     id: 9727,
@@ -50725,6 +47916,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
     family: "transplantieren",
   },
   {
@@ -50739,20 +47931,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
-  },
-  {
-    id: 9729,
-    word: "überlegen sein",
-    translation: "to be superior",
-    definition: "Besser sein als andere.",
-    example: "Das Team war dem Gegner überlegen.",
-    exampleTranslation: "The team was superior to its opponent.",
-    thema: "Freizeit & Kultur",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "überlegen",
+    frequency: 0.28,
   },
   {
     id: 9730,
@@ -50766,6 +47945,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.02,
     family: "treten",
     synonyms: {
       B1: ["verstoßen"],
@@ -50783,6 +47963,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
     family: "unter",
   },
   {
@@ -50797,6 +47978,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.45,
     family: "oben",
   },
   {
@@ -50811,6 +47993,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.45,
   },
   {
     id: 9734,
@@ -50824,6 +48007,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     family: "der Markt",
   },
   {
@@ -50838,6 +48022,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.49,
     family: "das Vermögen",
     synonyms: {
       B1: ["reich"],
@@ -50855,6 +48040,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.8,
     family: "vorgehen",
   },
   {
@@ -50869,6 +48055,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.24,
     family: "vorlaufen",
   },
   {
@@ -50883,6 +48070,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.05,
     family: "die Version",
   },
   {
@@ -50897,6 +48085,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.45,
   },
   {
     id: 9740,
@@ -50910,6 +48099,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.93,
     family: "die Sprache",
   },
   {
@@ -50924,6 +48114,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.44,
     family: "erwerben",
   },
   {
@@ -50938,6 +48129,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.79,
     family: "das Gespräch",
   },
   {
@@ -50952,6 +48144,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.25,
     family: "das Thema",
   },
   {
@@ -50966,6 +48159,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.24,
     family: "reden",
   },
   {
@@ -50980,6 +48174,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.16,
     family: "die Geste",
   },
   {
@@ -50994,6 +48189,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.94,
     family: "fügen",
     synonyms: {
       B1: ["ergänzen", "dazugeben"],
@@ -51011,6 +48207,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
     family: "stoßen",
     synonyms: {
       B2: ["begegnen"],
@@ -51028,6 +48225,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.02,
     family: "bewerten",
     synonyms: {
       B2: ["unterschätzen"],
@@ -51045,6 +48243,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.43,
     family: "bewerten",
     synonyms: {
       B2: ["überschätzen"],
@@ -51062,41 +48261,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.2,
     family: "der Akzent",
-  },
-  {
-    id: 9751,
-    word: "zur Sprache bringen",
-    translation: "to bring up",
-    definition: "Ein Thema ansprechen.",
-    example: "Er brachte das Problem in der Sitzung zur Sprache.",
-    exampleTranslation: "He brought up the problem at the meeting.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Sprache",
-    synonyms: {
-      B1: ["ansprechen"],
-    },
-  },
-  {
-    id: 9752,
-    word: "Kritik üben an",
-    translation: "to criticize",
-    definition: "Etwas oder jemanden kritisieren.",
-    example: "Viele übten Kritik an dem neuen Gesetz.",
-    exampleTranslation: "Many criticized the new law.",
-    thema: "Denken & Meinung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Kritik",
-    synonyms: {
-      B1: ["kritisieren"],
-    },
   },
   {
     id: 9753,
@@ -51110,6 +48276,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.05,
     family: "der Blick",
   },
   {
@@ -51124,6 +48291,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.4,
     family: "die Stimme",
   },
   {
@@ -51138,6 +48306,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.45,
     family: "winken",
     synonyms: {
       B2: ["ablehnen"],
@@ -51155,6 +48324,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.46,
     family: "das Licht",
     synonyms: {
       B1: ["verständlich sein"],
@@ -51172,6 +48342,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "leise",
     synonyms: {
       B1: ["murmeln"],
@@ -51189,6 +48360,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.23,
     family: "gefallen",
   },
   {
@@ -51203,6 +48375,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.09,
     family: "drehen",
   },
   {
@@ -51217,38 +48390,11 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.7,
     family: "die Emotion",
     synonyms: {
       B2: ["gefühlvoll"],
     },
-  },
-  {
-    id: 9761,
-    word: "sich (D) an den Kopf fassen",
-    translation: "to be dumbfounded",
-    definition: "Fassungslos über etwas sein.",
-    example: "Bei so viel Dummheit fasst man sich an den Kopf.",
-    exampleTranslation: "With that much stupidity you can only shake your head.",
-    thema: "Gefühle",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Kopf",
-  },
-  {
-    id: 9762,
-    word: "in die Hände klatschen",
-    translation: "to clap one's hands",
-    definition: "Mit den Händen Beifall geben.",
-    example: "Die Kinder klatschten begeistert in die Hände.",
-    exampleTranslation: "The children clapped their hands enthusiastically.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "klatschen",
   },
   {
     id: 9763,
@@ -51262,150 +48408,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     family: "der Nicker",
-  },
-  {
-    id: 9764,
-    word: "den Kopf schütteln",
-    translation: "to shake one's head",
-    definition: "Mit dem Kopf Ablehnung zeigen.",
-    example: "Sie schüttelte nur den Kopf.",
-    exampleTranslation: "She just shook her head.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Kopf",
-  },
-  {
-    id: 9765,
-    word: "auf Ärger aus sein",
-    translation: "to be looking for trouble",
-    definition: "Absichtlich Streit suchen.",
-    example: "Der Mann in der Bar war auf Ärger aus.",
-    exampleTranslation: "The man in the bar was looking for trouble.",
-    thema: "Gefühle",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Ärger",
-  },
-  {
-    id: 9766,
-    word: "das Gesicht verziehen",
-    translation: "to pull a face",
-    definition: "Den Gesichtsausdruck verzerren.",
-    example: "Er verzog das Gesicht vor Ekel.",
-    exampleTranslation: "He pulled a face in disgust.",
-    thema: "Gefühle",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Gesicht",
-  },
-  {
-    id: 9767,
-    word: "mit den Schultern zucken",
-    translation: "to shrug one's shoulders",
-    definition: "Die Schultern kurz hochziehen, um Unwissen zu zeigen.",
-    example: "Auf meine Frage zuckte sie nur mit den Schultern.",
-    exampleTranslation: "To my question she just shrugged her shoulders.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Schulter",
-  },
-  {
-    id: 9768,
-    word: "jemandem ins Wort fallen",
-    translation: "to interrupt someone",
-    definition: "Jemanden beim Sprechen unterbrechen.",
-    example: "Er fiel mir ständig ins Wort.",
-    exampleTranslation: "He constantly interrupted me.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Wort",
-    synonyms: {
-      B1: ["unterbrechen"],
-    },
-  },
-  {
-    id: 9769,
-    word: "zu Wort kommen",
-    translation: "to get a chance to speak",
-    definition: "Die Gelegenheit zum Sprechen bekommen.",
-    example: "In der Diskussion kam ich kaum zu Wort.",
-    exampleTranslation: "In the discussion I hardly got a word in.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Wort",
-  },
-  {
-    id: 9770,
-    word: "etwas auf dem Herzen haben",
-    translation: "to have something on one's mind",
-    definition: "Ein Anliegen haben, über das man sprechen will.",
-    example: "Du siehst aus, als hättest du etwas auf dem Herzen.",
-    exampleTranslation: "You look as if you have something on your mind.",
-    thema: "Gefühle",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Herz",
-  },
-  {
-    id: 9771,
-    word: "reden wie ein Wasserfall",
-    translation: "to talk nonstop",
-    definition: "Sehr viel und schnell sprechen.",
-    example: "Wenn sie nervös ist, redet sie wie ein Wasserfall.",
-    exampleTranslation: "When she is nervous, she talks nonstop.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Wasserfall",
-  },
-  {
-    id: 9772,
-    word: "ganz Ohr sein",
-    translation: "to be all ears",
-    definition: "Sehr aufmerksam zuhören.",
-    example: "Erzähl weiter, ich bin ganz Ohr!",
-    exampleTranslation: "Go on, I'm all ears!",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Ohr",
-  },
-  {
-    id: 9773,
-    word: "nur Bahnhof verstehen",
-    translation: "to not understand a thing",
-    definition: "Nichts verstehen.",
-    example: "Bei dem Fachvortrag habe ich nur Bahnhof verstanden.",
-    exampleTranslation: "In the technical talk I didn't understand a thing.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Bahnhof",
   },
   {
     id: 9774,
@@ -51419,6 +48423,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     family: "staunen",
     synonyms: {
       B1: ["die Überraschung"],
@@ -51436,6 +48441,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.0,
     family: "das Herz",
   },
   {
@@ -51450,6 +48456,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.32,
     family: "trösten",
   },
   {
@@ -51464,6 +48471,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     family: "die Klage",
     synonyms: {
       B1: ["sich beschweren"],
@@ -51481,6 +48489,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.79,
     family: "der Flirt",
   },
   {
@@ -51495,6 +48504,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.69,
     family: "versetzen",
   },
   {
@@ -51509,6 +48519,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.62,
     family: "das Geheimnis",
     synonyms: {
       B1: ["verschweigen"],
@@ -51526,6 +48537,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.17,
     family: "der Charme",
     synonyms: {
       B2: ["sympathisch"],
@@ -51543,6 +48555,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.5,
     family: "der Ekel",
     synonyms: {
       B1: ["widerlich"],
@@ -51560,6 +48573,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.74,
     family: "das Entsetzen",
     synonyms: {
       B2: ["furchtbar", "schrecklich"],
@@ -51577,6 +48591,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
     family: "die Furcht",
     synonyms: {
       B1: ["furchtbar"],
@@ -51594,6 +48609,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.91,
     family: "das Grauen",
   },
   {
@@ -51608,6 +48624,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.66,
     family: "das Grauen",
   },
   {
@@ -51622,6 +48639,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.61,
     family: "die Grausamkeit",
     synonyms: {
       B2: ["brutal"],
@@ -51639,6 +48657,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "das Grauen",
   },
   {
@@ -51653,6 +48672,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
     family: "der Neid",
     synonyms: {
       B2: ["missgünstig"],
@@ -51670,52 +48690,11 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     family: "der Traum",
     synonyms: {
       B1: ["wunderschön"],
     },
-  },
-  {
-    id: 9791,
-    word: "in Tränen ausbrechen",
-    translation: "to burst into tears",
-    definition: "Plötzlich anfangen zu weinen.",
-    example: "Als sie die Nachricht hörte, brach sie in Tränen aus.",
-    exampleTranslation: "When she heard the news, she burst into tears.",
-    thema: "Gefühle",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Träne",
-  },
-  {
-    id: 9792,
-    word: "ein Kompliment machen",
-    translation: "to pay a compliment",
-    definition: "Etwas Nettes über jemanden sagen.",
-    example: "Er machte ihr ein Kompliment für ihr Kleid.",
-    exampleTranslation: "He paid her a compliment on her dress.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Kompliment",
-  },
-  {
-    id: 9793,
-    word: "den Atem verschlagen",
-    translation: "to take someone's breath away",
-    definition: "Jemanden sprachlos machen.",
-    example: "Die Aussicht verschlug uns den Atem.",
-    exampleTranslation: "The view took our breath away.",
-    thema: "Gefühle",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Atem",
   },
   {
     id: 9794,
@@ -51729,6 +48708,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.82,
     family: "der Bekannte",
   },
   {
@@ -51743,6 +48723,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.71,
     family: "die Familie",
   },
   {
@@ -51757,6 +48738,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.05,
     family: "die Freundschaft",
   },
   {
@@ -51771,6 +48753,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.13,
     family: "die Liebe",
   },
   {
@@ -51785,6 +48768,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.78,
     family: "das Vertrauen",
   },
   {
@@ -51799,6 +48783,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.76,
     family: "munter",
     synonyms: {
       B1: ["trösten"],
@@ -51816,6 +48801,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     family: "nutzen",
     synonyms: {
       B2: ["missbrauchen"],
@@ -51833,6 +48819,7 @@ export const B2_Vocabulary = [
     favorite: true,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     family: "der Mut",
     synonyms: {
       B1: ["motivieren"],
@@ -51850,24 +48837,11 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     family: "gehen",
     synonyms: {
       B2: ["übersehen"],
     },
-  },
-  {
-    id: 9803,
-    word: "unter Kontrolle bringen",
-    translation: "to bring under control",
-    definition: "Etwas so beherrschen, dass es nicht außer Kontrolle gerät.",
-    example: "Die Feuerwehr brachte den Brand unter Kontrolle.",
-    exampleTranslation: "The fire brigade brought the fire under control.",
-    thema: "Sicherheit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Kontrolle",
   },
   {
     id: 9804,
@@ -51881,6 +48855,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.34,
     family: "hinter",
     synonyms: {
       B2: ["betrügen"],
@@ -51898,216 +48873,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
     family: "der Freund",
-  },
-  {
-    id: 9806,
-    word: "zum Ausdruck bringen",
-    translation: "to express",
-    definition: "Etwas in Worten oder Gesten zeigen.",
-    example: "Er brachte seine Dankbarkeit zum Ausdruck.",
-    exampleTranslation: "He expressed his gratitude.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Ausdruck",
-    synonyms: {
-      B1: ["ausdrücken"],
-    },
-  },
-  {
-    id: 9807,
-    word: "in Verlegenheit bringen",
-    translation: "to embarrass",
-    definition: "Jemanden peinlich berühren.",
-    example: "Seine Frage brachte sie in Verlegenheit.",
-    exampleTranslation: "His question embarrassed her.",
-    thema: "Gefühle",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Verlegenheit",
-  },
-  
-  {
-    id: 9809,
-    word: "zur Last fallen",
-    translation: "to be a burden",
-    definition: "Jemandem Mühe oder Kosten verursachen.",
-    example: "Ich will meinen Kindern nicht zur Last fallen.",
-    exampleTranslation: "I don't want to be a burden to my children.",
-    thema: "Gefühle",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Last",
-  },
-  {
-    id: 9810,
-    word: "eine Entscheidung fällen",
-    translation: "to make a decision",
-    definition: "Etwas entscheiden.",
-    example: "Der Vorstand fällte eine wichtige Entscheidung.",
-    exampleTranslation: "The board made an important decision.",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Entscheidung",
-    synonyms: {
-      B1: ["entscheiden"],
-    },
-  },
-  {
-    id: 9811,
-    word: "eine Ehe führen",
-    translation: "to be married",
-    definition: "In einer Ehe leben.",
-    example: "Sie führen seit zwanzig Jahren eine glückliche Ehe.",
-    exampleTranslation: "They have been happily married for twenty years.",
-    thema: "Gesellschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Ehe",
-  },
-  {
-    id: 9812,
-    word: "einen Kampf führen",
-    translation: "to fight a battle",
-    definition: "Gegen etwas kämpfen.",
-    example: "Er führt einen Kampf gegen die Krankheit.",
-    exampleTranslation: "He is fighting a battle against the illness.",
-    thema: "Gesellschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Kampf",
-  },
-  {
-    id: 9813,
-    word: "zu Ende gehen",
-    translation: "to come to an end",
-    definition: "Aufhören oder beendet werden.",
-    example: "Der Urlaub geht leider zu Ende.",
-    exampleTranslation: "The holiday is unfortunately coming to an end.",
-    thema: "Zeit & Jahreszeiten",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Ende",
-  },
-  {
-    id: 9814,
-    word: "in Erfüllung gehen",
-    translation: "to come true",
-    definition: "Wahr werden.",
-    example: "Sein größter Wunsch ging in Erfüllung.",
-    exampleTranslation: "His greatest wish came true.",
-    thema: "Gefühle",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Erfüllung",
-  },
-  {
-    id: 9815,
-    word: "auf die Nerven gehen",
-    translation: "to get on someone's nerves",
-    definition: "Jemanden sehr stören.",
-    example: "Der Lärm geht mir auf die Nerven.",
-    exampleTranslation: "The noise gets on my nerves.",
-    thema: "Gefühle",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Nerv",
-    synonyms: {
-      B1: ["nerven"],
-    },
-  },
-  {
-    id: 9816,
-    word: "die Nase voll haben",
-    translation: "to be fed up",
-    definition: "Von etwas genug haben.",
-    example: "Ich habe die Nase voll von dem Streit.",
-    exampleTranslation: "I'm fed up with the quarrel.",
-    thema: "Gefühle",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Nase",
-  },
-  {
-    id: 9817,
-    word: "Schmetterlinge im Bauch haben",
-    translation: "to have butterflies in one's stomach",
-    definition: "Verliebt und aufgeregt sein.",
-    example: "Wenn ich ihn sehe, habe ich Schmetterlinge im Bauch.",
-    exampleTranslation: "When I see him I get butterflies in my stomach.",
-    thema: "Gefühle",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Schmetterling",
-  },
-  {
-    id: 9818,
-    word: "ins Herz schließen",
-    translation: "to take to one's heart",
-    definition: "Jemanden sehr gern bekommen.",
-    example: "Alle haben den neuen Kollegen ins Herz geschlossen.",
-    exampleTranslation: "Everybody has taken the new colleague to heart.",
-    thema: "Gefühle",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Herz",
-  },
-  {
-    id: 9819,
-    word: "zu Hilfe kommen",
-    translation: "to come to the aid of",
-    definition: "Jemandem helfen.",
-    example: "Ein Passant kam ihr zu Hilfe.",
-    exampleTranslation: "A passer-by came to her aid.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Hilfe",
-  },
-  {
-    id: 9820,
-    word: "vor den Kopf stoßen",
-    translation: "to offend",
-    definition: "Jemanden durch Unhöflichkeit verletzen.",
-    example: "Mit dieser Bemerkung hat er alle vor den Kopf gestoßen.",
-    exampleTranslation: "With that remark he offended everyone.",
-    thema: "Gefühle",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Kopf",
-    synonyms: {
-      B2: ["verletzen"],
-    },
   },
   {
     id: 9821,
@@ -52121,6 +48888,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.74,
     family: "auswandern",
   },
   {
@@ -52135,6 +48903,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 28.8,
     family: "bezeichnen",
     synonyms: {
       B1: ["der Name"],
@@ -52152,6 +48921,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     family: "der Krieg",
   },
   {
@@ -52166,6 +48936,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.45,
     family: "einwandern",
   },
   {
@@ -52180,6 +48951,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.0,
     family: "passieren",
   },
   {
@@ -52194,6 +48966,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     family: "vertreiben",
   },
   {
@@ -52208,6 +48981,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.3,
     family: "die Vorfahren",
     synonyms: {
       B2: ["der Ahne"],
@@ -52225,6 +48999,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.35,
     family: "das Ziel",
   },
   {
@@ -52239,6 +49014,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.6,
     family: "der Stamm",
   },
   {
@@ -52253,6 +49029,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.78,
     family: "werben",
     synonyms: {
       B2: ["rekrutieren"],
@@ -52270,6 +49047,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     family: "brechen",
     synonyms: {
       B1: ["losgehen"],
@@ -52287,6 +49065,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     family: "der Eindruck",
   },
   {
@@ -52301,6 +49080,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     family: "kundig",
     synonyms: {
       B2: ["erforschen"],
@@ -52318,21 +49098,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 107,
     family: "gehören",
-  },
-  {
-    id: 9835,
-    word: "konfrontiert sein mit",
-    translation: "to be confronted with",
-    definition: "Mit etwas Schwierigem direkt zu tun haben.",
-    example: "Neue Einwanderer sind oft mit Vorurteilen konfrontiert.",
-    exampleTranslation: "New immigrants are often confronted with prejudice.",
-    thema: "Gesellschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Konfrontation",
   },
   {
     id: 9836,
@@ -52346,6 +49113,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.38,
     family: "lassen",
     synonyms: {
       B2: ["sich ansiedeln"],
@@ -52363,6 +49131,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     family: "stehen",
     synonyms: {
       B2: ["überleben"],
@@ -52380,6 +49149,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "der Stamm",
   },
   {
@@ -52394,35 +49164,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.82,
     family: "die Ethnie",
-  },
-  {
-    id: 9840,
-    word: "eine Perspektive haben",
-    translation: "to have prospects",
-    definition: "Eine Zukunftsaussicht haben.",
-    example: "Junge Menschen brauchen eine Perspektive.",
-    exampleTranslation: "Young people need prospects.",
-    thema: "Gesellschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Perspektive",
-  },
-  {
-    id: 9841,
-    word: "die traditionelle Küche (nur Sg.)",
-    translation: "traditional cuisine",
-    definition: "Die überlieferte Art zu kochen.",
-    example: "In diesem Gasthaus gibt es traditionelle Küche.",
-    exampleTranslation: "This inn serves traditional cuisine.",
-    thema: "Essen & Gastronomie",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Küche",
   },
   {
     id: 9842,
@@ -52436,6 +49179,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.17,
     family: "der Tisch",
     synonyms: {
       B2: ["die Tischsitten"],
@@ -52453,6 +49197,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     family: "der Tisch",
   },
   {
@@ -52467,6 +49212,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "tragen",
   },
   {
@@ -52481,6 +49227,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     family: "leben",
     synonyms: {
       B2: ["der Lebensstil"],
@@ -52498,6 +49245,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 63.1,
     family: "gelten",
   },
   {
@@ -52512,21 +49260,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.26,
     family: "die Verbeugung",
-  },
-  {
-    id: 9848,
-    word: "sich von selbst verstehen",
-    translation: "to go without saying",
-    definition: "Völlig klar und selbstverständlich sein.",
-    example: "Das versteht sich von selbst.",
-    exampleTranslation: "That goes without saying.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "selbstverständlich",
   },
   {
     id: 9849,
@@ -52540,153 +49275,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.37,
     family: "die Sprache",
-  },
-  {
-    id: 9850,
-    word: "Hand in Hand",
-    translation: "hand in hand",
-    definition: "Gemeinsam und eng zusammen.",
-    example: "Die beiden Abteilungen arbeiten Hand in Hand.",
-    exampleTranslation: "The two departments work hand in hand.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Hand",
-  },
-  {
-    id: 9851,
-    word: "die Hand geben",
-    translation: "to shake hands",
-    definition: "Zur Begrüßung die Hand reichen.",
-    example: "Zur Begrüßung gibt man sich die Hand.",
-    exampleTranslation: "People shake hands as a greeting.",
-    thema: "Freizeit & Kultur",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Hand",
-  },
-  {
-    id: 9852,
-    word: "an die Hand nehmen",
-    translation: "to take by the hand",
-    definition: "Jemanden an der Hand führen oder anleiten.",
-    example: "Sie nahm das Kind an die Hand.",
-    exampleTranslation: "She took the child by the hand.",
-    thema: "Alltag",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Hand",
-  },
-  {
-    id: 9853,
-    word: "mit leeren Händen",
-    translation: "empty-handed",
-    definition: "Ohne etwas mitzubringen.",
-    example: "Er kam mit leeren Händen zur Feier.",
-    exampleTranslation: "He came to the party empty-handed.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Hand",
-  },
-  {
-    id: 9854,
-    word: "Das Eis ist gebrochen.",
-    translation: "The ice is broken.",
-    definition: "Die anfängliche Zurückhaltung ist überwunden.",
-    example: "Nach dem Witz war das Eis gebrochen.",
-    exampleTranslation: "After the joke the ice was broken.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Eis",
-  },
-  {
-    id: 9855,
-    word: "auf eigene Faust",
-    translation: "on one's own",
-    definition: "Selbstständig, ohne Hilfe oder Plan anderer.",
-    example: "Er reiste auf eigene Faust durch Asien.",
-    exampleTranslation: "He travelled through Asia on his own.",
-    thema: "Reisen & Verkehr",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Faust",
-    synonyms: {
-      B1: ["allein"],
-    },
-  },
-  {
-    id: 9856,
-    word: "seinen Horizont erweitern",
-    translation: "to broaden one's horizons",
-    definition: "Neue Erfahrungen und Wissen gewinnen.",
-    example: "Reisen erweitert den Horizont.",
-    exampleTranslation: "Travelling broadens the horizons.",
-    thema: "Freizeit & Kultur",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Horizont",
-  },
-  {
-    id: 9857,
-    word: "jemandem Löcher in den Bauch fragen",
-    translation: "to pester someone with questions",
-    definition: "Jemanden mit endlosen Fragen nerven.",
-    example: "Das Kind fragt mir Löcher in den Bauch.",
-    exampleTranslation: "The child pesters me with questions.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Loch",
-  },
-  {
-    id: 9858,
-    word: "mit Sack und Pack",
-    translation: "with bag and baggage",
-    definition: "Mit dem gesamten Gepäck.",
-    example: "Sie zogen mit Sack und Pack nach Berlin.",
-    exampleTranslation: "They moved to Berlin with bag and baggage.",
-    thema: "Alltag",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Sack",
-  },
-  {
-    id: 9859,
-    word: "sich auf den Weg machen",
-    translation: "to set off",
-    definition: "Losgehen oder losfahren.",
-    example: "Wir machen uns jetzt auf den Weg.",
-    exampleTranslation: "We are setting off now.",
-    thema: "Reisen & Verkehr",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Weg",
-    synonyms: {
-      B1: ["losgehen"],
-    },
   },
   {
     id: 9860,
@@ -52700,6 +49290,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     family: "das Metall",
   },
   {
@@ -52714,6 +49305,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     family: "spitz",
   },
   {
@@ -52728,6 +49320,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.05,
     family: "das Büro",
   },
   {
@@ -52742,6 +49335,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.09,
     family: "der Haushalt",
   },
   {
@@ -52756,6 +49350,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.01,
     family: "die Arznei",
     synonyms: {
       B1: ["das Medikament"],
@@ -52773,6 +49368,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.07,
     family: "die Blume",
   },
   {
@@ -52787,6 +49383,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.15,
     family: "der Bart",
   },
   {
@@ -52801,6 +49398,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.17,
     family: "das Ei",
   },
   {
@@ -52815,6 +49413,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     family: "das Öl",
   },
   {
@@ -52829,6 +49428,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     family: "impfen",
   },
   {
@@ -52843,6 +49443,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
     family: "der Treibstoff",
   },
   {
@@ -52857,6 +49458,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
   },
   {
     id: 9872,
@@ -52870,6 +49472,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.51,
     family: "kuscheln",
   },
   {
@@ -52884,6 +49487,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
   },
   {
     id: 9874,
@@ -52897,6 +49501,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.34,
     family: "sägen",
   },
   {
@@ -52911,6 +49516,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     family: "das Seil",
   },
   {
@@ -52925,6 +49531,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "treiben",
     synonyms: {
       B1: ["das Benzin"],
@@ -52942,6 +49549,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     family: "die Hand",
     synonyms: {
       B1: ["verlorengehen"],
@@ -52959,6 +49567,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.7,
     family: "aufkommen",
     synonyms: {
       B2: ["übernehmen"],
@@ -52976,6 +49585,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.15,
     family: "treiben",
     synonyms: {
       B1: ["besorgen"],
@@ -52993,6 +49603,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.37,
     family: "auskommen",
   },
   {
@@ -53007,6 +49618,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     family: "gleich",
     synonyms: {
       B1: ["bezahlen"],
@@ -53024,6 +49636,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "kommen",
     synonyms: {
       B2: ["herausfinden"],
@@ -53041,6 +49654,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
     family: "der Flausch",
   },
   {
@@ -53055,6 +49669,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.29,
     synonyms: {
       B1: ["rutschig"],
     },
@@ -53071,6 +49686,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.02,
     family: "kleben",
   },
   {
@@ -53085,6 +49701,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.16,
     family: "kratzen",
   },
   {
@@ -53099,6 +49716,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.47,
     synonyms: {
       B1: ["grob"],
     },
@@ -53115,6 +49733,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.47,
     family: "gut",
     synonyms: {
       B2: ["nützen"],
@@ -53132,6 +49751,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     family: "putzen",
   },
   {
@@ -53146,6 +49766,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.17,
     family: "nutzen",
     synonyms: {
       B2: ["verschleißen"],
@@ -53163,6 +49784,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.78,
     family: "saugen",
   },
   {
@@ -53177,6 +49799,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     family: "der Staub",
   },
   {
@@ -53191,6 +49814,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.48,
     family: "wischen",
   },
   {
@@ -53205,6 +49829,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     family: "brauchen",
     synonyms: {
       B2: ["verbrauchen"],
@@ -53222,6 +49847,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.15,
     family: "stehen",
     synonyms: {
       B2: ["erwerben"],
@@ -53239,6 +49865,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
     family: "werden",
   },
   {
@@ -53253,6 +49880,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.55,
     family: "polish",
   },
   {
@@ -53267,6 +49895,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     family: "bringen",
   },
   {
@@ -53281,6 +49910,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.93,
     family: "der Stau",
   },
   {
@@ -53295,6 +49925,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.46,
     family: "drücken",
   },
   {
@@ -53309,38 +49940,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     family: "schlagen",
-  },
-  {
-    id: 9902,
-    word: "Gewinn erzielen",
-    translation: "to make a profit",
-    definition: "Mit etwas Geld verdienen.",
-    example: "Die Firma erzielte im letzten Jahr einen hohen Gewinn.",
-    exampleTranslation: "The company made a high profit last year.",
-    thema: "Wirtschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Gewinn",
-  },
-  {
-    id: 9903,
-    word: "Gebrauch machen von",
-    translation: "to make use of",
-    definition: "Etwas benutzen.",
-    example: "Er machte von seinem Recht Gebrauch.",
-    exampleTranslation: "He made use of his right.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Gebrauch",
-    synonyms: {
-      B1: ["benutzen"],
-    },
   },
   {
     id: 9904,
@@ -53354,55 +49955,11 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     family: "legen",
     synonyms: {
       B1: ["sich anschaffen"],
     },
-  },
-  {
-    id: 9905,
-    word: "sich (D) Mühe geben",
-    translation: "to make an effort",
-    definition: "Sich anstrengen.",
-    example: "Sie gibt sich beim Lernen viel Mühe.",
-    exampleTranslation: "She makes a great effort when studying.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Mühe",
-    synonyms: {
-      B1: ["sich anstrengen"],
-    },
-  },
-  {
-    id: 9906,
-    word: "zu Bruch gehen",
-    translation: "to get broken",
-    definition: "Kaputtgehen.",
-    example: "Beim Umzug ist ein Glas zu Bruch gegangen.",
-    exampleTranslation: "A glass broke during the move.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Bruch",
-  },
-  {
-    id: 9907,
-    word: "eine Rolle spielen",
-    translation: "to play a role",
-    definition: "Wichtig sein oder Einfluss haben.",
-    example: "Der Preis spielt bei der Entscheidung eine große Rolle.",
-    exampleTranslation: "The price plays a big role in the decision.",
-    thema: "Alltag",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Rolle",
   },
   {
     id: 9908,
@@ -53416,6 +49973,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.2,
     family: "weich",
   },
   {
@@ -53430,6 +49988,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     family: "kalt",
   },
   {
@@ -53444,6 +50003,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.57,
     family: "interessant",
   },
   {
@@ -53458,6 +50018,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.15,
     family: "nass",
   },
   {
@@ -53472,21 +50033,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     family: "trocken",
-  },
-  {
-    id: 9913,
-    word: "kochend heiß",
-    translation: "boiling hot",
-    definition: "So heiß, dass es kocht.",
-    example: "Gieß das kochend heiße Wasser in die Tasse.",
-    exampleTranslation: "Pour the boiling hot water into the cup.",
-    thema: "Alltag",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "heiß",
   },
   {
     id: 9914,
@@ -53500,6 +50048,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.85,
     family: "neu",
   },
   {
@@ -53514,6 +50063,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     family: "neu",
   },
   {
@@ -53528,6 +50078,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
     family: "riesig",
   },
   {
@@ -53542,6 +50093,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.57,
     family: "der Stein",
   },
   {
@@ -53556,6 +50108,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.04,
     family: "normal",
   },
   {
@@ -53570,6 +50123,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.21,
     family: "dunkel",
   },
   {
@@ -53584,6 +50138,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.12,
     family: "hell",
   },
   {
@@ -53598,6 +50153,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.04,
     family: "langweilig",
   },
   {
@@ -53612,6 +50168,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.82,
     family: "alt",
   },
   {
@@ -53626,6 +50183,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     family: "klein",
     synonyms: {
       B1: ["klein"],
@@ -53643,6 +50201,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     family: "die Ziehharmonika",
   },
   {
@@ -53657,6 +50216,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.76,
     family: "der Bildhauer",
   },
   {
@@ -53671,6 +50231,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.9,
   },
   {
     id: 9927,
@@ -53684,6 +50245,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.1,
     family: "der Bass",
   },
   {
@@ -53698,6 +50260,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     family: "das Theater",
   },
   {
@@ -53712,6 +50275,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.62,
     family: "das Theater",
   },
   {
@@ -53726,6 +50290,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.01,
     family: "die Kunst",
   },
   {
@@ -53740,6 +50305,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     family: "der Ton",
   },
   {
@@ -53754,6 +50320,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
   },
   {
     id: 9933,
@@ -53767,6 +50334,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     family: "die Mauer",
   },
   {
@@ -53781,6 +50349,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.57,
   },
   {
     id: 9935,
@@ -53794,6 +50363,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.26,
     family: "die Farbe",
   },
   {
@@ -53808,6 +50378,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.76,
   },
   {
     id: 9937,
@@ -53821,6 +50392,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
   },
   {
     id: 9938,
@@ -53834,6 +50406,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.65,
     family: "das Porträt",
   },
   {
@@ -53848,6 +50421,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.39,
   },
   {
     id: 9940,
@@ -53861,6 +50435,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     family: "die Geige",
   },
   {
@@ -53875,6 +50450,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
     family: "der Stoff",
     synonyms: {
       B2: ["das Material"],
@@ -53892,23 +50468,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.19,
     synonyms: {
       B2: ["das Akkordeon"],
     },
-  },
-  {
-    id: 9943,
-    word: "den Takt halten",
-    translation: "to keep time",
-    definition: "Im richtigen Rhythmus bleiben.",
-    example: "Der Schlagzeuger hält den Takt.",
-    exampleTranslation: "The drummer keeps time.",
-    thema: "Freizeit & Kultur",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Takt",
   },
   {
     id: 9944,
@@ -53922,6 +50485,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     family: "anspielen",
   },
   {
@@ -53936,6 +50500,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     family: "chronologisch",
   },
   {
@@ -53950,6 +50515,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 20.4,
   },
   {
     id: 9947,
@@ -53963,6 +50529,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     family: "erpressen",
   },
   {
@@ -53977,6 +50544,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     family: "die Figur",
   },
   {
@@ -53991,6 +50559,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     family: "das Geld",
   },
   {
@@ -54005,6 +50574,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 16.2,
     family: "der Mord",
   },
   {
@@ -54019,6 +50589,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
     family: "die Droge",
     synonyms: {
       B1: ["die Droge"],
@@ -54036,6 +50607,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 23.4,
     family: "die Tat",
   },
   {
@@ -54050,6 +50622,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     family: "vernehmen",
   },
   {
@@ -54064,6 +50637,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.2,
     family: "streiten",
     synonyms: {
       B2: ["leugnen"],
@@ -54081,6 +50655,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     family: "die Basis",
     synonyms: {
       B2: ["beruhen auf"],
@@ -54098,6 +50673,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     family: "geben",
     synonyms: {
       B2: ["veröffentlichen"],
@@ -54115,6 +50691,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.49,
     family: "der Film",
   },
   {
@@ -54129,6 +50706,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.27,
     family: "nehmen",
     synonyms: {
       B2: ["befragen"],
@@ -54146,6 +50724,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.36,
     family: "das Detail",
   },
   {
@@ -54160,6 +50739,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.24,
     family: "die Faszination",
     synonyms: {
       B1: ["spannend"],
@@ -54177,6 +50757,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.43,
     family: "lang",
   },
   {
@@ -54191,6 +50772,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     family: "die Literatur",
   },
   {
@@ -54205,24 +50787,11 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.98,
     family: "der Meister",
     synonyms: {
       B1: ["perfekt"],
     },
-  },
-  {
-    id: 9964,
-    word: "in Worte fassen",
-    translation: "to put into words",
-    definition: "Etwas ausdrücken.",
-    example: "Ich kann meine Gefühle kaum in Worte fassen.",
-    exampleTranslation: "I can hardly put my feelings into words.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Wort",
   },
   {
     id: 9965,
@@ -54236,6 +50805,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     family: "der Adlige",
   },
   {
@@ -54250,6 +50820,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     family: "der Adel",
   },
   {
@@ -54264,6 +50835,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.35,
     family: "das Griechisch",
   },
   {
@@ -54278,24 +50850,11 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     family: "sich ausbreiten",
     synonyms: {
       B2: ["die Verbreitung"],
     },
-  },
-  {
-    id: 9969,
-    word: "die gesellschaftliche Bewegung, -en",
-    translation: "social movement",
-    definition: "Eine Gruppe, die gesellschaftliche Veränderungen will.",
-    example: "Die Frauenbewegung war eine wichtige gesellschaftliche Bewegung.",
-    exampleTranslation: "The women's movement was an important social movement.",
-    thema: "Gesellschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Bewegung",
   },
   {
     id: 9970,
@@ -54309,6 +50868,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
     family: "die Kirche",
   },
   {
@@ -54323,6 +50883,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     family: "christlich",
   },
   {
@@ -54337,6 +50898,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.5,
     family: "erben",
     synonyms: {
       B1: ["die Erbschaft"],
@@ -54354,6 +50916,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     family: "erobern",
   },
   {
@@ -54368,6 +50931,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
     family: "finden",
   },
   {
@@ -54382,6 +50946,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
     family: "gebrauchen",
     synonyms: {
       B1: ["die Benutzung"],
@@ -54399,6 +50964,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     family: "geistlich",
     synonyms: {
       B2: ["der Pfarrer"],
@@ -54416,6 +50982,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 245,
     family: "glauben",
     synonyms: {
       B1: ["die Religion"],
@@ -54433,6 +51000,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
     family: "die Kolonie",
   },
   {
@@ -54447,6 +51015,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.86,
   },
   {
     id: 9980,
@@ -54460,6 +51029,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.3,
     family: "der König",
   },
   {
@@ -54474,6 +51044,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.2,
     family: "der Staat",
   },
   {
@@ -54488,6 +51059,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     family: "die Zeit",
   },
   {
@@ -54502,6 +51074,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.75,
     family: "das Haupt",
     synonyms: {
       B2: ["der Führer"],
@@ -54519,6 +51092,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 29.5,
   },
   {
     id: 9985,
@@ -54532,6 +51106,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.16,
     family: "der Rand",
   },
   {
@@ -54546,6 +51121,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     family: "die Reform",
   },
   {
@@ -54560,6 +51136,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.07,
     family: "die Stadt",
     synonyms: {
       B1: ["das Zentrum"],
@@ -54577,6 +51154,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.42,
     family: "der Staat",
   },
   {
@@ -54591,6 +51169,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.1,
     family: "übergehen",
   },
   {
@@ -54605,6 +51184,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.95,
     family: "das Volk",
   },
   {
@@ -54619,6 +51199,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     family: "zerfallen",
   },
   {
@@ -54633,6 +51214,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     family: "breit",
     synonyms: {
       B1: ["sich verbreiten"],
@@ -54652,6 +51234,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 52.5,
     family: "die Bildung",
   },
   {
@@ -54666,6 +51249,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.02,
     family: "christlich",
   },
   {
@@ -54680,6 +51264,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.48,
     family: "wandern",
   },
   {
@@ -54696,6 +51281,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     family: "der Spalt",
     synonyms: {
       B2: ["teilen"],
@@ -54713,6 +51299,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.18,
     family: "liefern",
   },
   {
@@ -54729,6 +51316,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.8,
     family: "breit",
     synonyms: {
       B2: ["weitergeben"],
@@ -54746,6 +51334,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.17,
     family: "die Antike",
   },
   {
@@ -54760,6 +51349,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.37,
     family: "die Archäologie",
   },
   {
@@ -54774,6 +51364,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.59,
     family: "der Christ",
   },
   {
@@ -54788,6 +51379,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.54,
     family: "der Geist",
   },
   {
@@ -54802,6 +51394,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.35,
     family: "die Welt",
   },
   {
@@ -54816,6 +51409,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.72,
     family: "das Evangelium",
   },
   {
@@ -54830,6 +51424,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.05,
     family: "der Ort",
   },
   {
@@ -54844,21 +51439,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     family: "Rom",
-  },
-  {
-    id: 10007,
-    word: "an der Spitze stehen",
-    translation: "to be at the head",
-    definition: "Die Führung haben.",
-    example: "Er steht an der Spitze des Unternehmens.",
-    exampleTranslation: "He is at the head of the company.",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Spitze",
   },
   {
     id: 10008,
@@ -54872,6 +51454,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     family: "die Blüte",
   },
   {
@@ -54886,6 +51469,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 12.6,
     family: "der Diktator",
   },
   {
@@ -54900,6 +51484,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
     family: "herrschen",
     synonyms: {
       B2: ["die Macht"],
@@ -54917,6 +51502,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
     family: "herrschen",
   },
   {
@@ -54931,6 +51517,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
     family: "militärisch",
   },
   {
@@ -54945,6 +51532,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 49.0,
     family: "modern",
   },
   {
@@ -54959,6 +51547,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.46,
     family: "der Monarch",
   },
   {
@@ -54973,6 +51562,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.63,
     family: "der Krieg",
   },
   {
@@ -54987,6 +51577,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.2,
     family: "der Sozialismus",
   },
   {
@@ -55001,6 +51592,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.5,
   },
   {
     id: 10018,
@@ -55014,6 +51606,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.71,
     family: "überfallen",
     synonyms: {
       B1: ["der Angriff"],
@@ -55031,66 +51624,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.93,
     family: "die Wirtschaft",
-  },
-  {
-    id: 10020,
-    word: "einen Vertrag schließen",
-    translation: "to conclude a contract",
-    definition: "Einen Vertrag abschließen.",
-    example: "Die Länder schlossen einen Vertrag.",
-    exampleTranslation: "The countries concluded a treaty.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Vertrag",
-    synonyms: {
-      B1: ["abschließen"],
-    },
-  },
-  {
-    id: 10021,
-    word: "einen Krieg führen",
-    translation: "to wage war",
-    definition: "Krieg gegen jemanden haben.",
-    example: "Das Land führte jahrelang einen Krieg.",
-    exampleTranslation: "The country waged war for years.",
-    thema: "Gesellschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Krieg",
-  },
-  {
-    id: 10022,
-    word: "Frieden schließen",
-    translation: "to make peace",
-    definition: "Einen Krieg beenden.",
-    example: "Die beiden Staaten schlossen Frieden.",
-    exampleTranslation: "The two states made peace.",
-    thema: "Gesellschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Frieden",
-  },
-  {
-    id: 10023,
-    word: "sich (D) etwas zum Ziel setzen",
-    translation: "to set oneself a goal",
-    definition: "Etwas erreichen wollen.",
-    example: "Sie setzte sich zum Ziel, Ärztin zu werden.",
-    exampleTranslation: "She set herself the goal of becoming a doctor.",
-    thema: "Alltag",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Ziel",
   },
   {
     id: 10024,
@@ -55104,6 +51639,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     family: "absolvieren",
   },
   {
@@ -55118,6 +51654,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
     family: "aushängen",
   },
   {
@@ -55132,6 +51669,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.71,
     family: "die Ausnahme",
   },
   {
@@ -55146,6 +51684,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.82,
     family: "die Wirtschaft",
   },
   {
@@ -55160,6 +51699,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     family: "die Technik",
   },
   {
@@ -55174,6 +51714,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     family: "das Semester",
   },
   {
@@ -55188,6 +51729,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.5,
     family: "die Rechtswissenschaft",
   },
   {
@@ -55202,6 +51744,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     family: "die Kunst",
   },
   {
@@ -55216,6 +51759,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.29,
     family: "die Veranstaltung",
     synonyms: {
       B1: ["der Kurs"],
@@ -55233,6 +51777,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.6,
     family: "die Blume",
   },
   {
@@ -55247,6 +51792,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     family: "der Pädagoge",
   },
   {
@@ -55261,6 +51807,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
   },
   {
     id: 10036,
@@ -55274,6 +51821,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.94,
     family: "die Gesellschaft",
   },
   {
@@ -55288,6 +51836,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "die Sprache",
     synonyms: {
       B2: ["die Linguistik"],
@@ -55305,6 +51854,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     family: "das Studium",
   },
   {
@@ -55319,6 +51869,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     family: "das Sekretariat",
   },
   {
@@ -55333,6 +51884,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.79,
     family: "die Wirtschaft",
   },
   {
@@ -55347,6 +51899,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "das Ende",
     synonyms: {
       B1: ["beenden"],
@@ -55364,6 +51917,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     family: "behalten",
     synonyms: {
       B2: ["bewahren"],
@@ -55383,6 +51937,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     family: "reichen",
     synonyms: {
       B2: ["abgeben"],
@@ -55400,6 +51955,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
     family: "nehmen",
   },
   {
@@ -55414,6 +51970,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.79,
     family: "bringen",
     synonyms: {
       B2: ["leisten"],
@@ -55433,6 +51990,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.13,
     family: "die Matrikel",
     synonyms: {
       B1: ["sich anmelden"],
@@ -55450,6 +52008,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.35,
     family: "reichen",
   },
   {
@@ -55464,6 +52023,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     family: "ringen",
   },
   {
@@ -55478,6 +52038,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.38,
     synonyms: {
       B2: ["abnehmen"],
     },
@@ -55494,21 +52055,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "die Zulassung",
-  },
-  {
-    id: 10051,
-    word: "eine brotlose Kunst sein",
-    translation: "to be unprofitable",
-    definition: "Kein Geld einbringen.",
-    example: "Philosophie gilt als brotlose Kunst.",
-    exampleTranslation: "Philosophy is considered an unprofitable pursuit.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Kunst",
   },
   {
     id: 10052,
@@ -55522,6 +52070,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.13,
     family: "abrechnen",
   },
   {
@@ -55536,6 +52085,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
     family: "das Buch",
   },
   {
@@ -55550,6 +52100,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
     family: "bereit",
   },
   {
@@ -55564,6 +52115,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.5,
     family: "bringen",
   },
   {
@@ -55578,6 +52130,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     family: "gehen",
     synonyms: {
       B1: ["besprechen"],
@@ -55595,6 +52148,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.79,
     family: "stehen",
     synonyms: {
       B2: ["überstehen"],
@@ -55612,6 +52166,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     family: "ziehen",
   },
   {
@@ -55626,6 +52181,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.57,
     family: "bekommen",
     synonyms: {
       B1: ["schaffen"],
@@ -55643,40 +52199,10 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     family: "der Meister",
     synonyms: {
       B2: ["bewältigen"],
-    },
-  },
-  {
-    id: 10061,
-    word: "sich (D) vorstellen können",
-    translation: "to be able to imagine",
-    definition: "Etwas für möglich halten.",
-    example: "Ich kann mir gut vorstellen, dort zu arbeiten.",
-    exampleTranslation: "I can well imagine working there.",
-    thema: "Denken & Meinung",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "vorstellen",
-  },
-  {
-    id: 10062,
-    word: "zustande bringen",
-    translation: "to accomplish",
-    definition: "Etwas erreichen.",
-    example: "Er brachte keinen vernünftigen Satz zustande.",
-    exampleTranslation: "He couldn't produce a sensible sentence.",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "zustande",
-    synonyms: {
-      B2: ["schaffen"],
     },
   },
   {
@@ -55691,6 +52217,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.1,
     family: "die EDV",
   },
   {
@@ -55705,6 +52232,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.34,
     family: "der Kaufmann",
   },
   {
@@ -55719,108 +52247,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.13,
     family: "der Mittelstand",
-  },
-  {
-    id: 10066,
-    word: "Berufserfahrung sammeln",
-    translation: "to gain work experience",
-    definition: "Erfahrungen im Job erwerben.",
-    example: "Als Praktikant sammelte er Berufserfahrung.",
-    exampleTranslation: "As an intern he gained work experience.",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Erfahrung",
-  },
-  {
-    id: 10067,
-    word: "sich (D) bewusst sein",
-    translation: "to be aware",
-    definition: "Etwas erkannt haben.",
-    example: "Ich bin mir der Risiken bewusst.",
-    exampleTranslation: "I am aware of the risks.",
-    thema: "Denken & Meinung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Bewusstsein",
-    synonyms: {
-      B1: ["wissen"],
-    },
-  },
-  {
-    id: 10068,
-    word: "auf die Beine stellen",
-    translation: "to get off the ground",
-    definition: "Etwas organisieren und starten.",
-    example: "Sie stellte ein neues Projekt auf die Beine.",
-    exampleTranslation: "She got a new project off the ground.",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Bein",
-  },
-  {
-    id: 10069,
-    word: "Misserfolge erleiden",
-    translation: "to suffer failures",
-    definition: "Keinen Erfolg haben.",
-    example: "Das Team erlitt mehrere Misserfolge.",
-    exampleTranslation: "The team suffered several failures.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Misserfolg",
-  },
-  {
-    id: 10070,
-    word: "Schiffbruch erleiden",
-    translation: "to suffer shipwreck; to fail",
-    definition: "Mit einem Plan scheitern.",
-    example: "Das Projekt erlitt Schiffbruch.",
-    exampleTranslation: "The project came to grief.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Schiffbruch",
-  },
-  {
-    id: 10071,
-    word: "etwas an die Wand fahren",
-    translation: "to run something into the ground",
-    definition: "Etwas durch Fehler zerstören.",
-    example: "Er hat die Firma an die Wand gefahren.",
-    exampleTranslation: "He ran the company into the ground.",
-    thema: "Wirtschaft",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Wand",
-  },
-  {
-    id: 10072,
-    word: "auf die Nase fallen",
-    translation: "to come a cropper",
-    definition: "Scheitern.",
-    example: "Mit dem Plan ist er auf die Nase gefallen.",
-    exampleTranslation: "He came a cropper with the plan.",
-    thema: "Arbeit",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Nase",
   },
   {
     id: 10073,
@@ -55834,6 +52262,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "anfallen",
   },
   {
@@ -55848,6 +52277,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.89,
     family: "ausschlagen",
   },
   {
@@ -55862,6 +52292,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     family: "die Blase",
   },
   {
@@ -55876,6 +52307,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.76,
   },
   {
     id: 10077,
@@ -55889,6 +52321,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     family: "der Anfall",
   },
   {
@@ -55903,6 +52336,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.1,
     family: "das Gift",
   },
   {
@@ -55917,6 +52351,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.15,
     family: "der Pilz",
   },
   {
@@ -55931,6 +52366,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
   },
   {
     id: 10081,
@@ -55944,6 +52380,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.24,
   },
   {
     id: 10082,
@@ -55957,6 +52394,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
   },
   {
     id: 10083,
@@ -55970,6 +52408,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.29,
     family: "das Gift",
   },
   {
@@ -55984,6 +52423,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     family: "brechen",
     synonyms: {
       B1: ["sich übergeben"],
@@ -56001,6 +52441,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.7,
     family: "langen",
     synonyms: {
       B2: ["kommen"],
@@ -56018,24 +52459,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     family: "der Juckreiz",
-  },
-  {
-    id: 10087,
-    word: "zu sich nehmen",
-    translation: "to consume",
-    definition: "Essen oder trinken.",
-    example: "Er hat den ganzen Tag nichts zu sich genommen.",
-    exampleTranslation: "He hasn't consumed anything all day.",
-    thema: "Gesundheit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "nehmen",
-    synonyms: {
-      B2: ["verzehren"],
-    },
   },
   {
     id: 10088,
@@ -56049,6 +52474,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     family: "der Schluck",
   },
   {
@@ -56063,6 +52489,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.24,
     family: "die Entzündung",
   },
   {
@@ -56077,6 +52504,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.69,
     family: "das Fieber",
   },
   {
@@ -56091,6 +52519,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     family: "die Gefahr",
     synonyms: {
       B2: ["gefährlich"],
@@ -56108,6 +52537,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.23,
     family: "der Nerv",
   },
   {
@@ -56122,6 +52552,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.22,
     family: "der Nerv",
   },
   {
@@ -56136,6 +52567,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
     family: "der Schmerz",
   },
   {
@@ -56150,6 +52582,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.76,
   },
   {
     id: 10096,
@@ -56163,6 +52596,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "das Blut",
   },
   {
@@ -56177,6 +52611,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
     family: "das Blut",
   },
   {
@@ -56191,6 +52626,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     family: "die Chirurgie",
   },
   {
@@ -56205,6 +52641,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
     family: "desinfizieren",
   },
   {
@@ -56219,24 +52656,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.17,
     family: "einstechen",
-  },
-  {
-    id: 10101,
-    word: "der blaue Fleck, -en",
-    translation: "bruise",
-    definition: "Eine blaue Stelle nach einem Stoß.",
-    example: "Ich habe mir einen blauen Fleck geholt.",
-    exampleTranslation: "I got a bruise.",
-    thema: "Gesundheit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Fleck",
-    synonyms: {
-      B2: ["der Bluterguss"],
-    },
   },
   {
     id: 10102,
@@ -56250,6 +52671,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     family: "die Geburt",
   },
   {
@@ -56264,6 +52686,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     family: "der Tomograf",
     synonyms: {
       B2: ["das MRT"],
@@ -56281,6 +52704,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     family: "die Geburt",
   },
   {
@@ -56295,6 +52719,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.3,
   },
   {
     id: 10106,
@@ -56308,6 +52733,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
   },
   {
     id: 10107,
@@ -56321,6 +52747,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.38,
     family: "die Pflege",
   },
   {
@@ -56335,6 +52762,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
     family: "das Blut",
   },
   {
@@ -56349,6 +52777,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.3,
     family: "das Röntgen",
   },
   {
@@ -56363,6 +52792,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.31,
   },
   {
     id: 10111,
@@ -56376,6 +52806,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.0,
     family: "die Seele",
   },
   {
@@ -56390,6 +52821,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.29,
   },
   {
     id: 10113,
@@ -56403,6 +52835,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.1,
     family: "die Station",
   },
   {
@@ -56417,6 +52850,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.29,
     family: "tupfen",
   },
   {
@@ -56431,6 +52865,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.08,
     family: "der Ultraschall",
   },
   {
@@ -56445,6 +52880,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.19,
     family: "der Ultraschall",
   },
   {
@@ -56459,6 +52895,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
   },
   {
     id: 10118,
@@ -56472,6 +52909,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
   },
   {
     id: 10119,
@@ -56487,6 +52925,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.62,
     family: "die Infektion",
     synonyms: {
       B1: ["anstecken"],
@@ -56504,6 +52943,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 22.4,
   },
   {
     id: 10121,
@@ -56517,6 +52957,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 25.7,
     family: "die Übelkeit",
     synonyms: {
       B1: ["schlecht"],
@@ -56534,6 +52975,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     family: "übertragen",
   },
   {
@@ -56548,6 +52990,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.9,
     family: "die Wunde",
   },
   {
@@ -56562,6 +53005,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "bohren",
   },
   {
@@ -56576,6 +53020,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.45,
     family: "brennen",
   },
   {
@@ -56590,6 +53035,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.38,
     family: "drücken",
   },
   {
@@ -56604,6 +53050,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "pochen",
   },
   {
@@ -56618,6 +53065,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     family: "stechen",
   },
   {
@@ -56632,6 +53080,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     family: "das Abgas",
   },
   {
@@ -56646,6 +53095,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     family: "die Software",
     synonyms: {
       B2: ["die App"],
@@ -56663,6 +53113,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.5,
     family: "der Boden",
   },
   {
@@ -56677,6 +53128,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
   },
   {
     id: 10133,
@@ -56690,6 +53142,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.15,
     family: "die Schraube",
   },
   {
@@ -56704,6 +53157,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.04,
     family: "der Nutzer",
   },
   {
@@ -56718,6 +53172,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.89,
     family: "der Schornstein",
   },
   {
@@ -56732,6 +53187,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     family: "schrauben",
   },
   {
@@ -56746,6 +53202,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
     family: "tapezieren",
   },
   {
@@ -56760,6 +53217,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.51,
     family: "die Wärme",
   },
   {
@@ -56774,6 +53232,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     family: "zählen",
   },
   {
@@ -56788,6 +53247,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.17,
     family: "der Zähler",
   },
   {
@@ -56802,6 +53262,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.17,
     family: "fertig",
     synonyms: {
       B2: ["herstellen"],
@@ -56819,6 +53280,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.06,
     family: "der Stand",
     synonyms: {
       B2: ["warten"],
@@ -56838,6 +53300,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     family: "die Montage",
     synonyms: {
       B1: ["aufbauen"],
@@ -56855,6 +53318,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.69,
     family: "bauen",
   },
   {
@@ -56869,6 +53333,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.12,
     family: "bauen",
   },
   {
@@ -56883,6 +53348,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
     family: "bauen",
   },
   {
@@ -56897,6 +53363,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.91,
     family: "drehen",
   },
   {
@@ -56911,6 +53378,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.01,
     family: "drehen",
   },
   {
@@ -56925,6 +53393,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.1,
     family: "drehen",
   },
   {
@@ -56939,6 +53408,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
     family: "drehen",
   },
   {
@@ -56953,6 +53423,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.35,
     family: "drehen",
   },
   {
@@ -56967,6 +53438,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.42,
     family: "legen",
   },
   {
@@ -56981,6 +53453,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.17,
     family: "legen",
   },
   {
@@ -56995,6 +53468,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.47,
     family: "legen",
   },
   {
@@ -57009,6 +53483,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.2,
     family: "bestehen",
     synonyms: {
       B2: ["vorhanden"],
@@ -57026,35 +53501,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.5,
     family: "die Störung",
-  },
-  {
-    id: 10157,
-    word: "einen Schlag bekommen",
-    translation: "to get an electric shock",
-    definition: "Von Strom getroffen werden.",
-    example: "Ich habe einen Schlag bekommen.",
-    exampleTranslation: "I got an electric shock.",
-    thema: "Handwerk",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Schlag",
-  },
-  {
-    id: 10158,
-    word: "die technische Ausstattung, -en",
-    translation: "technical equipment",
-    definition: "Die technischen Geräte eines Orts.",
-    example: "Die technische Ausstattung der Schule ist modern.",
-    exampleTranslation: "The technical equipment of the school is modern.",
-    thema: "Technik",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Ausstattung",
   },
   {
     id: 10159,
@@ -57068,6 +53516,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.59,
     family: "der Roller",
     synonyms: {
       B2: ["der E-Scooter"],
@@ -57085,6 +53534,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.03,
     family: "die Taste",
   },
   {
@@ -57099,6 +53549,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.28,
     family: "der Fernseher",
   },
   {
@@ -57113,6 +53564,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 34.7,
     family: "greifen",
   },
   {
@@ -57127,6 +53579,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     family: "das Geschirr",
     synonyms: {
       B1: ["die Spülmaschine"],
@@ -57144,6 +53597,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.05,
     family: "der Akku",
   },
   {
@@ -57158,6 +53612,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.42,
     family: "laden",
   },
   {
@@ -57172,6 +53627,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.55,
     family: "navigieren",
     synonyms: {
       B2: ["das Navigationsgerät"],
@@ -57189,6 +53645,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.15,
     family: "das Papier",
   },
   {
@@ -57203,6 +53660,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.06,
     family: "der Preis",
   },
   {
@@ -57217,6 +53675,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.4,
     family: "die Wäsche",
   },
   {
@@ -57231,6 +53690,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.62,
     family: "wiederherstellen",
   },
   {
@@ -57245,6 +53705,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     family: "werfen",
   },
   {
@@ -57259,6 +53720,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.29,
     family: "schlagen",
     synonyms: {
       B2: ["scheitern"],
@@ -57276,6 +53738,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.5,
     family: "raten",
     synonyms: {
       B1: ["empfehlen"],
@@ -57293,6 +53756,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 126,
     family: "setzen",
   },
   {
@@ -57307,6 +53771,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.07,
     family: "bauen",
     synonyms: {
       B2: ["einbauen"],
@@ -57324,6 +53789,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.79,
     family: "greifen",
   },
   {
@@ -57338,6 +53804,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.68,
     family: "fertig",
     synonyms: {
       B1: ["beenden"],
@@ -57353,6 +53820,7 @@ export const B2_Vocabulary = [
     thema: "Technik",
     level: "B2",
     type: "Word",
+    frequency: 1.86,
     family: "stellen",
     priority: "Medium",
     favorite: false,
@@ -57369,6 +53837,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.87,
     family: "das Holz",
   },
   {
@@ -57383,6 +53852,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.06,
     family: "das Plastik",
   },
   {
@@ -57397,6 +53867,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     family: "das Fahrzeug",
     synonyms: {
       B2: ["das Elektroauto"],
@@ -57414,21 +53885,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.93,
     family: "erzeugen",
-  },
-  {
-    id: 10183,
-    word: "der ökologische Fußabdruck (nur Sg.)",
-    translation: "ecological footprint",
-    definition: "Die Wirkung eines Menschen auf die Umwelt.",
-    example: "Wir wollen unseren ökologischen Fußabdruck verkleinern.",
-    exampleTranslation: "We want to reduce our ecological footprint.",
-    thema: "Natur & Tiere",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Fußabdruck",
   },
   {
     id: 10184,
@@ -57442,6 +53900,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 23.4,
   },
   {
     id: 10185,
@@ -57455,6 +53914,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.71,
     family: "die Kohle",
   },
   {
@@ -57469,6 +53929,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     family: "die Nahrung",
   },
   {
@@ -57483,6 +53944,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.7,
     family: "der Standard",
   },
   {
@@ -57497,6 +53959,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.78,
     family: "die Tierhaltung",
   },
   {
@@ -57511,6 +53974,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.69,
     family: "das Plastik",
   },
   {
@@ -57525,6 +53989,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.5,
     family: "nähren",
   },
   {
@@ -57539,6 +54004,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     family: "der Nahverkehr",
   },
   {
@@ -57553,6 +54019,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.93,
     family: "der ÖPNV",
   },
   {
@@ -57567,6 +54034,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.0,
     family: "der Kunststoff",
   },
   {
@@ -57581,6 +54049,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.62,
     family: "radioaktiv",
   },
   {
@@ -57595,6 +54064,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     family: "der Wald",
   },
   {
@@ -57609,6 +54079,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.91,
     family: "zurückbleiben",
   },
   {
@@ -57623,6 +54094,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
     family: "umstellen",
   },
   {
@@ -57637,6 +54109,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     family: "umsteigen",
   },
   {
@@ -57651,6 +54124,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.1,
     family: "verbrennen",
   },
   {
@@ -57665,6 +54139,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.46,
     family: "der Verkehr",
   },
   {
@@ -57679,6 +54154,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.02,
     family: "wegwerfen",
   },
   {
@@ -57693,24 +54169,11 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.23,
     family: "verwenden",
     synonyms: {
       B2: ["wiederverwerten"],
     },
-  },
-  {
-    id: 10203,
-    word: "zu Lasten von + D",
-    translation: "at the expense of",
-    definition: "Zum Nachteil von.",
-    example: "Der Gewinn geht zu Lasten der Umwelt.",
-    exampleTranslation: "The profit comes at the expense of the environment.",
-    thema: "Wirtschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Last",
   },
   {
     id: 10204,
@@ -57724,6 +54187,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     family: "der Verkehr",
   },
   {
@@ -57738,38 +54202,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.43,
     family: "abbauen",
-  },
-  {
-    id: 10206,
-    word: "ab jetzt",
-    translation: "from now on",
-    definition: "Von diesem Zeitpunkt an.",
-    example: "Ab jetzt wird gespart.",
-    exampleTranslation: "From now on we are saving.",
-    thema: "Zeit & Jahreszeiten",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "jetzt",
-    synonyms: {
-      B1: ["von nun an"],
-    },
-  },
-  {
-    id: 10207,
-    word: "ein Angsthase sein",
-    translation: "to be a scaredy-cat",
-    definition: "Sehr ängstlich sein.",
-    example: "Sei kein Angsthase!",
-    exampleTranslation: "Don't be a scaredy-cat!",
-    thema: "Charakter",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Angst",
   },
   {
     id: 10208,
@@ -57783,6 +54217,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 61.7,
     family: "teilen",
   },
   {
@@ -57797,6 +54232,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.78,
     family: "die Atmosphäre",
   },
   {
@@ -57811,6 +54247,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.58,
     family: "der Dampf",
   },
   {
@@ -57825,6 +54262,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "das Eis",
   },
   {
@@ -57839,6 +54277,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     family: "hüllen",
   },
   {
@@ -57853,6 +54292,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.7,
     family: "das Gas",
   },
   {
@@ -57867,6 +54307,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     family: "das Meer",
   },
   {
@@ -57881,6 +54322,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.69,
     family: "die Sonne",
   },
   {
@@ -57895,6 +54337,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.42,
     family: "treiben",
     synonyms: {
       B1: ["das Gewächshaus"],
@@ -57912,6 +54355,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.66,
     family: "bleiben",
   },
   {
@@ -57926,6 +54370,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     family: "treten",
     synonyms: {
       B2: ["ausströmen"],
@@ -57943,6 +54388,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.51,
     family: "das Wasser",
   },
   {
@@ -57957,6 +54403,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.24,
     family: "wandeln",
     synonyms: {
       B2: ["verwandeln"],
@@ -57974,6 +54421,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.17,
     family: "das Gas",
   },
   {
@@ -57988,6 +54436,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.55,
     family: "das Leben",
   },
   {
@@ -58002,6 +54451,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 15.6,
     family: "umgeben",
   },
   {
@@ -58016,6 +54466,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.59,
     family: "befragen",
     synonyms: {
       B2: ["die Umfrage"],
@@ -58033,6 +54484,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 14.8,
     family: "behaupten",
   },
   {
@@ -58047,6 +54499,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
     family: "der Grund",
     synonyms: {
       B2: ["das Prinzip"],
@@ -58064,6 +54517,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.63,
     family: "die Kraft",
   },
   {
@@ -58078,6 +54532,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.31,
     family: "gehen",
   },
   {
@@ -58092,6 +54547,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 24.5,
     family: "gehen",
     synonyms: {
       B2: ["annehmen"],
@@ -58109,6 +54565,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
     family: "befassen",
     synonyms: {
       B1: ["sich beschäftigen"],
@@ -58126,6 +54583,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 18.2,
     family: "gehen",
   },
   {
@@ -58140,178 +54598,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.01,
     family: "das Zitat",
-  },
-  {
-    id: 10233,
-    word: "auf den Punkt bringen",
-    translation: "to get to the point",
-    definition: "Das Wesentliche klar sagen.",
-    example: "Sie brachte das Problem auf den Punkt.",
-    exampleTranslation: "She got to the heart of the problem.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Punkt",
-  },
-  {
-    id: 10234,
-    word: "sich aus dem Kontext erschließen",
-    translation: "to be inferred from the context",
-    definition: "Aus dem Zusammenhang verständlich werden.",
-    example: "Die Bedeutung erschließt sich aus dem Kontext.",
-    exampleTranslation: "The meaning can be inferred from the context.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Kontext",
-  },
-  {
-    id: 10235,
-    word: "einen Gedanken zu Ende führen",
-    translation: "to finish a thought",
-    definition: "Einen Gedanken vollständig aussprechen.",
-    example: "Lass mich den Gedanken zu Ende führen.",
-    exampleTranslation: "Let me finish the thought.",
-    thema: "Kommunikation",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Gedanke",
-  },
-  {
-    id: 10236,
-    word: "einen Vortrag halten",
-    translation: "to give a talk",
-    definition: "Vor Publikum sprechen.",
-    example: "Sie hielt einen Vortrag über Klimaschutz.",
-    exampleTranslation: "She gave a talk about climate protection.",
-    thema: "Kommunikation",
-    priority: "High",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Vortrag",
-  },
-  {
-    id: 10237,
-    word: "zum Ende kommen",
-    translation: "to come to a close",
-    definition: "Aufhören.",
-    example: "Ich komme jetzt zum Ende.",
-    exampleTranslation: "I'm coming to a close now.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Ende",
-  },
-  {
-    id: 10238,
-    word: "zu anderen Ergebnissen kommen",
-    translation: "to reach different results",
-    definition: "Andere Resultate bekommen.",
-    example: "Die Studie kam zu anderen Ergebnissen.",
-    exampleTranslation: "The study reached different results.",
-    thema: "Schule und Lernen",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Ergebnis",
-  },
-  {
-    id: 10239,
-    word: "aus dem Konzept kommen",
-    translation: "to lose one's train of thought",
-    definition: "Den Faden verlieren.",
-    example: "Durch die Frage kam er aus dem Konzept.",
-    exampleTranslation: "The question threw him off.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Konzept",
-  },
-  {
-    id: 10240,
-    word: "Bezug nehmen auf",
-    translation: "to refer to",
-    definition: "Sich auf etwas beziehen.",
-    example: "Ich nehme Bezug auf Ihr Schreiben.",
-    exampleTranslation: "I refer to your letter.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Bezug",
-    synonyms: {
-      B2: ["sich beziehen auf"],
-    },
-  },
-  {
-    id: 10241,
-    word: "im Widerspruch stehen zu",
-    translation: "to contradict",
-    definition: "Einer Aussage widersprechen.",
-    example: "Seine Worte stehen im Widerspruch zu seinen Taten.",
-    exampleTranslation: "His words contradict his actions.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Widerspruch",
-  },
-  {
-    id: 10242,
-    word: "eine Ansicht teilen",
-    translation: "to share a view",
-    definition: "Die gleiche Meinung haben.",
-    example: "Ich teile Ihre Ansicht nicht.",
-    exampleTranslation: "I do not share your view.",
-    thema: "Denken & Meinung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Ansicht",
-  },
-  {
-    id: 10243,
-    word: "eine Aussage treffen",
-    translation: "to make a statement",
-    definition: "Etwas feststellen.",
-    example: "Dazu kann ich keine Aussage treffen.",
-    exampleTranslation: "I cannot make a statement on that.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Aussage",
-  },
-  {
-    id: 10244,
-    word: "einen Eindruck vermitteln",
-    translation: "to give an impression",
-    definition: "Einen bestimmten Eindruck erzeugen.",
-    example: "Das Bild vermittelt einen guten Eindruck.",
-    exampleTranslation: "The picture gives a good impression.",
-    thema: "Kommunikation",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Eindruck",
   },
   {
     id: 10245,
@@ -58325,6 +54613,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     family: "anziehen",
   },
   {
@@ -58339,6 +54628,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.89,
   },
   {
     id: 10247,
@@ -58352,21 +54642,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.22,
     family: "das Atom",
-  },
-  {
-    id: 10248,
-    word: "die chemische Bindung, -en",
-    translation: "chemical bond",
-    definition: "Die Verbindung zwischen Atomen.",
-    example: "Die chemische Bindung hält die Moleküle zusammen.",
-    exampleTranslation: "The chemical bond holds the molecules together.",
-    thema: "Schule und Lernen",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Bindung",
   },
   {
     id: 10249,
@@ -58380,6 +54657,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.2,
     family: "der Hund",
   },
   {
@@ -58394,6 +54672,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.2,
     family: "eigen",
     synonyms: {
       B2: ["das Merkmal"],
@@ -58411,6 +54690,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.41,
     family: "das Leben",
   },
   {
@@ -58425,6 +54705,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     family: "das Gesetz",
   },
   {
@@ -58439,6 +54720,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.24,
     family: "weben",
   },
   {
@@ -58453,6 +54735,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 46.8,
   },
   {
     id: 10255,
@@ -58466,6 +54749,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.55,
   },
   {
     id: 10256,
@@ -58479,6 +54763,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.51,
   },
   {
     id: 10257,
@@ -58492,6 +54777,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 23.4,
     family: "die Fläche",
   },
   {
@@ -58506,6 +54792,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.5,
   },
   {
     id: 10259,
@@ -58519,21 +54806,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.45,
     family: "der Hund",
-  },
-  {
-    id: 10260,
-    word: "die elektrische Spannung, -en",
-    translation: "voltage",
-    definition: "Der Unterschied der elektrischen Ladung.",
-    example: "Die Spannung beträgt 230 Volt.",
-    exampleTranslation: "The voltage is 230 volts.",
-    thema: "Technik",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Spannung",
   },
   {
     id: 10261,
@@ -58547,6 +54821,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.57,
     family: "das Gebiet",
   },
   {
@@ -58561,6 +54836,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.75,
     family: "umwandeln",
   },
   {
@@ -58575,6 +54851,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.07,
     family: "vererben",
   },
   {
@@ -58589,6 +54866,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.78,
     family: "die Temperatur",
   },
   {
@@ -58603,6 +54881,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.7,
     family: "stellen",
   },
   {
@@ -58617,6 +54896,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 69.2,
     family: "bestehen",
   },
   {
@@ -58631,6 +54911,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.45,
     family: "laden",
   },
   {
@@ -58645,6 +54926,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.25,
     family: "forschen",
     synonyms: {
       B2: ["untersuchen"],
@@ -58662,6 +54944,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.15,
   },
   {
     id: 10270,
@@ -58675,6 +54958,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.78,
     family: "der Dampf",
   },
   {
@@ -58689,6 +54973,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.26,
     family: "löslich",
   },
   {
@@ -58703,6 +54988,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.35,
     family: "das Wasser",
   },
   {
@@ -58717,6 +55003,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.81,
     family: "die Chemie",
   },
   {
@@ -58731,6 +55018,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.31,
     family: "der Stern",
   },
   {
@@ -58745,6 +55033,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.14,
     family: "die Pflanze",
   },
   {
@@ -58759,6 +55048,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     family: "das Gen",
   },
   {
@@ -58773,6 +55063,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     family: "mechanisch",
   },
   {
@@ -58787,6 +55078,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.83,
     family: "die Biologie",
   },
   {
@@ -58801,6 +55093,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.41,
     family: "das Tier",
   },
   {
@@ -58815,6 +55108,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.0,
     family: "der Jude",
   },
   {
@@ -58829,6 +55123,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 34.7,
     family: "besitzen",
     synonyms: {
       B2: ["das Eigentum"],
@@ -58846,6 +55141,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.98,
     family: "der Bruder",
   },
   {
@@ -58860,6 +55156,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.5,
     family: "eigen",
     synonyms: {
       B2: ["der Besitz"],
@@ -58877,6 +55174,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.27,
     family: "der Feind",
   },
   {
@@ -58891,6 +55189,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     family: "gleich",
     synonyms: {
       B1: ["die Gleichberechtigung"],
@@ -58908,6 +55207,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.95,
     synonyms: {
       B1: ["die Behinderung"],
     },
@@ -58924,6 +55224,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.95,
     family: "homosexuell",
   },
   {
@@ -58938,21 +55239,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.91,
     family: "jüdisch",
-  },
-  {
-    id: 10289,
-    word: "die gesellschaftliche Klasse, -n",
-    translation: "social class",
-    definition: "Die Gruppe in der Gesellschaft nach Besitz.",
-    example: "Alle gesellschaftlichen Klassen sind vertreten.",
-    exampleTranslation: "All social classes are represented.",
-    thema: "Gesellschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Klasse",
   },
   {
     id: 10290,
@@ -58966,6 +55254,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.68,
     family: "der Islam",
   },
   {
@@ -58980,21 +55269,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     family: "der Nächste",
-  },
-  {
-    id: 10292,
-    word: "die gesellschaftliche Schicht, -en",
-    translation: "social stratum",
-    definition: "Die Ebene in der Gesellschaft.",
-    example: "Er stammt aus einer ärmeren gesellschaftlichen Schicht.",
-    exampleTranslation: "He comes from a poorer social stratum.",
-    thema: "Gesellschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Schicht",
   },
   {
     id: 10293,
@@ -59008,6 +55284,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 741,
     family: "würdig",
   },
   {
@@ -59022,6 +55299,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.52,
     family: "die Grenze",
     synonyms: {
       B2: ["ausschließen"],
@@ -59039,6 +55317,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.59,
     family: "der Nachteil",
   },
   {
@@ -59053,6 +55332,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
     family: "eintreten",
     synonyms: {
       B2: ["sich einsetzen für"],
@@ -59070,6 +55350,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.48,
     family: "achten",
     synonyms: {
       B2: ["ignorieren"],
@@ -59087,6 +55368,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.8,
     family: "der Teil",
   },
   {
@@ -59101,6 +55383,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 5.13,
     family: "kündigen",
     synonyms: {
       B2: ["bekanntgeben"],
@@ -59118,6 +55401,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 7.94,
     family: "der Verstoß",
   },
   {
@@ -59132,6 +55416,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.09,
     family: "die Begabung",
     synonyms: {
       B2: ["talentiert"],
@@ -59149,6 +55434,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.41,
     family: "das Material",
   },
   {
@@ -59163,6 +55449,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 77.6,
     family: "bilden",
   },
   {
@@ -59177,6 +55464,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.13,
   },
   {
     id: 10305,
@@ -59190,6 +55478,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.17,
     family: "das Alter",
   },
   {
@@ -59204,6 +55493,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.72,
     family: "das Alter",
   },
   {
@@ -59218,6 +55508,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.95,
     family: "die Geburt",
   },
   {
@@ -59232,6 +55523,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.38,
     family: "sterben",
   },
   {
@@ -59246,21 +55538,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.79,
     family: "teilhaben",
-  },
-  {
-    id: 10310,
-    word: "die soziale Ungleichheit, -en",
-    translation: "social inequality",
-    definition: "Unterschiede in Besitz und Chancen.",
-    example: "Die soziale Ungleichheit nimmt zu.",
-    exampleTranslation: "Social inequality is increasing.",
-    thema: "Gesellschaft",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Ungleichheit",
   },
   {
     id: 10311,
@@ -59274,6 +55553,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.16,
     family: "die Verteilung",
   },
   {
@@ -59288,6 +55568,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     family: "verdienen",
   },
   {
@@ -59302,6 +55583,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 9.33,
     family: "der Stand",
   },
   {
@@ -59316,6 +55598,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.34,
     family: "das Bild",
     synonyms: {
       B2: ["darstellen"],
@@ -59333,6 +55616,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 4.07,
     family: "lesen",
   },
   {
@@ -59347,6 +55631,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.82,
     family: "alt",
   },
   {
@@ -59361,6 +55646,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.16,
     family: "das Gegenteil",
     synonyms: {
       B2: ["entgegengesetzt"],
@@ -59378,6 +55664,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 57.2,
     family: "verbinden",
   },
   {
@@ -59392,6 +55679,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 8.71,
     family: "der Schaden",
     synonyms: {
       B2: ["der Schadenersatz"],
@@ -59409,6 +55697,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 13.2,
     family: "erhalten",
     synonyms: {
       B2: ["der Empfang"],
@@ -59426,6 +55715,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.34,
     family: "berechnen",
   },
   {
@@ -59440,6 +55730,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.34,
     family: "der Anspruch",
   },
   {
@@ -59454,6 +55745,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.18,
     family: "mitwirken",
   },
   {
@@ -59468,6 +55760,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.12,
     family: "die Polizei",
   },
   {
@@ -59482,6 +55775,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.06,
     family: "die Belehrung",
   },
   {
@@ -59496,6 +55790,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.02,
     family: "zurückzahlen",
   },
   {
@@ -59510,6 +55805,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.32,
     family: "der Anspruch",
   },
   {
@@ -59524,6 +55820,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.74,
     family: "verjähren",
   },
   {
@@ -59538,6 +55835,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.09,
     family: "das Gericht",
   },
   {
@@ -59552,6 +55850,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.12,
     family: "die Zahlung",
   },
   {
@@ -59566,6 +55865,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     family: "die Bewilligung",
     synonyms: {
       B2: ["genehmigen"],
@@ -59583,6 +55883,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.26,
     family: "löschen",
   },
   {
@@ -59597,6 +55898,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.41,
     family: "frei",
   },
   {
@@ -59613,6 +55915,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.16,
     family: "wirken",
     synonyms: {
       B2: ["teilnehmen"],
@@ -59630,6 +55933,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.11,
     family: "der Antrag",
   },
   {
@@ -59644,6 +55948,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.14,
     family: "die Frist",
     synonyms: {
       B2: ["fristgerecht"],
@@ -59661,6 +55966,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.02,
     family: "die Frist",
   },
   {
@@ -59675,122 +55981,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.15,
     family: "die Person",
-  },
-  {
-    id: 10339,
-    word: "auf Antrag",
-    translation: "on application",
-    definition: "Wenn man es beantragt.",
-    example: "Die Leistung gibt es nur auf Antrag.",
-    exampleTranslation: "The benefit is only granted on application.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Antrag",
-  },
-  {
-    id: 10340,
-    word: "im Auftrag",
-    translation: "on behalf of",
-    definition: "Im Namen eines anderen.",
-    example: "Im Auftrag des Chefs rufe ich an.",
-    exampleTranslation: "I am calling on behalf of the boss.",
-    thema: "Arbeit",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Auftrag",
-  },
-  {
-    id: 10341,
-    word: "eine Frist einhalten",
-    translation: "to meet a deadline",
-    definition: "Sich an eine Frist halten.",
-    example: "Bitte halten Sie die Frist ein.",
-    exampleTranslation: "Please meet the deadline.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Frist",
-  },
-  {
-    id: 10342,
-    word: "Widerspruch einlegen",
-    translation: "to lodge an objection",
-    definition: "Offiziell gegen etwas protestieren.",
-    example: "Er legte Widerspruch gegen den Bescheid ein.",
-    exampleTranslation: "He lodged an objection against the notice.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Widerspruch",
-  },
-  {
-    id: 10343,
-    word: "eine Pflicht erfüllen",
-    translation: "to fulfil a duty",
-    definition: "Eine Aufgabe erledigen, die man muss.",
-    example: "Jeder Bürger muss seine Pflichten erfüllen.",
-    exampleTranslation: "Every citizen must fulfil their duties.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Pflicht",
-  },
-  {
-    id: 10344,
-    word: "Auskunft erteilen",
-    translation: "to give information",
-    definition: "Informationen geben.",
-    example: "Das Amt erteilt gern Auskunft.",
-    exampleTranslation: "The office gladly gives information.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Auskunft",
-  },
-  {
-    id: 10345,
-    word: "zugrunde liegen",
-    translation: "to underlie",
-    definition: "Als Grundlage dienen.",
-    example: "Der Entscheidung liegen neue Daten zugrunde.",
-    exampleTranslation: "New data underlies the decision.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "der Grund",
-  },
-  {
-    id: 10346,
-    word: "in Kenntnis setzen",
-    translation: "to inform",
-    definition: "Jemanden informieren.",
-    example: "Wir setzen Sie von der Änderung in Kenntnis.",
-    exampleTranslation: "We are informing you of the change.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Kenntnis",
-    synonyms: {
-      B1: ["informieren"],
-    },
   },
   {
     id: 10347,
@@ -59804,6 +55996,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.03,
     family: "anklagen",
   },
   {
@@ -59818,6 +56011,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.38,
     family: "die Anklage",
   },
   {
@@ -59832,6 +56026,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 3.02,
     family: "der Antrag",
   },
   {
@@ -59846,6 +56041,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.88,
     family: "bekanntgeben",
   },
   {
@@ -59860,6 +56056,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.23,
     family: "das Gericht",
   },
   {
@@ -59874,6 +56071,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.19,
     family: "das Gericht",
   },
   {
@@ -59888,6 +56086,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 1.32,
     family: "das Gericht",
   },
   {
@@ -59902,6 +56101,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.24,
     family: "geringfügig",
   },
   {
@@ -59916,6 +56116,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 11.2,
     family: "der Staat",
   },
   {
@@ -59930,6 +56131,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 0.63,
     family: "der Verkehr",
   },
   {
@@ -59944,6 +56146,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 6.76,
     family: "verstoßen",
   },
   {
@@ -59958,6 +56161,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 10.2,
     family: "verteidigen",
   },
   {
@@ -59972,6 +56176,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 2.4,
     family: "die Klage",
     synonyms: {
       B2: ["beschuldigen"],
@@ -59989,21 +56194,8 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 19.5,
     family: "hier",
-  },
-  {
-    id: 10361,
-    word: "unter Ausschluss der Öffentlichkeit",
-    translation: "in camera",
-    definition: "Ohne Zuschauer.",
-    example: "Das Verfahren fand unter Ausschluss der Öffentlichkeit statt.",
-    exampleTranslation: "The proceedings took place in camera.",
-    thema: "Verwaltung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Öffentlichkeit",
   },
   {
     id: 10362,
@@ -60017,135 +56209,7 @@ export const B2_Vocabulary = [
     favorite: false,
     level: "B2",
     type: "word",
+    frequency: 40.7,
     family: "die Aussage",
-  },
-  {
-    id: 10363,
-    word: "Klage einreichen",
-    translation: "to file a lawsuit",
-    definition: "Eine Klage bei Gericht abgeben.",
-    example: "Sie reichte Klage gegen die Firma ein.",
-    exampleTranslation: "She filed a lawsuit against the company.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Klage",
-  },
-  {
-    id: 10364,
-    word: "ein Verfahren einleiten",
-    translation: "to initiate proceedings",
-    definition: "Ein Verfahren beginnen.",
-    example: "Die Behörde leitete ein Verfahren ein.",
-    exampleTranslation: "The authority initiated proceedings.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Verfahren",
-  },
-  {
-    id: 10365,
-    word: "ein Verfahren einstellen",
-    translation: "to discontinue proceedings",
-    definition: "Ein Verfahren beenden.",
-    example: "Das Verfahren wurde eingestellt.",
-    exampleTranslation: "The proceedings were discontinued.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Verfahren",
-  },
-  {
-    id: 10366,
-    word: "Anklage erheben",
-    translation: "to bring charges",
-    definition: "Offiziell anklagen.",
-    example: "Die Staatsanwaltschaft erhob Anklage.",
-    exampleTranslation: "The public prosecutor's office brought charges.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Anklage",
-  },
-  {
-    id: 10367,
-    word: "ein Verfahren eröffnen",
-    translation: "to open proceedings",
-    definition: "Ein Verfahren beginnen.",
-    example: "Das Gericht eröffnete das Verfahren.",
-    exampleTranslation: "The court opened the proceedings.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Verfahren",
-  },
-  {
-    id: 10368,
-    word: "ein Urteil fällen",
-    translation: "to pass judgement",
-    definition: "Ein Urteil sprechen.",
-    example: "Der Richter fällte das Urteil.",
-    exampleTranslation: "The judge passed judgement.",
-    thema: "Verwaltung",
-    priority: "Medium",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "das Urteil",
-    synonyms: {
-      B2: ["ein Urteil sprechen"],
-    },
-  },
-  {
-    id: 10369,
-    word: "eine Anklage fallenlassen",
-    translation: "to drop a charge",
-    definition: "Eine Anklage zurücknehmen.",
-    example: "Man ließ die Anklage fallen.",
-    exampleTranslation: "The charge was dropped.",
-    thema: "Verwaltung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Anklage",
-  },
-  {
-    id: 10370,
-    word: "die Anklage vertreten",
-    translation: "to represent the prosecution",
-    definition: "Vor Gericht die Anklage führen.",
-    example: "Die Staatsanwältin vertritt die Anklage.",
-    exampleTranslation: "The public prosecutor represents the prosecution.",
-    thema: "Verwaltung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Anklage",
-  },
-  {
-    id: 10371,
-    word: "eine Anklage zurückziehen",
-    translation: "to withdraw a charge",
-    definition: "Eine Anklage beenden.",
-    example: "Sie zog die Anklage zurück.",
-    exampleTranslation: "She withdrew the charge.",
-    thema: "Verwaltung",
-    priority: "Low",
-    favorite: false,
-    level: "B2",
-    type: "phrase",
-    family: "die Anklage",
   },
 ];

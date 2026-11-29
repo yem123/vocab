@@ -3,6 +3,7 @@ import SanctuaryBanner from "../vocabulary/SanctuaryBanner";
 import SearchAndFilters from "../vocabulary/SearchAndFilters";
 import VocabularyList from "../vocabulary/VocabularyList";
 import SaveToGithubButton from "../collections/SaveToGithubButton";
+import SortBar from "../vocabulary/SortBar";
 
 export default function VocabularyScreen({
   vocabulary,
@@ -26,6 +27,8 @@ export default function VocabularyScreen({
   clearSyncedLocalChanges,
   buildNotesPayload,
   onNotesSaved,
+  sortMode,
+  setSortMode,
 }) {
   return (
     <div className="flex-1 flex flex-col px-6 py-5 space-y-5">
@@ -52,6 +55,9 @@ export default function VocabularyScreen({
         selectedTypeFilter={selectedTypeFilter}
         setSelectedTypeFilter={setSelectedTypeFilter}
       />
+
+      {/* Sort bar */}
+      <SortBar sortMode={sortMode} setSortMode={setSortMode} />
 
       {/* Vocabulary Scrollable List */}
       <VocabularyList
