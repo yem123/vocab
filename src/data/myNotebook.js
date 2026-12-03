@@ -1,6 +1,15 @@
 // Managed by the app's Notizbuch. Do not edit by hand.
 export const MY_NOTEBOOK = [
   {
+    "id": "n_mx697ot9o5mo",
+    "title": "Nützliche Phrases",
+    "text": "– Er tut so, als ob er schlafen würde. – He acts as if he were asleep.\n– Du tust so, als ob du schlafen würdest. – You act as if you were asleep.\n\n– Guten Tag, mein Herr. – Hello Sir.",
+    "translation": "",
+    "pinned": false,
+    "createdAt": "2026-12-02T15:01:39.546Z",
+    "updatedAt": "2026-12-03T11:15:03.310Z"
+  },
+  {
     "id": "n_mx168no8pr5j",
     "title": "Saying \"something is interesting or exciting\"",
     "text": "Wie findest du das Thema?\n– Ich finde es total spannend! – I find it really fascinating!\n\nInteressiert dich KI?\n– Ja, das finde ich sehr interessant! – Yes, I find it very interesting!\n\nWie war die Erfahrung?\n– Das war echt aufregend! – That was really exciting!\n\nMöchtest du mehr darüber erfahren?\n– Ja, das klingt interessant! – Yes, that sounds interesting!",
