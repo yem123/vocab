@@ -1,6 +1,15 @@
 // Managed by the app's Notizbuch. Do not edit by hand.
 export const MY_NOTEBOOK = [
   {
+    "id": "n_mx9hzi3yhp54",
+    "title": "The 9 Dative prepositions",
+    "text": "- aus = Ich komme aus dem Haus.\n- nach\t= Ich fahre nach der Arbeit nach Hause.\n- gegenüber = Die Bank ist dem Bahnhof gegenüber.\n- außer = Außer meinem Bruder war niemand da.\n- seit = Ich lerne Deutsch seit einem Jahr.\n- bei = Ich bin bei meinem Freund.\n- mit = Ich fahre mit dem Bus.\n- von = Das Geschenk ist von meiner Mutter.\n- zu = Ich gehe zum Arzt.",
+    "translation": "",
+    "pinned": false,
+    "createdAt": "2026-12-04T21:30:32.686Z",
+    "updatedAt": "2026-12-04T21:30:32.686Z"
+  },
+  {
     "id": "n_mx697ot9o5mo",
     "title": "Nützliche Phrases",
     "text": "– Er tut so, als ob er schlafen würde. – He acts as if he were asleep.\n– Du tust so, als ob du schlafen würdest. – You act as if you were asleep.\n\n– Guten Tag, mein Herr. – Hello Sir.",
