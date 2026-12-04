@@ -1,6 +1,42 @@
 // Managed by the app's Notizbuch. Do not edit by hand.
 export const MY_NOTEBOOK = [
   {
+    "id": "n_mx9jvxp2yj6g",
+    "title": "Verbs with für (Akk.)",
+    "text": "- sich interessieren für\n- sich entscheiden für\t\n- sich bedanken für\n- sich entschuldigen für\n- sich einsetzen für = stand up for\n- sich begeistern für = be enthusiastic about\n\n- kämpfen für = fight for\n- sorgen für = provide for / ensure\n- plädieren für = argue in favor of\n- halten für = consider someone/sth. to be",
+    "translation": "",
+    "pinned": false,
+    "createdAt": "2026-12-04T22:23:45.494Z",
+    "updatedAt": "2026-12-04T22:23:45.494Z"
+  },
+  {
+    "id": "n_mx9jrcx4loya",
+    "title": "Verbs with über (Akk.)",
+    "text": "- sprechen über\n- diskutieren über\n- nachdenken über\n- berichten über = report on\n- lachen über\n- verfügen über = have / possess\n\n- sich ärgern über = be annoyed about\n- sich freuen über\n- sich informieren über\n- sich beschweren über = complain about\n- sich wundern über\n- staunen über = be amazed at\n- sich unterhalten über",
+    "translation": "",
+    "pinned": false,
+    "createdAt": "2026-12-04T22:20:11.944Z",
+    "updatedAt": "2026-12-04T22:20:11.944Z"
+  },
+  {
+    "id": "n_mx9jlr0arvh7",
+    "title": "Verbs with \"auf\" (Akk.)",
+    "text": "- warten auf\n- hoffen auf\n- achten auf\n- aufpassen auf\n- verzichten auf = give up / do without\n- reagieren auf\n- antworten auf\n- bestehen auf = insist on\n- hinweisen auf = point out\n\n- sich freuen auf\n- sich vorbereiten auf\n- sich konzentrieren auf\t\n- sich verlassen auf (mich) = rely on (me)\n- sich beziehen auf = refer to\n- sich einstellen auf = prepare oneself for / adjust to",
+    "translation": "",
+    "pinned": false,
+    "createdAt": "2026-12-04T22:15:50.266Z",
+    "updatedAt": "2026-12-04T22:15:50.266Z"
+  },
+  {
+    "id": "n_mx9iyaaa03dc",
+    "title": "Verbs with \"an\"",
+    "text": "- denken an (Akk.)\n- glauben an\t(Akk.)\n- sich erinnern an (Akk.)\n- sich gewöhnen an\t(Akk.) = get used to\n- sich wenden an (Akk.) = turn to / contact\n\n- (sein) sich interessieren an (Dat.)\n- teilnehmen an (Dat.) = participate in\n- arbeiten an\t(Dat.)\n- leiden an\t(Dat.) = suffer from\n- zweifeln an\t(Dat.) = doubt\n- liegen an\t(Dat.) = be due to\n- sterben an (Dat.) = die of\n- sich orientieren an (Dat.) = be guided by",
+    "translation": "",
+    "pinned": false,
+    "createdAt": "2026-12-04T21:57:35.506Z",
+    "updatedAt": "2026-12-04T22:03:21.011Z"
+  },
+  {
     "id": "n_mx9hzi3yhp54",
     "title": "The 9 Dative prepositions",
     "text": "- aus = Ich komme aus dem Haus.\n- nach\t= Ich fahre nach der Arbeit nach Hause.\n- gegenüber = Die Bank ist dem Bahnhof gegenüber.\n- außer = Außer meinem Bruder war niemand da.\n- seit = Ich lerne Deutsch seit einem Jahr.\n- bei = Ich bin bei meinem Freund.\n- mit = Ich fahre mit dem Bus.\n- von = Das Geschenk ist von meiner Mutter.\n- zu = Ich gehe zum Arzt.",
