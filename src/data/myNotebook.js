@@ -48,11 +48,11 @@ export const MY_NOTEBOOK = [
   {
     "id": "n_mx697ot9o5mo",
     "title": "Nützliche Phrases",
-    "text": "– Er tut so, als ob er schlafen würde. – He acts as if he were asleep.\n– Du tust so, als ob du schlafen würdest. – You act as if you were asleep.\n\n– Guten Tag, mein Herr. – Hello Sir.",
+    "text": "– Er tut so, als ob er schlafen würde. – He acts as if he were asleep.\n– Du tust so, als ob du schlafen würdest. – You act as if you were asleep.\n\n– Guten Tag, mein Herr. – Hello Sir.\n\n– Das ist nicht meine Schuld. – It's not my fault.\n– Schon gut. – It's okay. / No worries.",
     "translation": "",
     "pinned": false,
     "createdAt": "2026-12-02T15:01:39.546Z",
-    "updatedAt": "2026-12-03T11:15:03.310Z"
+    "updatedAt": "2026-12-04T10:30:12.134Z"
   },
   {
     "id": "n_mx168no8pr5j",
