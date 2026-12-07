@@ -5499,7 +5499,6 @@ export const A1_Vocabulary = [
     thema: "Reisen & Verkehr",
     level: "A1",
     type: "Word",
-    frequency: 219,
     family: "halten",
     priority: "High",
     favorite: true,
