@@ -688,7 +688,6 @@ export const B1_Phrases = [
     thema: "Gesellschaft",
     level: "B1",
     type: "Phrase",
-    frequency: 3,
     family: "die Verantwortung",
     priority: "High",
     favorite: true,
