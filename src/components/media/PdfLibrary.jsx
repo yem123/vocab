@@ -24,7 +24,14 @@ const formatDate = (iso) =>
     year: "numeric",
   });
 
-const href = (p) => `${import.meta.env.BASE_URL}${p.url}`;
+const href = (p) => {
+  const baseUrl = `${import.meta.env.BASE_URL}${p.url}`;
+  const version = `${p.modified}-${p.size}`;
+
+  const separator = baseUrl.includes("?") ? "&" : "?";
+
+  return `${baseUrl}${separator}v=${encodeURIComponent(version)}`;
+};
 
 const countFiles = (node) =>
   node.files.length +
