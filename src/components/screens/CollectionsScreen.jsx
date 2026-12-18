@@ -6,6 +6,7 @@ import ExpandableThemeFilter from "../collections/ExpandableThemeFilter";
 import PaginatedWordList from "../vocabulary/PaginatedWordList";
 import SortBar from "../vocabulary/SortBar";
 import { sortWords } from "../../utils/sortWords";
+import { searchTerms, matchesSearch } from "../../utils/searchWords";
 
 export default function CollectionsScreen({
   favoriteVocabulary,
@@ -50,19 +51,16 @@ export default function CollectionsScreen({
   }, [favoriteVocabulary, sortMode]);
 
   const filteredFavorites = useMemo(() => {
+    const terms = searchTerms(searchQuery);
     const filtered = favoriteVocabulary.filter((item) => {
-      const matchesSearch =
-        (item.word || "").toLowerCase().includes(searchQuery.toLowerCase()) ||
-        (item.translation || "")
-          .toLowerCase()
-          .includes(searchQuery.toLowerCase());
       const matchesLevel =
         selectedLevelFilter === "All Words" ||
         item.level === selectedLevelFilter;
       const matchesType =
         selectedTypeFilter === "All Types" ||
         getWordType(item) === selectedTypeFilter;
-      if (!matchesSearch || !matchesLevel || !matchesType) return false;
+      if (!matchesSearch(item, terms) || !matchesLevel || !matchesType)
+        return false;
       if (
         selectedThemeFilter === "All Words" ||
         selectedThemeFilter === "Alle Themen"
@@ -75,14 +73,13 @@ export default function CollectionsScreen({
     });
 
     return sortWords(filtered, sortMode);
-
-    }, [
-  favoriteVocabulary,
-  searchQuery,
-  selectedThemeFilter,
-  selectedLevelFilter,
-  selectedTypeFilter,
-  sortMode,
+  }, [
+    favoriteVocabulary,
+    searchQuery,
+    selectedThemeFilter,
+    selectedLevelFilter,
+    selectedTypeFilter,
+    sortMode,
   ]);
 
   return (

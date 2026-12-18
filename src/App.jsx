@@ -23,6 +23,7 @@ import { WORD_TYPES, getWordType } from "./utils/wordTypes";
 import NotebookScreen from "./components/screens/NotebookScreen";
 import { useNotebook } from "./hooks/useNotebook";
 import { sortWords } from "./utils/sortWords";
+import { searchTerms, matchesSearch } from "./utils/searchWords";
 
 import { VIDEOS } from "./data/videos";
 import MediaScreen from "./components/screens/MediaScreen";
@@ -182,15 +183,15 @@ export default function App() {
     }
   }, [themes]);
 
-    useEffect(() => {
-      setVisibleVocabCount(PAGE_SIZE);
-    }, [
-      searchQuery,
-      selectedThemeFilter,
-      selectedLevelFilter,
-      selectedTypeFilter,
-      sortMode,
-    ]);
+  useEffect(() => {
+    setVisibleVocabCount(PAGE_SIZE);
+  }, [
+    searchQuery,
+    selectedThemeFilter,
+    selectedLevelFilter,
+    selectedTypeFilter,
+    sortMode,
+  ]);
 
   const clearSyncedLocalChanges = () => {
     let removedCount = 0;
@@ -302,39 +303,36 @@ export default function App() {
     return vocabulary.find((w) => w.id === selectedWordId) || vocabulary[0];
   }, [vocabulary, selectedWordId]);
 
-    const filteredVocabulary = useMemo(() => {
-      const filtered = vocabulary.filter((item) => {
-        const matchesSearch =
-          (item.word || "").toLowerCase().includes(searchQuery.toLowerCase()) ||
-          (item.translation || "")
-            .toLowerCase()
-            .includes(searchQuery.toLowerCase());
-        const matchesLevel =
-          selectedLevelFilter === "All Words" ||
-          item.level === selectedLevelFilter;
-        const matchesType =
-          selectedTypeFilter === "All Types" ||
-          getWordType(item) === selectedTypeFilter;
-        if (!matchesSearch || !matchesLevel || !matchesType) return false;
-        if (
-          selectedThemeFilter === "All Words" ||
-          selectedThemeFilter === "Alle Themen"
-        )
-          return true;
-        return (
-          (item.thema || "Ohne Thema").toLowerCase() ===
-          selectedThemeFilter.toLowerCase()
-        );
-      });
-      return sortWords(filtered, sortMode);
-    }, [
-      vocabulary,
-      searchQuery,
-      selectedThemeFilter,
-      selectedLevelFilter,
-      selectedTypeFilter,
-      sortMode,
-    ]);
+  const filteredVocabulary = useMemo(() => {
+    const terms = searchTerms(searchQuery);
+    const filtered = vocabulary.filter((item) => {
+      const matchesLevel =
+        selectedLevelFilter === "All Words" ||
+        item.level === selectedLevelFilter;
+      const matchesType =
+        selectedTypeFilter === "All Types" ||
+        getWordType(item) === selectedTypeFilter;
+      if (!matchesSearch(item, terms) || !matchesLevel || !matchesType)
+        return false;
+      if (
+        selectedThemeFilter === "All Words" ||
+        selectedThemeFilter === "Alle Themen"
+      )
+        return true;
+      return (
+        (item.thema || "Ohne Thema").toLowerCase() ===
+        selectedThemeFilter.toLowerCase()
+      );
+    });
+    return sortWords(filtered, sortMode);
+  }, [
+    vocabulary,
+    searchQuery,
+    selectedThemeFilter,
+    selectedLevelFilter,
+    selectedTypeFilter,
+    sortMode,
+  ]);
 
   const favoriteVocabulary = useMemo(() => {
     return vocabulary.filter((w) => w.favorite);
