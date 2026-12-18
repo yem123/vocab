@@ -8,6 +8,7 @@ import {
   FolderOpen,
 } from "lucide-react";
 import { PDFS } from "virtual:media-pdfs";
+import { getProgress } from "../../utils/pdfStore";
 
 const prettify = (name) =>
   name.replace(/[_]+/g, " ").replace(/\s+/g, " ").trim();
@@ -37,14 +38,18 @@ const countFiles = (node) =>
   node.files.length +
   [...node.folders.values()].reduce((n, f) => n + countFiles(f), 0);
 
-function PdfCard({ pdf }) {
+function PdfCard({ pdf, onOpen }) {
+  const progress = getProgress(pdf.url);
+  const pct = progress?.total
+    ? Math.round((progress.page / progress.total) * 100)
+    : 0;
+
   return (
     <div className="group flex items-center gap-3 bg-white border border-[#f0eee9] hover:border-[#d0d7d3] rounded-2xl p-3 shadow-xs transition-all">
-      <a
-        href={href(pdf)}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="flex items-center gap-3 min-w-0 flex-1"
+      <button
+        type="button"
+        onClick={() => onOpen(pdf)}
+        className="flex items-center gap-3 min-w-0 flex-1 text-left"
       >
         <div className="relative w-11 h-14 shrink-0 rounded-lg bg-[#f8ede9] border border-[#efd9d1] flex items-center justify-center">
           <FileText className="w-5 h-5 text-[#b5513a]" />
@@ -60,9 +65,22 @@ function PdfCard({ pdf }) {
           <p className="font-sans text-[11px] text-[#8a928e] mt-1">
             {formatSize(pdf.size)} · {formatDate(pdf.modified)}
           </p>
+          {progress?.total > 0 && (
+            <div className="mt-1.5">
+              <div className="h-1 rounded-full bg-[#e9ece9] overflow-hidden">
+                <div
+                  className="h-full rounded-full bg-[#435249]"
+                  style={{ width: `${pct}%` }}
+                />
+              </div>
+              <p className="font-sans text-[10px] text-[#637368] mt-1">
+                Seite {progress.page} von {progress.total} · weiterlesen
+              </p>
+            </div>
+          )}
         </div>
         <ChevronRight className="w-4 h-4 text-[#a8b0ac] group-hover:text-[#2c302e] shrink-0 transition-transform group-hover:translate-x-0.5" />
-      </a>
+      </button>
 
       <a
         href={href(pdf)}
@@ -137,7 +155,7 @@ function FolderRow({ node, depth, open, onToggle, children }) {
   );
 }
 
-export default function PdfLibrary() {
+export default function PdfLibrary({ onOpen }) {
   const [query, setQuery] = useState("");
   const [sort, setSort] = useState("name"); // name | recent | size
   // One open folder per level: { [parentPath]: openChildPath }
@@ -221,7 +239,7 @@ export default function PdfLibrary() {
           </FolderRow>
         ))}
         {node.files.map((p) => (
-          <PdfCard key={p.url} pdf={p} />
+          <PdfCard key={p.url} pdf={p} onOpen={onOpen} />
         ))}
       </>
     );
