@@ -1,6 +1,7 @@
 import React, {
   useCallback,
   useEffect,
+  useLayoutEffect,
   useMemo,
   useRef,
   useState,
@@ -34,6 +35,10 @@ import {
 } from "../../utils/pdfStore";
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = workerUrl;
+
+const PAD = 8; // space around the pages
+const GAP = 10; // space between pages
+const MAX_PIXELS = 8000000; // limits memory per drawn page
 
 const THEMES = ["paper", "sepia", "night"];
 const THEME = {
@@ -79,6 +84,117 @@ const flattenOutline = (items, depth = 0) =>
     ...flattenOutline(i.items || [], depth + 1),
   ]);
 
+// One page. It exists only while it is near the screen, so memory stays small.
+const PdfPage = React.memo(function PdfPage({
+  doc,
+  n,
+  left,
+  top,
+  w,
+  h,
+  scale,
+  filter,
+  onMeasured,
+}) {
+  const wrapRef = useRef(null);
+  const canvasRef = useRef(null);
+  const textRef = useRef(null);
+  const [ready, setReady] = useState(false);
+
+  useEffect(() => {
+    let cancelled = false;
+    let task = null;
+    let tl = null;
+
+    (async () => {
+      const pg = await doc.getPage(n);
+      if (cancelled) return;
+      const base = pg.getViewport({ scale: 1 });
+      onMeasured(n, base.width, base.height);
+
+      const cssViewport = pg.getViewport({ scale });
+      let out = scale * Math.min(window.devicePixelRatio || 1, 2);
+      const area = base.width * base.height * out * out;
+      if (area > MAX_PIXELS) out *= Math.sqrt(MAX_PIXELS / area);
+      const rv = pg.getViewport({ scale: out });
+
+      // Draw off screen, then swap: the old image stays until the new one is ready
+      const off = document.createElement("canvas");
+      off.width = Math.max(1, Math.floor(rv.width));
+      off.height = Math.max(1, Math.floor(rv.height));
+      task = pg.render({ canvasContext: off.getContext("2d"), viewport: rv });
+      await task.promise;
+      if (cancelled || !canvasRef.current) return;
+
+      const canvas = canvasRef.current;
+      canvas.width = off.width;
+      canvas.height = off.height;
+      canvas.getContext("2d").drawImage(off, 0, 0);
+      setReady(true);
+
+      // Selectable text
+      const wrap = wrapRef.current;
+      const textDiv = textRef.current;
+      if (!wrap || !textDiv) return;
+      textDiv.replaceChildren();
+      wrap.style.setProperty("--scale-factor", String(cssViewport.scale));
+      wrap.style.setProperty("--total-scale-factor", String(cssViewport.scale));
+      wrap.style.setProperty("--user-unit", "1");
+      try {
+        tl = new pdfjsLib.TextLayer({
+          textContentSource: pg.streamTextContent(),
+          container: textDiv,
+          viewport: cssViewport,
+        });
+        await tl.render();
+      } catch {
+        /* text selection not available for this page */
+      }
+    })().catch((e) => {
+      if (e?.name !== "RenderingCancelledException")
+        console.error("PDF page failed", n, e);
+    });
+
+    return () => {
+      cancelled = true;
+      task?.cancel();
+      tl?.cancel();
+    };
+  }, [doc, n, scale, onMeasured]);
+
+  // Free the page's memory when it leaves the screen area
+  useEffect(
+    () => () => {
+      doc
+        .getPage(n)
+        .then((p) => p.cleanup())
+        .catch(() => {});
+    },
+    [doc, n],
+  );
+
+  return (
+    <div
+      ref={wrapRef}
+      className="absolute shadow-md"
+      style={{ left, top, width: w, height: h }}
+    >
+      <div className="absolute inset-0 bg-white" style={{ filter }} />
+      {!ready && (
+        <span className="absolute inset-0 flex items-center justify-center font-sans text-xs text-[#9aa19d]">
+          Seite {n}
+        </span>
+      )}
+      <canvas
+        ref={canvasRef}
+        className="absolute inset-0"
+        style={{ width: w, height: h, filter }}
+      />
+      <div ref={textRef} className="textLayer" />
+    </div>
+  );
+});
+
 export default function PdfReader({ pdf, onClose }) {
   const src = `${import.meta.env.BASE_URL}${pdf.url}`;
   const title = pdf.name.replace(/_+/g, " ").trim();
@@ -86,14 +202,16 @@ export default function PdfReader({ pdf, onClose }) {
 
   const [theme, setTheme] = useState(() => getReaderPrefs().theme || "paper");
   const [doc, setDoc] = useState(null);
+  const [def, setDef] = useState(null); // size of page 1, used for every page until measured
+  const [sizes, setSizes] = useState({}); // pages whose size differs from page 1
   const [attempt, setAttempt] = useState(0);
   const [total, setTotal] = useState(saved?.total || 0);
   const [page, setPage] = useState(saved?.page || 1);
   const [zoom, setZoom] = useState(saved?.zoom || 1);
+  const [range, setRange] = useState({ from: 1, to: 0 });
   const [dragPage, setDragPage] = useState(null);
   const [loadPct, setLoadPct] = useState(0);
   const [error, setError] = useState("");
-  const [rendering, setRendering] = useState(false);
   const [focus, setFocus] = useState(false);
   const [panelOpen, setPanelOpen] = useState(false);
   const [panelTab, setPanelTab] = useState("outline");
@@ -114,16 +232,22 @@ export default function PdfReader({ pdf, onClose }) {
   });
 
   const stageRef = useRef(null);
-  const wrapRef = useRef(null);
-  const canvasRef = useRef(null);
-  const textRef = useRef(null);
-  const renderIdRef = useRef(0);
-  const renderTaskRef = useRef(null);
-  const textLayerRef = useRef(null);
+  const contentRef = useRef(null);
   const textCacheRef = useRef(new Map());
   const searchTokenRef = useRef(0);
-  const touchRef = useRef(null);
   const pinchRef = useRef(null);
+  const rafRef = useRef(0);
+  const saveTimerRef = useRef(null);
+  const lastPosRef = useRef({ page: saved?.page || 1, frac: saved?.frac || 0 });
+  const pageRef = useRef(saved?.page || 1);
+  const totalRef = useRef(total);
+  const zoomRef = useRef(zoom);
+  const defRef = useRef(null);
+  const layoutRef = useRef(null);
+
+  totalRef.current = total;
+  zoomRef.current = zoom;
+  defRef.current = def;
 
   const T = THEME[theme];
 
@@ -139,6 +263,11 @@ export default function PdfReader({ pdf, onClose }) {
     task.promise
       .then(async (d) => {
         if (cancelled) return;
+        const p1 = await d.getPage(1);
+        if (cancelled) return;
+        const v = p1.getViewport({ scale: 1 });
+        setSizes({});
+        setDef({ w: v.width, h: v.height });
         setDoc(d);
         setTotal(d.numPages);
         setPage((p) => Math.min(Math.max(1, p), d.numPages));
@@ -169,95 +298,133 @@ export default function PdfReader({ pdf, onClose }) {
     return () => ro.disconnect();
   }, []);
 
-  // ---- Draw the current page (canvas + selectable text)
-  useEffect(() => {
-    if (!doc || !stageW) return;
-    const myId = ++renderIdRef.current;
-    setRendering(true);
+  // ---- Layout: where every page sits (pages are placed, not stacked)
+  const fit = def && stageW ? (stageW - PAD * 2) / def.w : 0;
+  const scale = fit * zoom;
 
-    (async () => {
-      const pg = await doc.getPage(page);
-      if (myId !== renderIdRef.current) return;
-
-      const base = pg.getViewport({ scale: 1 });
-      const fit = (stageW - 16) / base.width;
-      const scale = fit * zoom;
-      const cssViewport = pg.getViewport({ scale });
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      const renderViewport = pg.getViewport({ scale: scale * dpr });
-
-      // Draw off screen first, so the visible page never flashes blank
-      const off = document.createElement("canvas");
-      off.width = Math.floor(renderViewport.width);
-      off.height = Math.floor(renderViewport.height);
-
-      renderTaskRef.current?.cancel();
-      const task = pg.render({
-        canvasContext: off.getContext("2d"),
-        viewport: renderViewport,
-      });
-      renderTaskRef.current = task;
-      await task.promise;
-      if (myId !== renderIdRef.current || !canvasRef.current) return;
-
-      const canvas = canvasRef.current;
-      canvas.width = off.width;
-      canvas.height = off.height;
-      canvas.style.width = `${Math.floor(cssViewport.width)}px`;
-      canvas.style.height = `${Math.floor(cssViewport.height)}px`;
-      canvas.getContext("2d").drawImage(off, 0, 0);
-      if (wrapRef.current) wrapRef.current.style.transform = "";
-
-      // Selectable text (copy words from the book)
-      const textDiv = textRef.current;
-      const wrap = wrapRef.current;
-      textLayerRef.current?.cancel();
-      textDiv.replaceChildren();
-      wrap.style.setProperty("--scale-factor", String(cssViewport.scale));
-      wrap.style.setProperty("--total-scale-factor", String(cssViewport.scale));
-      wrap.style.setProperty("--user-unit", "1");
-      textDiv.style.width = canvas.style.width;
-      textDiv.style.height = canvas.style.height;
-      try {
-        const tl = new pdfjsLib.TextLayer({
-          textContentSource: pg.streamTextContent(),
-          container: textDiv,
-          viewport: cssViewport,
-        });
-        textLayerRef.current = tl;
-        await tl.render();
-      } catch {
-        /* text selection not available for this page */
-      }
-      if (myId === renderIdRef.current) pg.cleanup();
-    })()
-      .catch((e) => {
-        if (e?.name !== "RenderingCancelledException")
-          console.error("PDF render failed", e);
-      })
-      .finally(() => {
-        if (myId === renderIdRef.current) setRendering(false);
-      });
-
-    return () => {
-      renderTaskRef.current?.cancel();
+  const layout = useMemo(() => {
+    if (!def || !scale || !total) return null;
+    const tops = new Array(total + 2).fill(0);
+    const hs = new Array(total + 2).fill(0);
+    const ws = new Array(total + 2).fill(0);
+    let y = PAD;
+    let maxW = def.w * scale;
+    for (let n = 1; n <= total; n++) {
+      const s = sizes[n] || def;
+      tops[n] = y;
+      hs[n] = s.h * scale;
+      ws[n] = s.w * scale;
+      if (ws[n] > maxW) maxW = ws[n];
+      y += hs[n] + GAP;
+    }
+    return {
+      tops,
+      hs,
+      ws,
+      width: Math.max(stageW, maxW + PAD * 2),
+      height: y - GAP + PAD,
+      count: total,
     };
-  }, [doc, page, zoom, stageW]);
+  }, [def, scale, total, sizes, stageW]);
+  layoutRef.current = layout;
 
-  // Warm up the next page
-  useEffect(() => {
-    if (doc && page < total) doc.getPage(page + 1).catch(() => {});
-  }, [doc, page, total]);
+  const onMeasured = useCallback((n, w, h) => {
+    setSizes((prev) => {
+      const d = defRef.current;
+      const same = d && Math.abs(w - d.w) < 0.5 && Math.abs(h - d.h) < 0.5;
+      const cur = prev[n];
+      if (same) {
+        if (!cur) return prev;
+        const { [n]: _drop, ...rest } = prev;
+        return rest;
+      }
+      if (cur && Math.abs(cur.w - w) < 0.5 && Math.abs(cur.h - h) < 0.5)
+        return prev;
+      return { ...prev, [n]: { w, h } };
+    });
+  }, []);
 
-  // Remember where I stopped
-  useEffect(() => {
-    if (!total) return;
-    saveProgress(pdf.url, { page, total, zoom });
-  }, [page, total, zoom, pdf.url]);
+  // ---- Remember where I stopped
+  const persist = useCallback(() => {
+    if (!totalRef.current) return;
+    const { page: p, frac } = lastPosRef.current;
+    saveProgress(pdf.url, {
+      page: p,
+      total: totalRef.current,
+      zoom: zoomRef.current,
+      frac,
+    });
+  }, [pdf.url]);
 
   useEffect(() => {
-    stageRef.current?.scrollTo({ top: 0, left: 0, behavior: "instant" });
-  }, [page]);
+    persist();
+  }, [zoom, total, persist]);
+
+  // ---- Which page is on screen, and which pages to draw
+  const updatePosition = useCallback(() => {
+    const el = stageRef.current;
+    const L = layoutRef.current;
+    if (!el || !L) return;
+
+    const findAt = (y) => {
+      let lo = 1;
+      let hi = L.count;
+      while (lo < hi) {
+        const mid = (lo + hi + 1) >> 1;
+        if (L.tops[mid] <= y) lo = mid;
+        else hi = mid - 1;
+      }
+      return lo;
+    };
+
+    const vh = el.clientHeight;
+    const cur = findAt(el.scrollTop + vh * 0.3);
+    const frac = Math.min(
+      1,
+      Math.max(0, (el.scrollTop - L.tops[cur]) / L.hs[cur]),
+    );
+    lastPosRef.current = { page: cur, frac };
+    if (cur !== pageRef.current) {
+      pageRef.current = cur;
+      setPage(cur);
+    }
+
+    const from = findAt(Math.max(0, el.scrollTop - vh * 1.2));
+    const to = findAt(el.scrollTop + vh * 2.2);
+    setRange((r) => (r.from === from && r.to === to ? r : { from, to }));
+
+    clearTimeout(saveTimerRef.current);
+    saveTimerRef.current = setTimeout(persist, 400);
+  }, [persist]);
+
+  const onScroll = () => {
+    if (rafRef.current) return;
+    rafRef.current = requestAnimationFrame(() => {
+      rafRef.current = 0;
+      updatePosition();
+    });
+  };
+
+  // Whenever the page size changes (first open, zoom, rotation): go back to the same spot
+  useLayoutEffect(() => {
+    const el = stageRef.current;
+    const L = layoutRef.current;
+    if (!el || !L) return;
+    const { page: p, frac } = lastPosRef.current;
+    const pp = Math.min(Math.max(1, p), L.count);
+    el.scrollTop = Math.max(
+      0,
+      frac === 0 ? L.tops[pp] - PAD : L.tops[pp] + frac * L.hs[pp],
+    );
+    el.scrollLeft = Math.max(0, (el.scrollWidth - el.clientWidth) / 2);
+    if (contentRef.current) contentRef.current.style.transform = "";
+    updatePosition();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [scale]);
+
+  useEffect(() => {
+    stageRef.current?.focus({ preventScroll: true });
+  }, [doc]);
 
   useEffect(() => {
     saveReaderPrefs({ theme });
@@ -269,28 +436,39 @@ export default function PdfReader({ pdf, onClose }) {
     return () => clearTimeout(t);
   }, [resumeNote]);
 
-  // Lock the page behind the reader; clean up on close
+  // Lock the page behind the reader; save and clean up on close
   useEffect(() => {
     const prev = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     return () => {
       document.body.style.overflow = prev;
       searchTokenRef.current++;
-      renderTaskRef.current?.cancel();
-      textLayerRef.current?.cancel();
+      cancelAnimationFrame(rafRef.current);
+      clearTimeout(saveTimerRef.current);
+      persist();
     };
+  }, [persist]);
+
+  // ---- Navigation
+  const scrollToPage = useCallback((n, behavior = "instant") => {
+    const el = stageRef.current;
+    const L = layoutRef.current;
+    if (!el || !L) return;
+    const p = Math.min(Math.max(1, Number(n) || 1), L.count);
+    lastPosRef.current = { page: p, frac: 0 };
+    pageRef.current = p;
+    setPage(p);
+    el.scrollTo({ top: Math.max(0, L.tops[p] - PAD), behavior });
   }, []);
 
-  // ---- Navigation helpers
-  const goTo = useCallback(
-    (n) => setPage(Math.min(Math.max(1, Number(n) || 1), total || 1)),
-    [total],
-  );
   const next = useCallback(
-    () => setPage((p) => Math.min(p + 1, total || p)),
-    [total],
+    () => scrollToPage(pageRef.current + 1, "smooth"),
+    [scrollToPage],
   );
-  const prev = useCallback(() => setPage((p) => Math.max(1, p - 1)), []);
+  const prev = useCallback(
+    () => scrollToPage(pageRef.current - 1, "smooth"),
+    [scrollToPage],
+  );
   const zoomBy = useCallback((d) => setZoom((z) => clampZoom(z + d)), []);
 
   useEffect(() => {
@@ -301,9 +479,7 @@ export default function PdfReader({ pdf, onClose }) {
         if (e.key === "Escape") setPanelOpen(false);
         return;
       }
-      if (e.key === "PageDown") next();
-      else if (e.key === "PageUp") prev();
-      else if (e.key === "ArrowRight" && zoom <= 1.05) next();
+      if (e.key === "ArrowRight" && zoom <= 1.05) next();
       else if (e.key === "ArrowLeft" && zoom <= 1.05) prev();
       else if (e.key === "+" || e.key === "=") zoomBy(0.25);
       else if (e.key === "-") zoomBy(-0.25);
@@ -315,68 +491,45 @@ export default function PdfReader({ pdf, onClose }) {
 
   const commitSlider = () => {
     if (dragPage != null) {
-      setPage(dragPage);
+      scrollToPage(dragPage);
       setDragPage(null);
     }
   };
 
-  // ---- Touch: swipe to turn pages, pinch to zoom
+  // ---- Pinch to zoom (the preview scales around the middle of the screen)
   const onTouchStart = (e) => {
-    if (e.touches.length === 2) {
-      pinchRef.current = { d0: dist(e.touches), r: 1 };
-      touchRef.current = null;
-      return;
-    }
-    if (e.touches.length === 1 && !pinchRef.current) {
-      touchRef.current = {
-        x: e.touches[0].clientX,
-        y: e.touches[0].clientY,
-        t: Date.now(),
-      };
-    }
+    if (e.touches.length !== 2) return;
+    const el = stageRef.current;
+    pinchRef.current = {
+      d0: dist(e.touches),
+      r: 1,
+      ox: el.scrollLeft + el.clientWidth / 2,
+      oy: el.scrollTop + el.clientHeight / 2,
+    };
   };
 
   const onTouchMove = (e) => {
     const p = pinchRef.current;
-    if (p && e.touches.length === 2 && wrapRef.current) {
-      const r = Math.min(
-        ZOOM_MAX / zoom,
-        Math.max(ZOOM_MIN / zoom, dist(e.touches) / p.d0),
-      );
-      p.r = r;
-      wrapRef.current.style.transformOrigin = "top center";
-      wrapRef.current.style.transform = `scale(${r})`;
-    }
+    const c = contentRef.current;
+    if (!p || !c || e.touches.length !== 2) return;
+    const r = Math.min(
+      ZOOM_MAX / zoom,
+      Math.max(ZOOM_MIN / zoom, dist(e.touches) / p.d0),
+    );
+    p.r = r;
+    c.style.transformOrigin = `${p.ox}px ${p.oy}px`;
+    c.style.transform = `scale(${r})`;
   };
 
   const onTouchEnd = (e) => {
     const p = pinchRef.current;
-    if (p) {
-      if (e.touches.length < 2) {
-        pinchRef.current = null;
-        const target = clampZoom(zoom * p.r);
-        if (target === zoom || Math.abs(p.r - 1) < 0.03) {
-          if (wrapRef.current) wrapRef.current.style.transform = "";
-        } else {
-          setZoom(target); // the preview scale is cleared after the new render
-        }
-      }
-      return;
-    }
-    const s = touchRef.current;
-    touchRef.current = null;
-    if (!s || zoom > 1.05) return;
-    if (window.getSelection()?.toString()) return;
-    const t = e.changedTouches[0];
-    const dx = t.clientX - s.x;
-    const dy = t.clientY - s.y;
-    if (
-      Math.abs(dx) > 60 &&
-      Math.abs(dx) > Math.abs(dy) * 2 &&
-      Date.now() - s.t < 700
-    ) {
-      if (dx < 0) next();
-      else prev();
+    if (!p || e.touches.length >= 2) return;
+    pinchRef.current = null;
+    const target = clampZoom(zoom * p.r);
+    if (target === zoom || Math.abs(p.r - 1) < 0.03) {
+      if (contentRef.current) contentRef.current.style.transform = "";
+    } else {
+      setZoom(target); // the preview is cleared once the new size is laid out
     }
   };
 
@@ -489,7 +642,7 @@ export default function PdfReader({ pdf, onClose }) {
           typeof ref === "object" && ref !== null
             ? await doc.getPageIndex(ref)
             : ref;
-        goTo(Number(idx) + 1);
+        scrollToPage(Number(idx) + 1);
         setPanelOpen(false);
       }
     } catch {
@@ -502,6 +655,12 @@ export default function PdfReader({ pdf, onClose }) {
 
   const ThemeIcon = T.icon;
   const iconBtn = `p-2 rounded-lg transition-colors ${T.hover} disabled:opacity-30`;
+
+  const pageNumbers = [];
+  if (layout) {
+    for (let n = range.from; n <= Math.min(range.to, total); n++)
+      pageNumbers.push(n);
+  }
 
   return (
     <div className="fixed inset-0 z-50 flex justify-center bg-[#0e100f]">
@@ -561,30 +720,43 @@ export default function PdfReader({ pdf, onClose }) {
           </div>
         )}
 
-        {/* Reading area */}
+        {/* Reading area: one long page you scroll */}
         <div
           ref={stageRef}
-          className="relative flex-1 min-h-0 overflow-auto"
-          style={{ touchAction: "pan-x pan-y" }}
+          tabIndex={-1}
+          onScroll={onScroll}
           onTouchStart={onTouchStart}
           onTouchMove={onTouchMove}
           onTouchEnd={onTouchEnd}
           onDoubleClick={() => setZoom((z) => (z > 1.05 ? 1 : 2))}
+          className="relative flex-1 min-h-0 overflow-auto outline-none"
+          style={{ touchAction: "pan-x pan-y" }}
         >
-          <div className="min-h-full w-max min-w-full flex items-start justify-center p-2">
+          {layout && (
             <div
-              ref={wrapRef}
-              className="relative shadow-lg"
-              style={{ lineHeight: 0 }}
+              ref={contentRef}
+              style={{
+                position: "relative",
+                width: layout.width,
+                height: layout.height,
+              }}
             >
-              <canvas
-                ref={canvasRef}
-                className="block"
-                style={{ filter: T.filter }}
-              />
-              <div ref={textRef} className="textLayer" />
+              {pageNumbers.map((n) => (
+                <PdfPage
+                  key={n}
+                  doc={doc}
+                  n={n}
+                  left={(layout.width - layout.ws[n]) / 2}
+                  top={layout.tops[n]}
+                  w={layout.ws[n]}
+                  h={layout.hs[n]}
+                  scale={scale}
+                  filter={T.filter}
+                  onMeasured={onMeasured}
+                />
+              ))}
             </div>
-          </div>
+          )}
 
           {!doc && !error && (
             <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 pointer-events-none">
@@ -617,16 +789,19 @@ export default function PdfReader({ pdf, onClose }) {
               </div>
             </div>
           )}
-
-          {rendering && doc && (
-            <span className="absolute top-2 right-2 w-2 h-2 rounded-full bg-[#435249] animate-pulse" />
-          )}
         </div>
 
         {resumeNote && (
           <div className="absolute top-16 left-1/2 -translate-x-1/2 z-20 font-sans text-xs font-semibold bg-[#2c302e] text-white px-3.5 py-1.5 rounded-full shadow-lg">
             Weiter bei Seite {resumeNote}
           </div>
+        )}
+
+        {/* Page number while reading in full screen */}
+        {focus && total > 0 && (
+          <span className="absolute bottom-3 left-1/2 -translate-x-1/2 z-20 font-sans text-[11px] font-semibold bg-black/55 text-white px-3 py-1 rounded-full tabular-nums pointer-events-none">
+            {page} / {total}
+          </span>
         )}
 
         {focus && (
@@ -679,7 +854,7 @@ export default function PdfReader({ pdf, onClose }) {
                   <form
                     onSubmit={(e) => {
                       e.preventDefault();
-                      goTo(jumpValue);
+                      scrollToPage(jumpValue);
                       setJumping(false);
                     }}
                   >
@@ -772,7 +947,7 @@ export default function PdfReader({ pdf, onClose }) {
           bookmarks={marks}
           currentPage={page}
           onGoPage={(n) => {
-            goTo(n);
+            scrollToPage(n);
             setPanelOpen(false);
           }}
           onRemoveBookmark={(n) =>
