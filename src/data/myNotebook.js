@@ -1,13 +1,22 @@
 // Managed by the app's Notizbuch. Do not edit by hand.
 export const MY_NOTEBOOK = [
   {
+    "id": "n_mxz4v8tv1e9h",
+    "title": "Wortschatz",
+    "text": "- der Ablauf, -¨e = procedure, process\n\n- Menge = quantity\n\n- die Herausforderung = challenge\n\n- steigen = rise, increase\n\n- vorbeikommen = to drop by, to come round\n\n- Montag statt Freitag. = Monday instead of Friday.",
+    "translation": "",
+    "pinned": false,
+    "createdAt": "2026-12-22T20:05:19.601Z",
+    "updatedAt": "2026-12-22T20:15:37.607Z"
+  },
+  {
     "id": "n_mx9hzi3yhp54",
     "title": "The 9 Dative prepositions",
-    "text": "- aus = Ich komme aus dem Haus.\n- nach\t= Ich fahre nach der Arbeit nach Hause.\n- gegenüber = Die Bank ist dem Bahnhof gegenüber.\n- außer = Außer meinem Bruder war niemand da.\n- seit = Ich lerne Deutsch seit einem Jahr.\n- bei = Ich bin bei meinem Freund.\n- mit = Ich fahre mit dem Bus.\n- von = Das Geschenk ist von meiner Mutter.\n- zu = Ich gehe zum Arzt.",
+    "text": "- aus = Ich komme aus dem Haus.\n\n- nach\t= Nach der Arbeit fahre ich nach Hause.\n\n- gegenüber = Die Bank ist dem Bahnhof gegenüber.\n\n- außer = Außer meinem Bruder war niemand da.\n\n- seit = Ich lerne Deutsch seit einem Jahr.\n\n- bei = Ich bin bei meinem Freund.\n\n- mit = Ich fahre mit dem Bus.\n\n- von = Das Geschenk ist von meiner Mutter.\n\n- zu = Ich gehe zum Arzt.",
     "translation": "",
     "pinned": false,
     "createdAt": "2026-12-04T21:30:32.686Z",
-    "updatedAt": "2026-12-04T21:30:32.686Z"
+    "updatedAt": "2026-12-19T13:25:49.545Z"
   },
   {
     "id": "n_mx697ot9o5mo",
