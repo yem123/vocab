@@ -28,4 +28,11 @@ export const VIDEOS = [
     duration: "05:47",
     addedAt: "2026-11-11T01:08:33.690Z",
   },
+  {
+    id: "hxFOb6Qrr34",
+    title: "Deutschtest für den Beruf DTB-B2 mündliche Prüfung",
+    channel: "Oxi",
+    duration: "16:35",
+    addedAt: "2026-12-27T21:41:15.429Z",
+  },
 ];
